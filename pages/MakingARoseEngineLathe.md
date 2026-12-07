@@ -95,7 +95,7 @@ Having got thoroughly immersed in building the Rose Engine, I thought that I wou
 
 <figure class="frame right" style="width: 300px"><a href="../assets/images/wiki/BedsteadRoseEngine1.png"><img alt="" loading="lazy" src="../assets/images/wiki/BedsteadRoseEngine1.png"/></a></figure>
 
-1. The electronics were easy for me because I have always enjoyed messing about with electrical gadgets and computers. Others may find it more challenging but there is lots of help available on YouTube, especially [Gary Liming's website](http://www.liming.org/TOC/).
+1. The electronics were easy for me because I have always enjoyed messing about with electrical gadgets and computers. Others may find it more challenging but there is lots of help available on YouTube, especially [Gary Liming's website](http://www.liming.org/TOC/) (an older site that only opens with http, not https, so your browser may warn that it isn't secure).
 2. Bill Ooms and Jon Magill were very helpful in pointing me in the right direction on many issues.
 3. Pat Miller's YouTube Video on the Spirograph attachment was very influential in the final design.
 4. I cannot remember what gave me the idea to try a laser engraver instead of a milling cutter but now I use it a lot, especially for Spirograph designs. I have messed about with 3 laser heads:
@@ -148,7 +148,7 @@ I really hoped that this site would help those new to OT to get started. And I b
 
 **Update from Jean-Michel**
 
-For the stepper motor, I used the amazing article by snailwork at [www.liming.org](http://www.liming.org/). He built an [electronic indexing head](https://www.liming.org/millindex/).
+For the stepper motor, I used the amazing article by snailwork at [www.liming.org](http://www.liming.org/). He built an [electronic indexing head](http://www.liming.org/millindex/) (an older site that only opens with http, not https, so your browser may warn that it isn't secure).
 
 Works really nicely and is quite simple to make.
 
