@@ -9,7 +9,7 @@ last_modified: 2026-12-07
 
 <figure class="frame right" style="width: 400px"><img alt="Figure 1042 - Turning and Mechanical Manipulation, Vol. 3 , (1850)" loading="lazy" src="../assets/images/wiki/Art-Figure-1042-in-Turning-and-Mechanical-Manipulation-Vol.-3-by-Charles-and-John-Jacob-Holtzapffel.png"/><figcaption><strong>Figure 1042</strong> - <a href="https://archive.org/details/turningmechanica03holtuoft">Turning and Mechanical Manipulation, Vol. 3</a>, (1850)</figcaption></figure>
 
-The original Goniostat as outlined by Charles Holtzapffel in his 1850 book, [**Turning and Mechanical Manipulation, Vol. 3** - Abrasive and Other Processes not Accomplished with Cutting Tools](https://archive.org/details/turningmechanica03holtuoft). This was designed to work with a flat stone, though now these are used with flat spinning disks, and a newer variation of it is still available.
+The original Goniostat as outlined by Charles Holtzapffel in his 1850 book, <cite>[Turning and Mechanical Manipulation, Vol. 3 - Abrasive and Other Processes not Accomplished with Cutting Tools](https://archive.org/details/turningmechanica03holtuoft)</cite>. This was designed to work with a flat stone, though now these are used with flat spinning disks, and a newer variation of it is still available.
 
 Lukin designed the Goniostat to the left, and published it in 1894.
 
@@ -17,7 +17,7 @@ Lukin designed the Goniostat to the left, and published it in 1894.
 
 ## Additional pictures of this device
 
-<div class="figure-stack center"><figure class="frame stacked"><img alt="A more modern one from Mike Fallows" loading="lazy" src="../assets/images/wiki/Goniostat-Modern.jpeg"/><figcaption><strong>A more modern one from Mike Fallows</strong></figcaption></figure><figure class="frame stacked"><img alt="One designed and made for use on a Tormek sharpener" loading="lazy" src="../assets/images/wiki/Goniostat-1.png"/><figcaption><strong>One designed and made for use on a Tormek sharpener</strong></figcaption></figure></div>
+<div class="figure-row"><figure class="frame" style="width: 300px"><img alt="A more modern one from Mike Fallows" loading="lazy" src="../assets/images/wiki/Goniostat-Modern.jpeg"/><figcaption><strong>A more modern one from Mike Fallows</strong></figcaption></figure><figure class="frame" style="width: 466px"><a href="../assets/images/wiki/Goniostat-3DPrinted.png"><img alt="3D-printed goniostat base with tool holders" loading="lazy" src="../assets/images/wiki/Goniostat-3DPrinted.png"/></a><figcaption><strong>3D-printed goniostat base with tool holders</strong><br/><small><em>From the <a href="https://sharpeninghandbook.info/Jigs-Goniostat.html"><cite>Sharpening Handbook</cite></a></em></small></figcaption></figure></div>
 
 ## Notes on making one
 
@@ -38,3 +38,7 @@ Drawings for the one designed by Mike Fallows are below.
 #### Books and Papers
 
 * <cite>[Turning and Mechanical Manipulation, Vol. 3 - Abrasive and Other Processes not Accomplished with Cutting Tools](https://archive.org/details/turningmechanica03holtuoft)</cite> (1850), by Charles Holtzapffel
+
+#### Web Sites
+
+* [Goniostat](https://sharpeninghandbook.info/Jigs-Goniostat.html) in the <cite>Sharpening Handbook</cite> - a 3D-printed goniostat with tool holders and fixed bases for set bevel angles
