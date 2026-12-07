@@ -177,7 +177,6 @@ This site is where we are cataloging our knowledge of ornamental turning, and ad
 * [Medallion Engine](MedallionEngine/)
 * [Microcontroller](Microcontroller/)
 * Motors
-  * [Brushless Motors](https://youtu.be/TgHYb_jRHQw?si=IVlNSGEIi91zP-9S) (YouTube video).  This covers the various terms used when describing and specifying brushless motors
   * [Stepper Motor](StepperMotor/)
 * [Multi-Angle Arm](Multi-AngleArm/)
 
