@@ -2,7 +2,7 @@
 title: "LinuxCNC"
 permalink: /LinuxCNC/
 pmwiki: Main.LinuxCNC
-last_modified: 2026-11-18
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -49,6 +49,20 @@ Bill provided his designs for his Computerized Ornamental Lathe (COrnLathe™) a
 
 Bill's design visualization software is not a part of the LinuxCNC system, but can be used to produce the gCode needed to produce systems on LinuxCNC. The visualization software runs on an Apple Mac is available on GitHub ([billooms / COrnLathe](https://github.com/billooms/COrnLathe)), and has been ported to run on Windows by Jeff Hank ([JeffHank1 / COrnLathe-for-Windows](https://github.com/JeffHank1/COrnLathe-for-Windows)).
 
+## Rosetta - LinuxCNC Set Up for the Rose Engine
+
+[Rosetta](../Rosetta/) is a rose engine implementation of LinuxCNC: LinuxCNC already set up for ornamental turning, running on a Raspberry Pi 5 with a Mesa 7i92 FPGA card and StepperOnline DM542T stepper drives. It was developed by ornamental turners Rich Colvin and Chuck Peplinski.
+
+Underneath, it is standard LinuxCNC - the same AXIS screen, the same G-code and the same real-time motion control - so everything on this page still applies. What Rosetta adds is the part that is otherwise left to each builder:
+
+* **Setup** - an installer prepares the Raspberry Pi and the FPGA card, and Rosetta writes LinuxCNC's configuration files itself, so there is no PnCconf run or hand-editing of the .ini file.
+* **Settings** - a settings program for choosing which device is on which motor, tuning the motors, and adding accessories (limit switches, an emergency stop button, a signal tower). Changing them later doesn't mean editing files.
+* **Everyday work without G-code** - a panel beside the AXIS screen for indexing, synchronized movement of several axes, and threading.
+* **Design programs** - a Rosette Designer and a Geometric Chuck Designer, which draw the pattern on the screen and write the G-code to cut it.
+* **Updates** - new versions are installed from the Applications menu.
+
+See the [Rosetta](../Rosetta/) page for its features, and the [Rosetta web site](https://rosetta.colvintools.com/) for its manuals.
+
 ## Notes on building a LinuxCNC system
 
 The [LinuxCNC web site](https://linuxcnc.org/) provides some great resources for anyone to use:
@@ -57,6 +71,8 @@ The [LinuxCNC web site](https://linuxcnc.org/) provides some great resources for
 * Pre-built and pre-configured [downloads](https://linuxcnc.org/downloads/)
 
 This is really not for the faint of heart, and a good IT or electrical engineering background is very helpful (necessary?).
+
+If you would rather not build and configure it yourself, [Rosetta](#rosetta---linuxcnc-set-up-for-the-rose-engine) (above) does this part for you.
 
 ### The Hardware Stuff
 
@@ -82,7 +98,7 @@ Generally, the Mesa board needs a break-out board (or two), and the drivers are 
 
 Once the pieces are connected and the LinuxCNC image is installed, the FPGA card needs to be configured. This maps logical channels to the I/O pins on the card. For Mesa's FPGA cards, the **mesaflash** application is used to do this.
 
-Once the channels are setup, they need to be mapped to axes. The LinuxCNC **PNCConfig** program can get you started with that, but you will need to modify the .ini file afterwards. Pay particular attention the timings (e.g., the pulses / movement as configured on the drivers).
+Once the channels are setup, they need to be mapped to axes. The LinuxCNC **PnCconf** program can get you started with that, but you will need to modify the .ini file afterwards. Pay particular attention the timings (e.g., the pulses / movement as configured on the drivers).
 
 Programs for LinuxCNC are written in G-code - see [G-code for Ornamental Turning](../GcodeForOrnamentalTurning/) for the ideas that matter most for ornamental work (working from where the cutter starts, cutting curves, and inverse time feed).
 
