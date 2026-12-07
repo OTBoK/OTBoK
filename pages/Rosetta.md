@@ -39,8 +39,6 @@ Rosetta's own screens do the everyday tasks (indexing, synchronized movement, th
 * Optional accessories: limit switches (up to 6), an emergency stop button, an external pause button, a signal tower (green / red lights and a siren), sounds when a program finishes or pauses, and alerts to the turner's phone
 * Back up and restore to a USB flash drive, and software updates from the Applications menu
 
-  <https://rosetta.colvintools.com/>
-
 ## More Information
 
 #### Web Sites
