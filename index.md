@@ -237,7 +237,7 @@ This site is where we are cataloging our knowledge of ornamental turning, and ad
 * [Rose Engine Lathe](RoseEngineLathe/)
   * [Approaches for implementing the rose engine lathe's movement](ApproachesForImplementingTheRoseEngineLathesMovement/)
   * [Buying a Rose Engine Lathe](BuyingARoseEngineLathe/)
-  * [Making a Rose Engine Lathe](MakingARoseEngineLathe/)
+  * {: style="margin-bottom: 1em"} [Making a Rose Engine Lathe](MakingARoseEngineLathe/)
   * [Armbruster Mark II Rose Engine Lathe](ArmbrusterMarkIIRoseEngineLathe/)
   * [Automaton Lathe](AutomatonLathe/)
   * [Charpignon/Armbruster Lathe](CharpignonArmbrusterLathe/)
