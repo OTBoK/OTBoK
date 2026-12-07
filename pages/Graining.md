@@ -17,7 +17,7 @@ Graining makes the cuts stand out better. You can see that well in the vinyl rec
 
 Graining is most useful for materials where 1) the material's surface might detract from the artistic cuts applied (even ebony and blackwood are not consistently the same color across the source), 2) where the applied cuts do not cover the entire surface, and 3) where the surface is flat.
 
-In [John Jacob Holtzapffel](https://en.wikipedia.org/wiki/Holtzapffel)'s [Turning and Mechanical Manipulation, vol. 5](https://archive.org/details/HoltzapffelVol5_1884/page/n111), it is described starting on pg. 85. Holtzapffel recommends using a cutter profile like shown to the left where the point has an obtuse angle of 120°.
+In [John Jacob Holtzapffel](https://en.wikipedia.org/wiki/Holtzapffel)'s <cite>[Turning and Mechanical Manipulation, vol. 5](https://archive.org/details/HoltzapffelVol5_1884/page/n111)</cite>, it is described starting on pg. 85. Holtzapffel recommends using a cutter profile like shown to the left where the point has an obtuse angle of 120°.
 
 Ed French has done some testing, and found that a diamond-tipped cutter with a 60° profile made some niece cuts. His testing showed the lines need to be between 100 and 200 per inch.
 
@@ -25,7 +25,7 @@ This cutter would be used first to make the entire surface matte, and then the o
 
 ---
 
-Making the matte surface requires great precision and the cuts for the concentric circles must be evenly spaced or the effect cannot be achieved. On older lathes, this is accomplished using a ratcheting movement on the cutting frame (see also, Figure 59 on pg. 87 in Turning and Mechanical Manipulation, vol. 5). The spacing between the circles would consistently for all circles, something in the range of 0.001" to 0.004".
+Making the matte surface requires great precision and the cuts for the concentric circles must be evenly spaced or the effect cannot be achieved. On older lathes, this is accomplished using a ratcheting movement on the cutting frame (see also, Figure 59 on pg. 87 in <cite>Turning and Mechanical Manipulation, vol. 5</cite>). The spacing between the circles would consistently for all circles, something in the range of 0.001" to 0.004".
 
 Some of today's metal lathes will accommodate this if the cross slide has a power feed. This is a little different than the method described by Holtzapffel in that this will leave a single line which starts at the outside of the surface, and continuously reduces it's radius until the desired minimum is reached. (This is the same as on a vinyl record.)
 
