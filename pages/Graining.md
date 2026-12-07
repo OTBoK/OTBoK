@@ -25,7 +25,7 @@ This cutter would be used first to make the entire surface matte, and then the o
 
 ---
 
-Making the matte surface requires great precision and the cuts for the concentric circles must be evenly spaced or the effect cannot be achieved. On older lathes, this is accomplished using a ratcheting movement on the cutting frame (see also, Figure 59 on pg. 87 in <cite>Turning and Mechanical Manipulation, vol. 5</cite>). The spacing between the circles would consistently for all circles, something in the range of 0.001" to 0.004".
+Making the matte surface requires great precision and the cuts for the concentric circles must be evenly spaced or the effect cannot be achieved. On older lathes, this is accomplished using a ratcheting movement on the cutting frame (see also, Figure 59 on pg. 87 in <cite>Turning and Mechanical Manipulation, vol. 5</cite>). The spacing between the circles would be consistent for all circles, something in the range of 0.001" to 0.004".
 
 Some of today's metal lathes will accommodate this if the cross slide has a power feed. This is a little different than the method described by Holtzapffel in that this will leave a single line which starts at the outside of the surface, and continuously reduces it's radius until the desired minimum is reached. (This is the same as on a vinyl record.)
 
