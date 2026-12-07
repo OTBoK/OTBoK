@@ -106,7 +106,7 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 - [x] https://www.osha.gov/wood-dust (403) - `StartupActivities` (works - Rich)
 - [x] https://www.printables.com (403) - `GeometricChuck` (works - Rich)
 - [x] https://www.printables.com/model/405736-geometric-chuck (403) - `GeometricChuck` (works - Rich)
-- [ ] https://www.the-sot.org/extras/presentations.php (401) - `CurvilinearSlide`
+- [x] https://www.the-sot.org/extras/presentations.php (401) - `CurvilinearSlide` (now the SOT home page, "through the SOT's web site", as for the-sot.com - Rich)
 
 ## From the conversion report (`source/conversion-report.md`)
 

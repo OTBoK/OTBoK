@@ -45,6 +45,6 @@ If you want to make your own curvilinear slide, you will need to incorporate the
 
 #### Presentations
 
-* In August 2026, Spencer Hamann gave a presentation for the Society of Ornamental Turners. This is an excellent presentation covering a large number of aspects of these devices, and also shows the various approaches taken for making them. That presentation can be accessed from the SOT site, <https://www.the-sot.org/extras/presentations.php>.
+* In August 2026, Spencer Hamann gave a presentation for the Society of Ornamental Turners. This is an excellent presentation covering a large number of aspects of these devices, and also shows the various approaches taken for making them. That presentation can be reached through [The Society of Ornamental Turners](https://www.the-sot.org/)' web site (a membership is required to view the presentation).
 * This [YouTube video](https://youtu.be/p8maOdD6DYY) is about curvilinear designs. It was given by Martin Strand at the 2018 Ornamental Turners International Symposium.
 * This [YouTube video](https://youtu.be/-X4Q6N24Aag) is about a rotary curvilinear design, which is a whole new level of wierd. It was given by Kenneth Newton at the 2018 Ornamental Turners International Symposium..
