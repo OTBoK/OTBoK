@@ -41,7 +41,7 @@ Back in the day, the English Mechanic was a serial publication, and his article 
 
 <div class="indent" markdown="1">
 
-The whole topic is clouded a bit as A.S. Rogers also semi-concurrently published the same article (reformatted) in the *[Scientific American Supplement](https://archive.org/download/sim_scientific-american-supplement_1913-07-05_76_1957/sim_scientific-american-supplement_1913-07-05_76_1957.pdf#page=14)*, July 15, 1913, starting on pg. 14.
+The whole topic is clouded a bit as A.S. Rogers also semi-concurrently published the same article (reformatted) in the *[Scientific American Supplement](https://archive.org/download/sim_scientific-american-supplement_1913-07-05_76_1957/sim_scientific-american-supplement_1913-07-05_76_1957.pdf#page=14)*, July 5, 1913, starting on pg. 14.
 
 </div>
 
