@@ -333,3 +333,14 @@ dl.symbols dd::before { content: "= "; }
 }
 .site-footer-inner { max-width: 1100px; margin: 0 auto; }
 .site-footer p { margin: .3em 0; }
+
+/* Books page: the box of eBook links, on the right as on the original
+   PmWiki page (a 150px table, background #F7F2E0) */
+.page-body .ebook {
+  float: right; width: 150px; margin: 0 0 .75em 1em; padding: .4em .6em;
+  background: #F7F2E0; border-radius: 3px; font-size: .95em; line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+@media (prefers-color-scheme: dark) {
+  .page-body .ebook { background: #2e2a1f; }
+}

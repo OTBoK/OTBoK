@@ -77,7 +77,8 @@ Where possible, I've included links to electronic publications so you can get ac
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Bazley.jpg"/></figure></div>
 </td><td>
-<strong>eBook</strong><br/><a href="https://archive.org/details/indextogeometri00bazlgoog/page/n11/mode/2up">Internet Archive</a><h3> <strong>Index to the Geometric Chuck</strong></h3>
+<div class="ebook"><strong>eBook</strong><br/><a href="https://archive.org/details/indextogeometri00bazlgoog/page/n11/mode/2up">Internet Archive</a></div>
+<h3> <strong>Index to the Geometric Chuck</strong></h3>
 <p> A Treatise Upon the Description, in the Lathe, of Simple and Compound Epitrochoidal or "Geometric" Curves
 </p>
 <p><strong>Bazley</strong>, Thomas Sebastian, 1875<br/>731 pages
@@ -90,7 +91,8 @@ Where possible, I've included links to electronic publications so you can get ac
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Phin.jpg"/></figure></div>
 </td><td>
-<strong>eBook</strong> <br class="clearboth"/> <a href="https://archive.org/details/industrialrecipe00phin/mode/2up">Internet Archive</a>
+<div class="ebook"><strong>eBook</strong><br/><a href="https://archive.org/details/industrialrecipe00phin/mode/2up">Internet Archive</a></div>
+
 <h3> <strong>Industrial Recipes</strong></h3>
 <p> A Collection of Useful, Reliable, Practical Recipes, Rules, Processes, Methods, Wrinkles, and Practical Hints Forming a Reliable Workshop Companion for All Engaged in the Various Industrial Arts and Trades
 </p>
@@ -102,12 +104,14 @@ Where possible, I've included links to electronic publications so you can get ac
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Plumier.png"/></figure></div>
 </td><td>
-<strong>eBooks</strong> (courtesy, <a href="https://arsmathematica.org/plumier/">ArsMathematica.org</a>) <br class="clearboth"/> <a href="https://ornamentalturners.com/wiki/images/plumier-1701-l-art-de-tourner-google-lyon.pdf">1st Edition, 1701 (in French)</a> <br class="clearboth"/> <a href="https://arsmathematica.org/plumier/PLUMIER-1749.pdf">2d Edition, 1749 (in French)</a>
+<div class="ebook"><strong>eBooks</strong> (courtesy, <a href="https://arsmathematica.org/plumier/">ArsMathematica.org</a>)<br/><a href="https://ornamentalturners.com/wiki/images/plumier-1701-l-art-de-tourner-google-lyon.pdf">1st Edition, 1701 (in French)</a><br/><a href="https://arsmathematica.org/plumier/PLUMIER-1749.pdf">2d Edition, 1749 (in French)</a></div>
+
 <h3> <strong>L'Art de Tourneur en Perfection</strong></h3>
 <p><strong>Plumier</strong>, Charles, 1701 &amp; 1749
 </p>
 <hr/>
-<strong>eBooks</strong> (courtesy, <a href="https://arsmathematica.org/plumier/">ArsMathematica.org</a>) <br class="clearboth"/> <a href="https://arsmathematica.org/plumier/PLUMIER-1749-EnglishVersionByEnriqueWulff.pdf">2d Edition, (in English)</a>
+<div class="ebook"><strong>eBooks</strong> (courtesy, <a href="https://arsmathematica.org/plumier/">ArsMathematica.org</a>)<br/><a href="https://arsmathematica.org/plumier/PLUMIER-1749-EnglishVersionByEnriqueWulff.pdf">2d Edition, (in English)</a></div>
+
 <p><strong>Wulff</strong>, Enrique
 </p>
 <hr/>
@@ -124,7 +128,8 @@ Where possible, I've included links to electronic publications so you can get ac
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Lukin-1.jpg"/></figure></div>
 </td><td>
-<strong>eBook</strong> <br class="clearboth"/> <a href="https://archive.org/details/laitsusesorinst00lukigoog/page/n4">Internet Archive</a>
+<div class="ebook"><strong>eBook</strong><br/><a href="https://archive.org/details/laitsusesorinst00lukigoog/page/n4">Internet Archive</a></div>
+
 <h3> <strong>The Lathe &amp; Its Uses</strong></h3>
 <p> or Instruction in the Art of Turning Wood and Metal
 </p>
@@ -138,7 +143,8 @@ Where possible, I've included links to electronic publications so you can get ac
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/MachinerysHandbook.jpg"/></figure></div>
 </td><td>
-<strong>eBook (6th ed)</strong><br/><a href="https://archive.org/details/machineryshandbo00indu/mode/2up">Internet Archive</a>
+<div class="ebook"><strong>eBook (6th ed)</strong><br/><a href="https://archive.org/details/machineryshandbo00indu/mode/2up">Internet Archive</a></div>
+
 <h3> <strong>Machinery's Handbook</strong></h3>
 <p><strong>Oberg</strong>, Erik; Jones, F.D.; and others
 </p>
@@ -163,7 +169,8 @@ Where possible, I've included links to electronic publications so you can get ac
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Bergeron.png"/></figure></div>
 </td><td>
-<strong>eBook</strong><br/><a href="https://archive.org/details/manueldutourneur01berg/page/n4">Volume I</a><br/><a href="https://archive.org/details/manueldutourneur02berg/page/n6">Volume II</a><h3> <strong>Manuel du Tourneur</strong></h3>
+<div class="ebook"><strong>eBook</strong><br/><a href="https://archive.org/details/manueldutourneur01berg/page/n4">Volume I</a><br/><a href="https://archive.org/details/manueldutourneur02berg/page/n6">Volume II</a></div>
+<h3> <strong>Manuel du Tourneur</strong></h3>
 <p><strong>Bergeron</strong>, Louis-Eloy, 1792
 </p>
 <p>ISBN-13: 9782851011725 / 9780274953899<br/>ISBN-10: 2851011723 / 0274953897
@@ -171,7 +178,8 @@ Where possible, I've included links to electronic publications so you can get ac
 <p>The first edition was published in French as two volumes.
 </p>
 <hr/>
-<strong>eBook</strong> <br class="clearboth"/> <a href="https://archive.org/details/manueldutourneur01berg_0/page/n6">Volume I</a> <br class="clearboth"/> <a href="https://archive.org/details/manueldutourneur02berg_0/page/n6">Volume II</a> <br class="clearboth"/> <a href="https://www.e-rara.ch/zut/doi/10.3931/e-rara-9982">Plates for second edition</a><p><strong>Hamelin-Bergeron</strong>, Pierre, 1816
+<div class="ebook"><strong>eBook</strong><br/><a href="https://archive.org/details/manueldutourneur01berg_0/page/n6">Volume I</a><br/><a href="https://archive.org/details/manueldutourneur02berg_0/page/n6">Volume II</a><br/><a href="https://www.e-rara.ch/zut/doi/10.3931/e-rara-9982">Plates for second edition</a></div>
+<p><strong>Hamelin-Bergeron</strong>, Pierre, 1816
 </p>
 <p>ISBN-13: 9780341250623
 ISBN-10: 0341250627
@@ -181,7 +189,8 @@ ISBN-10: 0341250627
 <p>A different person, Pierre Hamelin-Bergeron (an actual relative of Louis-Eloy Bergeron), is shown as the author.
 </p>
 <hr/>
-<strong>eBook</strong> <br class="clearboth"/> <a href="https://books.google.com/books?id=NzYAAAAAQAAJ">The Turner's Manual</a><p><strong>Aird</strong>, David Alfred, 1877
+<div class="ebook"><strong>eBook</strong><br/><a href="https://books.google.com/books?id=NzYAAAAAQAAJ">The Turner's Manual</a></div>
+<p><strong>Aird</strong>, David Alfred, 1877
 </p>
 <p>David translated this book to English, and published it as a complete book in one volume. It was scanned by <a href="https://books.google.com">Google Books</a> at the <a href="https://www.bodleian.ox.ac.uk/">Bodleian Library</a>, but the quality is poor and not very legible.
 </p>
@@ -226,7 +235,8 @@ ISBN-10: 0341250627
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Chaplin.png"/></figure></div>
 </td><td>
-<strong>eBook</strong><br/><a href="https://archive.org/details/OrnamentalLatheworkForAmateurs">Internet Archive</a>
+<div class="ebook"><strong>eBook</strong><br/><a href="https://archive.org/details/OrnamentalLatheworkForAmateurs">Internet Archive</a></div>
+
 <h3> <strong>Ornamental Lathework for Amateurs</strong></h3>
 <p><strong>Chaplin</strong>, Charles Henry, circa 1914<br/>121 pages
 </p></td></tr><tr><td colspan="2">
@@ -250,7 +260,8 @@ I purchased a used (but very good quality) copy for $16.50.
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Evans-1.jpeg"/></figure></div>
 </td><td>
-<strong>eBook</strong> <br class="clearboth"/> <a href="https://archive.org/details/cu31924031276433">Volume I</a> <br class="clearboth"/> <a href="https://archive.org/details/cu31924092932130">Volume II</a> <br class="clearboth"/> <a href="https://archive.org/details/cu31924092932122">Volume III</a><h3> <strong>Ornamental Turning</strong></h3>
+<div class="ebook"><strong>eBook</strong><br/><a href="https://archive.org/details/cu31924031276433">Volume I</a><br/><a href="https://archive.org/details/cu31924092932130">Volume II</a><br/><a href="https://archive.org/details/cu31924092932122">Volume III</a></div>
+<h3> <strong>Ornamental Turning</strong></h3>
 <p> A Work of Practical Instruction in the Above Art
 </p>
 <p><strong>Evans</strong>, John Henry (usually listed as J.H. Evans), 1903
@@ -292,7 +303,8 @@ I purchased a used (but very good quality) copy for $14.00.
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Lukin-2.jpeg"/></figure></div>
 </td><td>
-<strong>eBook</strong> <br class="clearboth"/> <a href="https://archive.org/details/simpledecorativ00lukigoog/page/n14/mode/2up">Internet Archive</a>
+<div class="ebook"><strong>eBook</strong><br/><a href="https://archive.org/details/simpledecorativ00lukigoog/page/n14/mode/2up">Internet Archive</a></div>
+
 <h3> <strong>Simple Decorative Lathe Work</strong></h3>
 <p> A Practical Handbook on the Construction and Use of the Ordinary Turning Lathe, for the Purpose of the Above Art
 </p>
@@ -304,7 +316,8 @@ I purchased a used (but very good quality) copy for $14.00.
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Ibbetson-1.png"/></figure></div>
 </td><td>
-<strong>eBook</strong> <br class="clearboth"/> <a href="https://archive.org/details/specimensineccen00ibbe/page/n7/mode/2up?ref=ol&amp;view=theater">Internet Archive</a><h3> <strong>Specimens in Eccentric Circular Turning</strong></h3>
+<div class="ebook"><strong>eBook</strong><br/><a href="https://archive.org/details/specimensineccen00ibbe/page/n7/mode/2up?ref=ol&amp;view=theater">Internet Archive</a></div>
+<h3> <strong>Specimens in Eccentric Circular Turning</strong></h3>
 <p> With Practical Instructions for Producing Corresponding Pieces in the Art
 </p>
 <p><strong>Ibbetson</strong>, John Holt, Esq., 1838<br/>142 pages
@@ -315,7 +328,8 @@ I purchased a used (but very good quality) copy for $14.00.
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Lethiecq.png"/></figure></div>
 </td><td>
-<strong>eBook</strong> <br class="clearboth"/> <a href="https://OrnamentalTurners.com/wiki/images/Lethiecq%20-%20Tour%20de%20Force%20Wood%20Turning.pdf">Copy from web site</a>
+<div class="ebook"><strong>eBook</strong><br/><a href="https://OrnamentalTurners.com/wiki/images/Lethiecq%20-%20Tour%20de%20Force%20Wood%20Turning.pdf">Copy from web site</a></div>
+
 <h3> <strong>Tour de Force Wood Turning</strong></h3>
 <p><strong>Lethiecq</strong>, Claude, 2013<br/>320 pages
 </p>
@@ -350,7 +364,8 @@ I purchased a used (but very good quality) copy for $14.00.
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Holtzapffel-1.jpg"/></figure></div>
 </td><td>
-<strong>eBook</strong> <br class="clearboth"/> <a href="https://archive.org/details/turningmechanica01holtuoft/page/n7">Internet Archive</a><h3> <strong>Turning and Mechanical Manipulation, Vol. 1</strong></h3>
+<div class="ebook"><strong>eBook</strong><br/><a href="https://archive.org/details/turningmechanica01holtuoft/page/n7">Internet Archive</a></div>
+<h3> <strong>Turning and Mechanical Manipulation, Vol. 1</strong></h3>
 <p> Materials, Their Choice, Preparation and Various Modes of Working Them
 </p>
 <p><strong>Holtzapffel</strong>, Charles, 1843<br/>480 pages
@@ -361,7 +376,8 @@ I purchased a used (but very good quality) copy for $14.00.
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Holtzapffel-2.jpg"/></figure></div>
 </td><td>
-<strong>eBook</strong> <br class="clearboth"/> <a href="https://archive.org/details/turningmechanica02holtuoft/page/n7">Internet Archive</a><h3> <strong>Turning and Mechanical Manipulation, Vol. 2</strong></h3>
+<div class="ebook"><strong>eBook</strong><br/><a href="https://archive.org/details/turningmechanica02holtuoft/page/n7">Internet Archive</a></div>
+<h3> <strong>Turning and Mechanical Manipulation, Vol. 2</strong></h3>
 <p> Construction, Action, and Application of Cutting Tools
 </p>
 <p><strong>Holtzapffel</strong>, Charles, 1846<br/>568 pages
@@ -372,7 +388,8 @@ I purchased a used (but very good quality) copy for $14.00.
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Holtzapffel-3.jpg"/></figure></div>
 </td><td>
-<strong>eBook</strong> <br class="clearboth"/> <a href="https://archive.org/details/turningmechanica03holtuoft/page/n7">Internet Archive</a><h3> <strong>Turning and Mechanical Manipulation, Vol. 3</strong></h3>
+<div class="ebook"><strong>eBook</strong><br/><a href="https://archive.org/details/turningmechanica03holtuoft/page/n7">Internet Archive</a></div>
+<h3> <strong>Turning and Mechanical Manipulation, Vol. 3</strong></h3>
 <p> Abrasive and Other Processes not Accomplished with Cutting Tools
 </p>
 <p><strong>Holtzapffel</strong>, Charles, 1846
@@ -387,7 +404,8 @@ I purchased a used (but very good quality) copy for $14.00.
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Holtzapffel-4.jpeg"/></figure></div>
 </td><td>
-<strong>eBook</strong> <br class="clearboth"/> <a href="https://archive.org/details/turningmechanica03holtuoft/page/n7">Internet Archive</a><h3> <strong>Turning and Mechanical Manipulation, Vol. 4</strong></h3>
+<div class="ebook"><strong>eBook</strong><br/><a href="https://archive.org/details/turningmechanica03holtuoft/page/n7">Internet Archive</a></div>
+<h3> <strong>Turning and Mechanical Manipulation, Vol. 4</strong></h3>
 <p> Hand Or Simple Turning: Principles and Practice
 </p>
 <p><strong>Holtzapffel</strong>, John Jacob, 1881<br/>592 pages
@@ -402,7 +420,8 @@ I purchased a used (but very good quality) copy for $14.00.
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Holtzapffel-5.jpg"/></figure></div>
 </td><td>
-<strong>eBook</strong> <br class="clearboth"/> <a href="https://archive.org/details/HoltzapffelVol5_1884/page/n7">Internet Archive</a><h3> <strong>Turning and Mechanical Manipulation, Vol. 5</strong></h3>
+<div class="ebook"><strong>eBook</strong><br/><a href="https://archive.org/details/HoltzapffelVol5_1884/page/n7">Internet Archive</a></div>
+<h3> <strong>Turning and Mechanical Manipulation, Vol. 5</strong></h3>
 <p> The Principles and Practice of Ornamental or Complex Turning
 </p>
 <p><strong>Holtzapffel</strong>, John Jacob, 1884<br/>656 pages
