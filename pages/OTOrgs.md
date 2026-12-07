@@ -2,14 +2,14 @@
 title: "Organizations for Ornamental Turners"
 permalink: /OTOrgs/
 pmwiki: Main.OTOrgs
-last_modified: 2024-10-19
+last_modified: 2026-12-07
 ---
 
 ---
 
 Historically, we only looked at organizations which supported ornamental turning as being groups like these virtual clubs:
 
-* [**Ornamental Turners Group of Australia**](http://www.otga.org.au) (OTGA) is a group of ornamental turners down under. It is based in Australia and New Zeland.
+* [**Ornamental Turners Group of Australia**](https://www.otga.org.au/) (OTGA) is a group of ornamental turners down under. It is based in Australia and New Zeland.
 * [**Ornamental Turners International**](http://ornamentalturners.com) (OTI) is a chapter of the [American Association of Woodturners](http://www.woodturner.org) (AAW). It is based in the United States of America.
 * [**The Society of Ornamental Turners**](http://www.the-sot.com) (SOT) exists to encourage, develop, and promote the study and practice of the art of ornamental turning. It is based in the United Kingdom.
 
