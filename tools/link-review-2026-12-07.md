@@ -81,7 +81,7 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 - [x] https://lindowmachineworks.com/lindow-rose-engine-menu -> https://lindowroseengine.com/ - `BezelChuck` (now https://lindowroseengine.com/ - Rich)
 - [x] https://lindowmachineworks.com/lindow-rose-engine-menu/ -> https://lindowroseengine.com/ - `LevelingChuck`, `Lindow-WhiteRoseEngineLathe`, `MADELathe`, `PaperChuck`, `StraightlineChuck` (now https://lindowroseengine.com/ - Rich)
 - [x] https://lindowmachineworks.com/lindow-rose-engine-menu/lindow-rose-engine-accessories/ -> https://lindowroseengine.com/ - `CrossSlide`, `CurvilinearSlide`, `DomeChuck`, `DrillSpindle`, `EccentricCuttingFrame`, `Goniostat`, `LevelingChuck`, `ObliqueChuck`, `PaperChuck`, `Rosette`, `StraightlineChuck` (now https://lindowroseengine.com/ - Rich)
-- [ ] https://lwmcnc.com/cnc-systems/past-models/ornamental-mills/ -> https://legacywoodworking.com/ - `Reciprocrator`
+- [x] https://lwmcnc.com/cnc-systems/past-models/ornamental-mills/ -> https://legacywoodworking.com/ - `Reciprocrator` (link removed - Rich)
 - [ ] https://sites.google.com/site/tourdeforcewoodturning -> https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/tourdeforcewoodturning&followup=https://sites.google.com/site/tourdeforcewoodturning&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S421284958:1796671759641227 - `Books`
 - [x] https://www.skinnerinc.com -> https://skinner.bonhams.com/ - `GeometricChuck`, `HoltzapffelRoseEngineLathe` (links removed - Rich: the site is gone; credits kept as text)
 

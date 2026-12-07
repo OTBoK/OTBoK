@@ -61,7 +61,7 @@ David Lindow gave a great presentation on how this device works for The Society 
 
 #### Web Sites
 
-* Tim Krause created one for his [Legacy Ornamental Mill](https://lwmcnc.com/cnc-systems/past-models/ornamental-mills/), and has documented the results on [his web site](http://www.artscopes.com/legacyornamentalmill/tools/waveattachment/waveattachment.html).
+* Tim Krause created one for his Legacy Ornamental Mill, and has documented the results on [his web site](http://www.artscopes.com/legacyornamentalmill/tools/waveattachment/waveattachment.html).
 
 #### Presentations
 
