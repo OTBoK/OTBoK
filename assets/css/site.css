@@ -292,6 +292,20 @@ aside.boxed > :last-child { margin-bottom: 0; }
 .page-body td > p:first-child { margin-top: 0; }
 .page-body td > p:last-child { margin-bottom: 0; }
 
+/* ---- Formulas (MathML, drawn by the browser itself) --------------------- */
+
+.formula { margin: 1em 0 1em 2em; overflow-x: auto; }
+.formula math { font-size: 1.15em; }
+/* Multi-letter names (HLAL, AA%) stay upright, as browsers draw them anyway;
+   a one-letter name would otherwise turn italic. */
+.formula mi { font-style: normal; }
+
+/* A short list of what each symbol in a formula stands for. */
+dl.symbols { display: grid; grid-template-columns: max-content 1fr; gap: 2px 12px; margin: 1em 0 1em 2em; }
+dl.symbols dt { font-weight: bold; }
+dl.symbols dd { margin: 0; }
+dl.symbols dd::before { content: "= "; }
+
 /* ---- Home page A-Z index ------------------------------------------------ */
 
 .az-index { columns: 2 320px; column-gap: 48px; }

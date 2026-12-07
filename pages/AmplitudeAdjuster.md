@@ -70,53 +70,38 @@ An amplitude adjuster is a lever. By adjusting the pivot point (fulcrum), the ef
 
 The calculation for how the length of each of these segments of the lever's arms changes the movement is:
 
-<table class="layout"><tr><td>
-<p> 
-</p></td><td>
-<p><strong>HLAL</strong>
-</p></td><td>
-<p>= Headstock Lever Arm Length
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>AALAL</strong>
-</p></td><td>
-<p>= AA Lever Arm Length
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>RDD</strong>
-</p></td><td>
-<p>= Rubber Distance Down
-</p></td></tr></table>
+<dl class="symbols">
+  <dt>HLAL</dt><dd>Headstock Lever Arm Length</dd>
+  <dt>AALAL</dt><dd>AA Lever Arm Length</dd>
+  <dt>RDD</dt><dd>Rubber Distance Down</dd>
+</dl>
 
-<table class="layout"><tr><td rowspan="3">
-<p> 
-</p></td><td rowspan="3">
-<p>AA% =
-</p></td><td>
-<p>HLAL * (AALAL - RDD)
-</p></td><td rowspan="3">
-<ul><li>100%
-</li></ul></td></tr><tr><td>
-
-</td></tr><tr><td>
-<p>AALAL * (HLAL - RDD)
-</p></td></tr></table>
+<div class="formula" markdown="0">
+<math display="block">
+  <mrow>
+    <mi>AA%</mi><mo>=</mo>
+    <mfrac>
+      <mrow><mi>HLAL</mi><mo>&#x22C5;</mo><mo>(</mo><mi>AALAL</mi><mo>&#x2212;</mo><mi>RDD</mi><mo>)</mo></mrow>
+      <mrow><mi>AALAL</mi><mo>&#x22C5;</mo><mo>(</mo><mi>HLAL</mi><mo>&#x2212;</mo><mi>RDD</mi><mo>)</mo></mrow>
+    </mfrac>
+    <mo>&#x00D7;</mo><mn>100</mn><mi mathvariant="normal">%</mi>
+  </mrow>
+</math>
+</div>
 
 or
 
-<table class="layout"><tr><td rowspan="3">
-<p> 
-</p></td><td rowspan="3">
-<p>RDD =
-</p></td><td>
-<p>HLAL * AALAL * (1-AA%)
-</p></td></tr><tr><td>
-
-</td></tr><tr><td>
-<p>HLAL * (AALAL * AA%)
-</p></td></tr></table>
+<div class="formula" markdown="0">
+<math display="block">
+  <mrow>
+    <mi>RDD</mi><mo>=</mo>
+    <mfrac>
+      <mrow><mi>HLAL</mi><mo>&#x22C5;</mo><mi>AALAL</mi><mo>&#x22C5;</mo><mo>(</mo><mn>1</mn><mo>&#x2212;</mo><mi>AA%</mi><mo>)</mo></mrow>
+      <mrow><mi>HLAL</mi><mo>&#x2212;</mo><mi>AALAL</mi><mo>&#x22C5;</mo><mi>AA%</mi></mrow>
+    </mfrac>
+  </mrow>
+</math>
+</div>
 
 Based on those equations, the **AA Lever Arm** must not be at the axis of the headstock's rotation (i.e., the AA Lever Arm Length ≠ Headstock Lever Arm Length).
 
