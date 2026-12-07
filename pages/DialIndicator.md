@@ -11,4 +11,4 @@ last_modified: 2026-12-07
 
 As with machine shop operations, it is often necessary to achieve great accuracy. A Dial Indicator is often employed for this, and it is often held by a [Noga arm](../NogaArm/).
 
-More information is at this [Wikipedia entry](https://en.wikipedia.org/wiki/Indicator_%28distance_amplifying_instrument%29).
+More information is at this [Wikipedia entry](https://en.wikipedia.org/wiki/Indicator_(distance_amplifying_instrument)).
