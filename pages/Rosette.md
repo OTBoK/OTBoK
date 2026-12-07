@@ -31,7 +31,7 @@ Note: an [indexing wheel](../IndexingWheel/) could also be used to phase the ros
 
 ## Additional pictures of this device
 
-<figure class="frame center" style="width: 600px"><img alt="Set of 12 Rosettes Image courtesy Mandala Rose Works" loading="lazy" src="../assets/images/wiki/Rosettes.jpg"/><figcaption><strong>Set of 12 Rosettes</strong><br/><em>Image courtesy <a href="http://www.mandalaroseworks.com">Mandala Rose Works</a></em></figcaption></figure>
+<figure class="frame center" style="width: 600px"><img alt="Set of 12 Rosettes Image courtesy Mandala Rose Works" loading="lazy" src="../assets/images/wiki/Rosettes.jpg"/><figcaption><strong>Set of 12 Rosettes</strong><br/><em>Image courtesy <a href="https://web.archive.org/web/2020/http://www.mandalaroseworks.com/">Mandala Rose Works</a></em></figcaption></figure>
 
 ## Examples of this device in use
 

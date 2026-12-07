@@ -2,7 +2,7 @@
 title: "Dial Indicator"
 permalink: /DialIndicator/
 pmwiki: Main.DialIndicator
-last_modified: 2024-02-06
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -11,4 +11,4 @@ last_modified: 2024-02-06
 
 As with machine shop operations, it is often necessary to achieve great accuracy. A Dial Indicator is often employed for this, and it is often held by a [Noga arm](../NogaArm/).
 
-More information is at this [Wikipedia entry](https://en.m.wikipedia.org/wiki/Indicator_distance_amplifying_instrument).
+More information is at this [Wikipedia entry](https://en.wikipedia.org/wiki/Indicator_%28distance_amplifying_instrument%29).

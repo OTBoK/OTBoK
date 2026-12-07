@@ -27,28 +27,31 @@ The two 1749 Plumier PDFs now link to ArsMathematica.org (the source the page al
 - [x] https://https://youtu.be/qRc_jDJlDf8 - `StraightlineChuck`
 - [x] https://www.circuitousroot.com/artifice/machine-shop/ornamental-turning/literature/early/index.htmlf - `Books`
 
-## Gone (404, or the site no longer exists) - replace, point at the Internet Archive, or remove
+## Gone (404, or the site no longer exists) (done 07 December 2026)
 
-- [ ] http://billooms.com/sourceOT.html (404) - `CuttingFrame`
-- [ ] http://www.mandalaroseworks.com/product/rose_engine (404) - `MandalaRoseEngineLathe`
-- [ ] http://www.ornamentalturning.co.uk/Q.A.Brocade%20Machine.pdf (404) - `BrocadeMachine`
-- [ ] http://www.ornamentalturning.co.uk/book_list.htm (404) - `EpicycloidalCuttingFrame`, `Reciprocrator`, `Undulator`
-- [ ] http://www.ornamentalturning.co.uk/ellipse_chuck.pdf (404) - `ObliqueChuck`
-- [ ] http://www.otga.org.au (no such site) - `OTOrgs`
-- [ ] http://www.rogueturner.com/root/MDF_Rose_Engine.html (404) - `ApproachesForImplementingTheRoseEngineLathesMovement`, `MDFRoseEngineLathe`
-- [ ] http://www.rogueturner.com/root/Ornamental_Obsessions_files/CuttingFrames-Spring2008.pdf (404) - `CuttingFrame`
+Fixed addresses: Bill Ooms (`resourceOT.html`), the three Rose Engine News issues, Wikipedia. Internet Archive copies: rogueturner (2), Mandala (product page and the plain home links - the site now sells 3D-printer parts), turnersco, madelathe, Skinner, Accu-Finish (now forwards to a missing GRS page), the Books cover picture. Axminster: no copy anywhere, the credit links to axminstertools.com. The ornamentalturning.co.uk links already went to archived copies; otga.org.au answers again.
+
+
+- [x] http://billooms.com/sourceOT.html (404) - `CuttingFrame`
+- [x] http://www.mandalaroseworks.com/product/rose_engine (404) - `MandalaRoseEngineLathe`
+- [x] http://www.ornamentalturning.co.uk/Q.A.Brocade%20Machine.pdf (404) - `BrocadeMachine`
+- [x] http://www.ornamentalturning.co.uk/book_list.htm (404) - `EpicycloidalCuttingFrame`, `Reciprocrator`, `Undulator`
+- [x] http://www.ornamentalturning.co.uk/ellipse_chuck.pdf (404) - `ObliqueChuck`
+- [x] http://www.otga.org.au (no such site) - `OTOrgs`
+- [x] http://www.rogueturner.com/root/MDF_Rose_Engine.html (404) - `ApproachesForImplementingTheRoseEngineLathesMovement`, `MDFRoseEngineLathe`
+- [x] http://www.rogueturner.com/root/Ornamental_Obsessions_files/CuttingFrames-Spring2008.pdf (404) - `CuttingFrame`
 - [x] https://OrnamentalTurners.com/wiki/Images/PLUMIER-1749.pdf (404, now ArsMathematica.org) - `Books`
 - [x] https://OrnamentalTurners.com/wiki/Images/plumier-1701-l-art-de-tourner-google-lyon.pdf (404, fixed: lower-case images) - `Books`
-- [ ] https://accu-finish.com (404) - `Sharpening`
-- [ ] https://en.m.wikipedia.org/wiki/Indicator_distance_amplifying_instrument (404) - `DialIndicator`
-- [ ] https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v3n1.pdf (404) - `ArtistsOrnamentallyTurningArt`
-- [ ] https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v6n1.pdf (404) - `ArtistsOrnamentallyTurningArt`
-- [ ] https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v7n1.pdf (404) - `ArtistsOrnamentallyTurningArt`
-- [ ] https://madelathe.com/2016/04/24/an-amplitude-adjuster/ (404) - `AmplitudeAdjuster`
-- [ ] https://thefifty9.com/wp-content/uploads/2020/08/51-dZXrPqcL._AC_.jpg (404) - `Books`
-- [ ] https://turnersco.com/the-amazing-automaton-lathe/ (404) - `AutomatonLathe`
-- [ ] https://www.axminstertools.com/us/axminster-eccentric-spiralling-chuck-900093?glCountry=US&glCurrency=USD (404) - `EccentricChuck`
-- [ ] https://www.skinnerinc.com/auctions/2623M/lots/232 (404) - `HoltzapffelRoseEngineLathe`
+- [x] https://accu-finish.com (404) - `Sharpening`
+- [x] https://en.m.wikipedia.org/wiki/Indicator_distance_amplifying_instrument (404) - `DialIndicator`
+- [x] https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v3n1.pdf (404) - `ArtistsOrnamentallyTurningArt`
+- [x] https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v6n1.pdf (404) - `ArtistsOrnamentallyTurningArt`
+- [x] https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v7n1.pdf (404) - `ArtistsOrnamentallyTurningArt`
+- [x] https://madelathe.com/2016/04/24/an-amplitude-adjuster/ (404) - `AmplitudeAdjuster`
+- [x] https://thefifty9.com/wp-content/uploads/2020/08/51-dZXrPqcL._AC_.jpg (404) - `Books`
+- [x] https://turnersco.com/the-amazing-automaton-lathe/ (404) - `AutomatonLathe`
+- [x] https://www.axminstertools.com/us/axminster-eccentric-spiralling-chuck-900093?glCountry=US&glCurrency=USD (404) - `EccentricChuck`
+- [x] https://www.skinnerinc.com/auctions/2623M/lots/232 (404) - `HoltzapffelRoseEngineLathe`
 
 ## Other errors - check by hand
 

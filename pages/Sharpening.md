@@ -60,7 +60,7 @@ I have not done any testing with ornamental tools, but products like [Kent Grit 
 
 When sharpening by hand, a [Goniostat](../Goniostat/) is often used.
 
-The [Accu-Finish machine](https://accu-finish.com) has been used for years by machinists, and is also used by some ornamental turners. These machines use diamond wheels, or a ceramic lapping wheel with a diamond spray. This is a really great machine, especially as it has a built-in goniostat. But it can be a bit expensive.
+The [Accu-Finish machine](https://web.archive.org/web/20250120152834/https://accu-finish.com/) has been used for years by machinists, and is also used by some ornamental turners. These machines use diamond wheels, or a ceramic lapping wheel with a diamond spray. This is a really great machine, especially as it has a built-in goniostat. But it can be a bit expensive.
 
 I've found the [Tormek grinder](https://www.Tormek.com/) to meet my needs, though I did have to make some of my own jigs.
 

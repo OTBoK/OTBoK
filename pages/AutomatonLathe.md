@@ -19,4 +19,4 @@ This is considered the most dramatically ornate rose engine lathe from the eight
 
 #### Web Sites
 
-* [The Amazing Automaton Lathe](https://turnersco.com/the-amazing-automaton-lathe/) at [The Worshipful Company of Turners](https://turnersco.com/)
+* [The Amazing Automaton Lathe](https://web.archive.org/web/20240223123526/https://turnersco.com/the-amazing-automaton-lathe/) at [The Worshipful Company of Turners](https://turnersco.com/)

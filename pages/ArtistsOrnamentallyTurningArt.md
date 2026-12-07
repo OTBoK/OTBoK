@@ -2,7 +2,7 @@
 title: "Artists Ornamentally Turning Art"
 permalink: /ArtistsOrnamentallyTurningArt/
 pmwiki: Main.ArtistsOrnamentallyTurningArt
-last_modified: 2022-12-29
+last_modified: 2026-12-07
 ---
 
 ---
@@ -81,18 +81,18 @@ These artists make exceptional ornamentally turned works, and below are places w
 </li><li>Instagram - spintopjon
 </li><li><a href="https://ornamentalturners.org">Ornamental Turners International</a> Newsletter, Volume 15, No. 1 - February, 2008, pg. 1, 9
 </li><li><a href="https://ornamentalturners.org">Ornamental Turners International</a> Newsletter, Volume 15, No. 2 - Fall, 2008, pg. 10
-</li><li><a href="https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v7n1.pdf">Rose Engine News</a>, Volume 7, No. 1, Spring-Summer, 2016, pg, 1
+</li><li><a href="https://lindowmachineworksdotcom.files.wordpress.com/2016/07/lindow-white-rose-engine-news-v7n1.pdf">Rose Engine News</a>, Volume 7, No. 1, Spring-Summer, 2016, pg, 1
 </li></ul></li><li><strong>Saver, Geoff</strong>
 <ul><li><a href="https://ornamentalturners.org">Ornamental Turners International</a> Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 5
 </li></ul></li><li><strong>Seaton, Sam</strong>
-<ul><li>Spiral Pattern on a 10” Platter, <a href="https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v3n1.pdf">Rose Engine News</a>, Volume 3, No. 1 - Spring-Summer, 2012, pg, 21.
+<ul><li>Spiral Pattern on a 10” Platter, <a href="https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v3n1.pdf">Rose Engine News</a>, Volume 3, No. 1 - Spring-Summer, 2012, pg, 21.
 </li></ul></li><li><strong>Tiffany, Darren</strong>
 <ul><li><a href="https://ornamentalturners.org">Ornamental Turners International</a> Newsletter, Volume 27, No. 1 - May, 2020, pg. 4
 </li></ul></li><li><strong>Wells, Danny</strong>
-<ul><li>Design of Rose Engine Turned Art Work, <a href="https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v3n1.pdf">Rose Engine News</a>, Volume 3, No. 1 - Spring-Summer, 2012, pg, 18.
+<ul><li>Design of Rose Engine Turned Art Work, <a href="https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v3n1.pdf">Rose Engine News</a>, Volume 3, No. 1 - Spring-Summer, 2012, pg, 18.
 </li><li>LW Owner Wins National Wild Turkey Federation Grand Nationals Callmakers Contest, LW <a href="https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v2n1.pdf">Rose Engine News</a>, Volume 2, No. 1 - Spring-Summer, 2011, pg. 1
 </li></ul></li><li><strong>White Steve</strong>
-<ul><li><a href="https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v6n1.pdf">Rose Engine News</a>, Volume 6, No. 1, Spring-Summer, 2015, pg, 9.
+<ul><li><a href="https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v6n1.pdf">Rose Engine News</a>, Volume 6, No. 1, Spring-Summer, 2015, pg, 9.
 </li></ul></li><li><strong>Woodard, Andy</strong>
-<ul><li>Two Ornamental Boxes, <a href="https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v3n1.pdf">Rose Engine News</a>, Volume 3, No. 1 - Spring-Summer, 2012, pg, 14.
+<ul><li>Two Ornamental Boxes, <a href="https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v3n1.pdf">Rose Engine News</a>, Volume 3, No. 1 - Spring-Summer, 2012, pg, 14.
 </li></ul></li></ul></td></tr></table>

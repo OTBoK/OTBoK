@@ -15,7 +15,7 @@ They may be used, but you won't find them on eBay or Craig's List, and they aren
 
 <div class="indent" markdown="1">
 
-[Holtzapffel & Company Rose Engine Lathe No. 1636 and Cabinet of Accessories](https://www.skinnerinc.com/auctions/2623M/lots/232)
+[Holtzapffel & Company Rose Engine Lathe No. 1636 and Cabinet of Accessories](https://web.archive.org/web/20191014202340/https://www.skinnerinc.com/auctions/2623M/lots/232)
 
 </div>
 

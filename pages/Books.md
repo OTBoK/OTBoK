@@ -148,7 +148,7 @@ Where possible, I've included links to electronic publications so you can get ac
 <h3> <strong>Machinery's Handbook</strong></h3>
 <p><strong>Oberg</strong>, Erik; Jones, F.D.; and others
 </p>
-<figure class="frame right" style="width: 175px"><img alt="Machinist's Toolbox" loading="lazy" src="https://thefifty9.com/wp-content/uploads/2020/08/51-dZXrPqcL._AC_.jpg"/><figcaption><strong>Machinist's Toolbox</strong></figcaption></figure>
+<figure class="frame right" style="width: 175px"><img alt="Machinist's Toolbox" loading="lazy" src="https://web.archive.org/web/20250508023754im_/https://thefifty9.com/wp-content/uploads/2020/08/51-dZXrPqcL._AC_.jpg"/><figcaption><strong>Machinist's Toolbox</strong></figcaption></figure>
 <p>The latest edition is useful for many references, and it can be obtained directly from <a href="https://books.industrialpress.com/machinery-handbook/">Industrial Press</a>.
 </p>
 <p>Getting an older edition (like the one shown on the left) in addition to a newer one is recommended.  This book is closely affiliated with machinists, and the top center drawer on a machinist's toolbox was sized to hold this book.  As new reference information is added to newer editions, something else must be dropped out to ensure the book will fit into the machinist's toolbox.  Thusly, some reference tables which are useful to the maker using or maintainer of old machines may be missing in newer editions.

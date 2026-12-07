@@ -7,7 +7,7 @@ last_modified: 2026-12-07
 
 ## Overview
 
-<div class="figure-stack right" style="width: 200px"><figure class="frame stacked"><a href="../assets/images/wiki/CuttingFrame-Horizontal.jpg"><img alt="Horizontal Cutting Frame Image courtesy Bill Ooms" loading="lazy" src="../assets/images/wiki/CuttingFrame-Horizontal.jpg"/></a><figcaption><strong>Horizontal Cutting Frame</strong><br/><small><em>Image courtesy <a href="http://billooms.com/sourceOT.html">Bill Ooms</a></em></small></figcaption></figure><figure class="frame stacked"><a href="../assets/images/wiki/CuttingFrame.jpeg"><img alt="Universal Cutting Frame Image courtesy Bill Ooms" loading="lazy" src="../assets/images/wiki/CuttingFrame.jpeg"/></a><figcaption><strong>Universal Cutting Frame</strong><br/><small><em>Image courtesy <a href="http://billooms.com/sourceOT.html">Bill Ooms</a></em></small></figcaption></figure><figure class="frame stacked"><a href="../assets/images/wiki/UCF.png"><img alt="Small Universal Cutting Frame Image courtesy Fred Armbruster" loading="lazy" src="../assets/images/wiki/UCF.png"/></a><figcaption><strong>Small Universal Cutting Frame</strong><br/><small><em>Image courtesy Fred Armbruster</em></small></figcaption></figure></div>
+<div class="figure-stack right" style="width: 200px"><figure class="frame stacked"><a href="../assets/images/wiki/CuttingFrame-Horizontal.jpg"><img alt="Horizontal Cutting Frame Image courtesy Bill Ooms" loading="lazy" src="../assets/images/wiki/CuttingFrame-Horizontal.jpg"/></a><figcaption><strong>Horizontal Cutting Frame</strong><br/><small><em>Image courtesy <a href="https://www.billooms.com/resourceOT.html">Bill Ooms</a></em></small></figcaption></figure><figure class="frame stacked"><a href="../assets/images/wiki/CuttingFrame.jpeg"><img alt="Universal Cutting Frame Image courtesy Bill Ooms" loading="lazy" src="../assets/images/wiki/CuttingFrame.jpeg"/></a><figcaption><strong>Universal Cutting Frame</strong><br/><small><em>Image courtesy <a href="https://www.billooms.com/resourceOT.html">Bill Ooms</a></em></small></figcaption></figure><figure class="frame stacked"><a href="../assets/images/wiki/UCF.png"><img alt="Small Universal Cutting Frame Image courtesy Fred Armbruster" loading="lazy" src="../assets/images/wiki/UCF.png"/></a><figcaption><strong>Small Universal Cutting Frame</strong><br/><small><em>Image courtesy Fred Armbruster</em></small></figcaption></figure></div>
 
 The cutting frame is similar to a circular saw or a router in the way it works: It has a spinning cutter which is engaged with the wood to cut into it.
 
@@ -50,7 +50,7 @@ There are two types of cutters,
 
 #### Carbide insert cutters
 
-<figure class="frame right" style="width: 100px"><a href="../assets/images/wiki/CarbideCutter.png"><img alt="Carbide Cutter Image courtesy Bill Ooms" loading="lazy" src="../assets/images/wiki/CarbideCutter.png"/></a><figcaption><strong>Carbide Cutter</strong><br/><small><em>Image courtesy</em></small><br/><small><em><a href="http://billooms.com/sourceOT.html">Bill Ooms</a></em></small></figcaption></figure>
+<figure class="frame right" style="width: 100px"><a href="../assets/images/wiki/CarbideCutter.png"><img alt="Carbide Cutter Image courtesy Bill Ooms" loading="lazy" src="../assets/images/wiki/CarbideCutter.png"/></a><figcaption><strong>Carbide Cutter</strong><br/><small><em>Image courtesy</em></small><br/><small><em><a href="https://www.billooms.com/resourceOT.html">Bill Ooms</a></em></small></figcaption></figure>
 
 These are triangular pieces of carbide held by a screw in the brass cutter head. They are similiar to ones used on a metal lathe. An example is shown in the picture to the right.
 
@@ -66,7 +66,7 @@ A larger corner radius "blurs" the definition, and that may be what you want as 
 
 #### Fly cutters
 
-<figure class="frame right" style="width: 100px"><a href="../assets/images/wiki/FlyCutter.png"><img alt="Fly Cutter Image courtesy Bill Ooms" loading="lazy" src="../assets/images/wiki/FlyCutter.png"/></a><figcaption><strong>Fly Cutter</strong><br/><small><em>Image courtesy</em></small><br/><small><em><a href="http://billooms.com/sourceOT.html">Bill Ooms</a></em></small></figcaption></figure>
+<figure class="frame right" style="width: 100px"><a href="../assets/images/wiki/FlyCutter.png"><img alt="Fly Cutter Image courtesy Bill Ooms" loading="lazy" src="../assets/images/wiki/FlyCutter.png"/></a><figcaption><strong>Fly Cutter</strong><br/><small><em>Image courtesy</em></small><br/><small><em><a href="https://www.billooms.com/resourceOT.html">Bill Ooms</a></em></small></figcaption></figure>
 
 Advantages of using fly cutters include:
 
@@ -437,7 +437,7 @@ Ed French developed a UCF which can be 3D-printed. The files needed are on his [
 
 * "A Methodology for Evaluating Carbide Inserts" by Bill Ooms. *[Ornamental Turners International](https://OrnamentalTurners.org) Newsletter*, Volume 21, No. 1 - Spring, 2014, pg. 27
 * "A Note on Cutting Frame Bearings"  by David Lindow. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 29, Special Edition 2 - December, 2022, pg. 35
-* "[The Cutting Edge of OT](http://www.rogueturner.com/root/Ornamental_Obsessions_files/CuttingFrames-Spring2008.pdf)" by Jon Magill. This article has more pictures and details. [AAW](https://www.woodturner.org/)'s magazine, *American Woodturner* in Spring 2008, pages 32-35.
+* "[The Cutting Edge of OT](https://web.archive.org/web/20220127163344/http://rogueturner.com/root/Ornamental_Obsessions_files/CuttingFrames-Spring2008.pdf)" by Jon Magill. This article has more pictures and details. [AAW](https://www.woodturner.org/)'s magazine, *American Woodturner* in Spring 2008, pages 32-35.
 * "Interchangeable Cutting Frames for the Cler Lathe" by Boyko Varney. *[Ornamental Turners International](https://OrnamentalTurners.org) Newsletter*, Volume 10, No. 3 - October, 2003, pg. 2
 * "[Lindow Rose Engine Alignment Procedures](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf)," Section 2, pg. 1
 * "Spencer Drills and Cutters" by (unknown). *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/07/lindow-white-rose-engine-news-v7n1.pdf)*, Volume 7, No. 1, Spring-Summer, 2017, pg, 12.
