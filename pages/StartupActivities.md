@@ -454,5 +454,5 @@ Even when you think everything is perfect and ready to go, doing a test cut is s
 
 #### Books and Papers
 
-* [Printable Copy](https://mdfre2.colvintools.com/Documents/RE-Setup-Checklist.pdf) of this
+* A printable copy of these startup activities is in <cite>[The Ornamental Turner's Handy Book](https://rosetta.colvintools.com/Documents/OTHB.pdf)</cite>.
 * The [Lindow Rose Engine Alignment Procedures](https://lindowroseengine.com/wp-content/uploads/2024/11/LRE-re-alignment-procedures.pdf) document is also quite useful.
