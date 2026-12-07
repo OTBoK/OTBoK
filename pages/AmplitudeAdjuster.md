@@ -70,6 +70,10 @@ An amplitude adjuster is a lever. By adjusting the pivot point (fulcrum), the ef
 
 The calculation for how the length of each of these segments of the lever's arms changes the movement is:
 
+HLAL = Headstock Lever Arm Length
+AALAL = AA Lever Arm Length
+RDD = Rubber Distance Down
+
 <dl class="symbols">
   <dt>HLAL</dt><dd>Headstock Lever Arm Length</dd>
   <dt>AALAL</dt><dd>AA Lever Arm Length</dd>
