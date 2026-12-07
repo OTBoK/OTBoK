@@ -15,7 +15,7 @@ The lathes below are shown in order of popularity based on commentary from users
 
 The [MDF Rose Engine Lathe](../MDFRoseEngineLathe/)  is oftentimes how people get started in this craft / hobby. This machine may look pretty basic, but don't be fooled. There are some very awesome aspects to this machine.
 
-<table class="layout"><tr><td>
+<table class="layout halves"><tr><td>
 <p><strong>Advantages</strong>
 </p></td><td>
 <p><strong>Disadvantages</strong>
