@@ -98,7 +98,7 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 - [x] https://www.amanatool.com/products/router-bits/router-bit-parts-accessories/high-precision-router-collet-reducers.html?rb_diameter=3968&rb_shank=2987 (403) - `MakingACuttingFrame` (works - Rich)
 - [x] https://www.carterproducts.com/ (403) - `SphericalSlide` (works - Rich)
 - [ ] https://www.carterproducts.com/turning-tools/perfect-sphere (403) - `SphericalSlide`
-- [ ] https://www.freepatentsonline.com/5435215.pdf (403) - `OTNoRE`
+- [x] https://www.freepatentsonline.com/5435215.pdf (403) - `OTNoRE` (works - Rich)
 - [x] (replaced 07 December 2026 by assets/images/photos/BarleyCorns.jpg, Wikimedia Commons, CC BY-SA 2.0 KR) https://www.graincentral.com/wp-content/uploads/2020/02/barley-018.jpg (403) - `Barleycorn`, `ECFOnFlatSurfaces`, `ECFOnRoundSurfaces`
 - [ ] https://www.merriam-webster.com/dictionary/matte (403) - `Graining`
 - [ ] https://www.omc-stepperonline.com/digital-stepper-driver-1-0-4-2a-20-50vdc-for-nema-17-23-24-stepper-motor-dm542t (403) - `ELFOS`
