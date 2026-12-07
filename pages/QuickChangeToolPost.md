@@ -23,7 +23,7 @@ The most common type of quick change tool post is an Aloris style (shown on the 
 
 These can be purchased as either piston style and wedge style.
 
-<div class="figure-stack center"><figure class="frame stacked"><a href="../assets/images/wiki/QCTP-Piston.png"><img alt="Piston Style" loading="lazy" src="../assets/images/wiki/QCTP-Piston.png"/></a><figcaption><strong>Piston Style</strong></figcaption></figure><figure class="frame stacked"><a href="../assets/images/wiki/QCTP-Wedge.png"><img alt="Wedge Style" loading="lazy" src="../assets/images/wiki/QCTP-Wedge.png"/></a><figcaption><strong>Wedge Style</strong></figcaption></figure></div>
+<div class="figure-row"><figure class="frame" style="width: 250px"><a href="../assets/images/wiki/QCTP-Piston.png"><img alt="Piston Style" loading="lazy" src="../assets/images/wiki/QCTP-Piston.png"/></a><figcaption><strong>Piston Style</strong></figcaption></figure><figure class="frame" style="width: 250px"><a href="../assets/images/wiki/QCTP-Wedge.png"><img alt="Wedge Style" loading="lazy" src="../assets/images/wiki/QCTP-Wedge.png"/></a><figcaption><strong>Wedge Style</strong></figcaption></figure></div>
 
 <cite>Fun fact</cite>: "Aloris" comes from the creator's family name, Sirola, spelled backward.
 

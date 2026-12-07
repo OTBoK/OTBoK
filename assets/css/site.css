@@ -248,7 +248,9 @@ figure.frame.center, .figure-stack.center { margin-left: auto; margin-right: aut
 
 /* Pictures side by side, wrapping onto the next line when the page is narrow */
 .figure-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 1em 0; clear: both; }
-.figure-row figure.frame { margin: 0; }
+.figure-row figure.frame { margin: 0; display: flex; flex-direction: column; }
+/* a shorter picture is centred in its frame, and every caption sits on the bottom line */
+.figure-row figure.frame > a, .figure-row figure.frame > img { margin: auto 0; }
 
 @media (max-width: 600px) {
   figure.frame.right, figure.frame.left,
