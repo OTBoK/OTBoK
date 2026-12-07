@@ -2,7 +2,7 @@
 title: "Barley Corn"
 permalink: /Barleycorn/
 pmwiki: Main.Barleycorn
-last_modified: 2024-02-23
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -15,7 +15,7 @@ Using an [eccentric cutting frame](../EccentricCuttingFrame/), similar patterns 
 
 From experience, when designs are cut into the side of a piece, the design is called a *barley corn*, and when cut into the end of a piece, the pattern is called a *turk's head*.
 
-<figure class="frame left" style="width: 200px"><a href="https://www.graincentral.com/wp-content/uploads/2020/02/barley-018.jpg"><img alt="Barley corns" loading="lazy" src="https://www.graincentral.com/wp-content/uploads/2020/02/barley-018.jpg"/></a><figcaption><strong>Barley corns</strong></figcaption></figure>
+<figure class="frame left" style="width: 200px"><a href="../assets/images/photos/BarleyCorns.jpg"><img alt="Three husked barley corns" loading="lazy" src="../assets/images/photos/BarleyCorns.jpg"/></a><figcaption><strong>Barley corns</strong><br/><small>Image courtesy National Institute of Korean Language<br/><a href="https://commons.wikimedia.org/wiki/File:Barley_grains_2.jpg">CC BY-SA 2.0 KR</a></small></figcaption></figure>
 
 That convention seems to be fairly fluid, and *barley corn* often gets applied to designs cut into the end of a piece.
 

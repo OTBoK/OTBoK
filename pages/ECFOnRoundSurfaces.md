@@ -2,14 +2,14 @@
 title: "ECF on Round Surfaces"
 permalink: /ECFOnRoundSurfaces/
 pmwiki: Main.ECFOnRoundSurfaces
-last_modified: 2024-11-19
+last_modified: 2026-12-07
 ---
 
 ## Overview
 
 <div class="figure-stack right"><figure class="frame stacked"><a href="../assets/images/wiki/BarleyCornEdge.png"><img alt="Design cut into the side of a piece" loading="lazy" src="../assets/images/wiki/BarleyCornEdge.png"/></a><figcaption><strong>Design cut into</strong><br/><strong>the side of a piece</strong></figcaption></figure><figure class="frame stacked"><a href="../assets/images/wiki/EccentricCuttingFrameResults.jpg"><img alt="Design cut into the end of a piece" loading="lazy" src="../assets/images/wiki/EccentricCuttingFrameResults.jpg"/></a><figcaption><strong>Design cut into</strong><br/><strong>the end of a piece</strong></figcaption></figure></div>
 
-<figure class="frame left" style="width: 200px"><a href="https://www.graincentral.com/wp-content/uploads/2020/02/barley-018.jpg"><img alt="Barley corns" loading="lazy" src="https://www.graincentral.com/wp-content/uploads/2020/02/barley-018.jpg"/></a><figcaption><strong>Barley corns</strong></figcaption></figure>
+<figure class="frame left" style="width: 200px"><a href="../assets/images/photos/BarleyCorns.jpg"><img alt="Three husked barley corns" loading="lazy" src="../assets/images/photos/BarleyCorns.jpg"/></a><figcaption><strong>Barley corns</strong><br/><small>Image courtesy National Institute of Korean Language<br/><a href="https://commons.wikimedia.org/wiki/File:Barley_grains_2.jpg">CC BY-SA 2.0 KR</a></small></figcaption></figure>
 
 Barley corns are the part harvested from the barley plant. When de-husked, the corns look like the picture to the left.
 

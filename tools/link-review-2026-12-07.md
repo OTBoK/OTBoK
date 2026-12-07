@@ -96,7 +96,7 @@ The two 1749 Plumier PDFs now link to ArsMathematica.org (the source the page al
 - [ ] https://www.carterproducts.com/ (403) - `SphericalSlide`
 - [ ] https://www.carterproducts.com/turning-tools/perfect-sphere (403) - `SphericalSlide`
 - [ ] https://www.freepatentsonline.com/5435215.pdf (403) - `OTNoRE`
-- [ ] https://www.graincentral.com/wp-content/uploads/2020/02/barley-018.jpg (403) - `Barleycorn`, `ECFOnFlatSurfaces`, `ECFOnRoundSurfaces`
+- [x] (replaced 07 December 2026 by assets/images/photos/BarleyCorns.jpg, Wikimedia Commons, CC BY-SA 2.0 KR) https://www.graincentral.com/wp-content/uploads/2020/02/barley-018.jpg (403) - `Barleycorn`, `ECFOnFlatSurfaces`, `ECFOnRoundSurfaces`
 - [ ] https://www.merriam-webster.com/dictionary/matte (403) - `Graining`
 - [ ] https://www.omc-stepperonline.com/digital-stepper-driver-1-0-4-2a-20-50vdc-for-nema-17-23-24-stepper-motor-dm542t (403) - `ELFOS`
 - [ ] https://www.ornamentalturners.org (403) - `OTINewsletter`
@@ -108,6 +108,6 @@ The two 1749 Plumier PDFs now link to ArsMathematica.org (the source the page al
 ## From the conversion report (`source/conversion-report.md`)
 
 - [ ] Materials: 17 wood links (Ash, Boxwood, ...) were left as plain text - the Wood-*.html pages weren't converted. Add pages, link elsewhere, or leave as text.
-- [ ] Pictures that couldn't be copied: the barleycorn photo (graincentral.com, 403) and a book cover on Books (thefifty9.com, 404).
+- [ ] Pictures that couldn't be copied: the barleycorn photo (graincentral.com, 403 - replaced 07 December 2026) and a book cover on Books (thefifty9.com, 404).
 - [ ] About 60 tables kept from the wiki's layout tables - read each page listed in the report to see it looks right.
 - [x] Amplitude Adjuster formulas - now MathML (07 December 2026).
