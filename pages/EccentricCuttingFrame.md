@@ -69,7 +69,7 @@ The book, <cite>The Rose Engine Lathe</cite> by Norman Tweddle, has some great e
 * "A High Speed Eccentric Cutter" by Fred Armbruster.
   * *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 6, No. 2 - Fall, 1999, pg. 1
   * *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 20, No. 2 - Fall, 2013, pg. 18
-* "[Lindow Rose Engine Alignment Procedures](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf)," Section 2, pg. 4 & pg. 8
+* "[Lindow Rose Engine Alignment Procedures](https://lindowroseengine.com/wp-content/uploads/2024/11/LRE-re-alignment-procedures.pdf)," Section 2, pg. 4 & pg. 8
 
 #### Books and Papers
 

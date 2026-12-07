@@ -96,7 +96,7 @@ Steve White has a series of lessons, and they are great to watch for ideas. You 
 * "A Computerized Ornamental Lathe" by Bill Ooms. *[Ornamental Turners International](https://OrnamentalTurners.org) Newsletter*, Volume 18, No. 2 - June, 2011, pg. 2
 * "The Birmingham Museum Collection of Patterning Machines" by John Edwards. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 136, Summer, 2017, pg. 16
 * "Deep Cutting Into metal On the Straight Line Machine and the Rose Engine" by John Moorhouse. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 144, Spring 2021, pg. 14
-* "Double Spindle Modification" by Steve White. *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v6n2.pdf)*, Volume 6, No. 2, Fall-Winter, 2015-16, pg, 6.
+* "Double Spindle Modification" by Steve White. *[Rose Engine News](https://lindowroseengine.com/wp-content/uploads/2024/07/lwre-news-v6n2.pdf)*, Volume 6, No. 2, Fall-Winter, 2015-16, pg, 6.
 * "The Birmingham Museum Collection of Patterning Machines" by John Edwards. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 136, Summer, 2017, pg. 16
 * "Deep Cutting into Metal on the Straight Line Machine and the Rose Engine" by John Moorhouse. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 144, Spring, 2021, pg. 14
 * "Evans No. 1292 and Holtzapffel Eccentric Rosework Apparatus" by Nicholas Edwards. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 141, Autumn, 2019, pg. 23
@@ -116,11 +116,11 @@ Steve White has a series of lessons, and they are great to watch for ideas. You 
 * "Precise Rose Engine Patterns" by Bill Ooms. *[Ornamental Turners International](https://OrnamentalTurners.org) Newsletter*, Volume 17, No. 3 - Fall, 2010, pg. 10
 * "Reframing of H&D 1213" by Richard Boughton. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 141, Autumn, 2019, pg. 28
 * "Richard L. Ketchen's Rose Engine Restoration" by (unknown). *[Ornamental Turners International](https://OrnamentalTurners.org) Newsletter*, Volume 5, No. 2 - December, 1998, pg. 1
-* "Rose Engine Modifications - Second Spindle, Geometric Chuck, Amplitude Pointer, and 8 Bump Cross" by Steve White. *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v6n1.pdf)*, Volume 6, No. 1, Spring-Summer, 2015, pg, 11.
+* "Rose Engine Modifications - Second Spindle, Geometric Chuck, Amplitude Pointer, and 8 Bump Cross" by Steve White. *[Rose Engine News](https://lindowroseengine.com/wp-content/uploads/2024/07/lre-news-v6n1.pdf)*, Volume 6, No. 1, Spring-Summer, 2015, pg, 11.
 * "Rose-Engine Turning" by Jon Magill. *[Ornamental Turners International](https://OrnamentalTurners.org) Newsletter*, Volume 14, No. 2 - September, 2007, pg. 3
 * "A Standard High-Class Ornamental Lathe - I," by J.H. Evans. Published in *English Mechanic and World of Science* #1496, 24 November 1893
 * "The Tyntesfield Lathe" by John Edwards. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 136, Summer, 2017, pg. 2
-* "Useful Lindow Rose Engine Facts and Constants" by Roy Lindley with additions by David Lindow & Brian Clarry. *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v5n2.pdf)*, Volume 5, No. 2, Fall-Winter, 2014-15, pg, 20.
+* "Useful Lindow Rose Engine Facts and Constants" by Roy Lindley with additions by David Lindow & Brian Clarry. *[Rose Engine News](https://lindowroseengine.com/wp-content/uploads/2024/07/lwre-news-v5n2.pdf)*, Volume 5, No. 2, Fall-Winter, 2014-15, pg, 20.
 
 #### Books and Papers
 

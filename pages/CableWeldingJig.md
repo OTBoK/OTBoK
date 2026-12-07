@@ -69,5 +69,5 @@ With this version, you need to swap out the cable holders, based on the cable yo
 
 #### Published Articles
 
-* "A Welding Jig for Rose Engine Belting" by Fred Holder. *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/lindow-white-rose-engine-news-v7n21.pdf)*, Volume 7, No. 2, Fall-Winter, 2016-7, pg, 21.
-* "Welding Round Belting" by John Tarpley. *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/lindow-white-rose-engine-news-v7n21.pdf)*, Volume 7, No. 2, Fall-Winter, 2016-7, pg, 21.
+* "A Welding Jig for Rose Engine Belting" by Fred Holder. *[Rose Engine News](https://lindowroseengine.com/wp-content/uploads/2024/07/lwre-news-v7n21.pdf)*, Volume 7, No. 2, Fall-Winter, 2016-7, pg, 21.
+* "Welding Round Belting" by John Tarpley. *[Rose Engine News](https://lindowroseengine.com/wp-content/uploads/2024/07/lwre-news-v7n21.pdf)*, Volume 7, No. 2, Fall-Winter, 2016-7, pg, 21.

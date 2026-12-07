@@ -69,7 +69,7 @@ Ed French developed a drill spindle which can be mostly 3D-printed. The files ne
 * "Precision Drill Frame Construction" by Bill Ooms. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 22, No. 2 - November, 2015, pg. 18
 * "Spencer Drills and Cutters" by (unknown).
   * *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 24, No. 1 - Spring, 2017, pg. 25
-  * *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/07/lindow-white-rose-engine-news-v7n1.pdf)*, Volume 7, No. 1, Spring-Summer, 2017, pg, 12.
+  * *[Rose Engine News](https://lindowroseengine.com/wp-content/uploads/2024/07/lwre-news-v7n1.pdf)*, Volume 7, No. 1, Spring-Summer, 2017, pg, 12.
 
 #### Books and Papers
 

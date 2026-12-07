@@ -70,8 +70,8 @@ There are also some great articles and presentations noted below which are worth
 
 #### Published Articles
 
-* "Aligning the Hardinge Slide Rest On A L-W Rose Engine" by Brian Clarry. *[LW Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v2n1.pdf)*, Volume 2, No. 1 - Spring-Summer, 2011, pg. 4
-* "[Lindow Rose Engine Alignment Procedures](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf)," Section 4, pg. 1
+* "Aligning the Hardinge Slide Rest On A L-W Rose Engine" by Brian Clarry. *[LW Rose Engine News](https://lindowroseengine.com/wp-content/uploads/2024/07/lwre-news-v2n1.pdf)*, Volume 2, No. 1 - Spring-Summer, 2011, pg. 4
+* "[Lindow Rose Engine Alignment Procedures](https://lindowroseengine.com/wp-content/uploads/2024/11/LRE-re-alignment-procedures.pdf)," Section 4, pg. 1
 * "Slide Rest Construction Project: Engine Turning with a Cross Slide," by Steve White.*[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 19, No. 1 - Spring, 2012, pg. 7
 
 #### Presentations

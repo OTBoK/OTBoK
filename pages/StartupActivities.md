@@ -192,7 +192,7 @@ The most accurate way to do this is with a dial indicator measuring against a st
 
 #### Note Regarding the Lindow-White Rose Engine
 
-The directions for doing this on a Lindow-White rose engine are in the [Lindow Rose Engine Alignment Procedures](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf), Section 4, pg. 1.
+The directions for doing this on a Lindow-White rose engine are in the [Lindow Rose Engine Alignment Procedures](https://lindowroseengine.com/wp-content/uploads/2024/11/LRE-re-alignment-procedures.pdf), Section 4, pg. 1.
 
 ### Curvilinear Slide
 
@@ -309,7 +309,7 @@ One recommendation is to affix a scrap of wood to the end of the object and make
 
 ### Additional Notes
 
-The directions for aligning the cutting frame and eccentric cutting frame are in the [Lindow Rose Engine Alignment Procedures](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf). There are a number of references, so be sure to read the complete document.
+The directions for aligning the cutting frame and eccentric cutting frame are in the [Lindow Rose Engine Alignment Procedures](https://lindowroseengine.com/wp-content/uploads/2024/11/LRE-re-alignment-procedures.pdf). There are a number of references, so be sure to read the complete document.
 
 ### Artistic Note
 
@@ -455,4 +455,4 @@ Even when you think everything is perfect and ready to go, doing a test cut is s
 #### Books and Papers
 
 * [Printable Copy](https://mdfre2.colvintools.com/Documents/RE-Setup-Checklist.pdf) of this
-* The [Lindow Rose Engine Alignment Procedures](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf) document is also quite useful.
+* The [Lindow Rose Engine Alignment Procedures](https://lindowroseengine.com/wp-content/uploads/2024/11/LRE-re-alignment-procedures.pdf) document is also quite useful.

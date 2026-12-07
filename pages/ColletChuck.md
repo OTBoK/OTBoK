@@ -46,4 +46,4 @@ Wooden collets, based on Colin Hovland's article, [Wooden Collets for a Scroll C
 
 #### Published Articles
 
-* "Introduction to Collets" by David Lindow. *[LW Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v2n2.pdf)*, Volume 2, No. 2 - Autumn-Winter, 2011, pg. 11
+* "Introduction to Collets" by David Lindow. *[LW Rose Engine News](https://lindowroseengine.com/wp-content/uploads/2024/07/lwre-news-v2n2.pdf)*, Volume 2, No. 2 - Autumn-Winter, 2011, pg. 11

@@ -70,7 +70,7 @@ I've found the [Tormek grinder](https://www.Tormek.com/) to meet my needs, thoug
 
 * "[Build an Overhead Drive](https://OrnamentalTurners.com/wiki/images/AW-23-1-Build-An-Overhead-Drive.pdf)," by Jon Magill. [American Association of Woodturners](https://www.woodturner.org/)' *American Woodturner*, Volume 23, #1 - Spring 2008, pg 30
 * "Fixed Tool Technique on a Rose Engine" by Al Collins. Al gets into how he sharpens his fixed tools in this article. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 27, No. 2 - October, 2020, pg. 4
-* "Preparation of Cutters for LE Cutting Frame" by John Tarpley. *[LW Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v1n1.pdf)*, Volume 1, No. 1</a> - Spring-Summer, 2010, pg. 7
+* "Preparation of Cutters for LE Cutting Frame" by John Tarpley. *[LW Rose Engine News](https://lindowroseengine.com/wp-content/uploads/2024/07/lwre-news-v1n1.pdf)*, Volume 1, No. 1</a> - Spring-Summer, 2010, pg. 7
 
 #### Books and Papers
 

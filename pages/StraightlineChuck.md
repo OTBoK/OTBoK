@@ -34,8 +34,8 @@ Current-day ones are commonly built with an [oblique chuck](../ObliqueChuck/) in
 
 #### Published Articles
 
-* "Dome Chuck to Straightline Kit" by (unknown). *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n2.pdf)*, Volume 4, No. 2, Tool Bonus Issue, 2014, pg, 6.
-* "Straightline Chuck" by (unknown). *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n2.pdf)*, Volume 4, No. 2, Tool Bonus Issue, 2014, pg, 6.
+* "Dome Chuck to Straightline Kit" by (unknown). *[Rose Engine News](https://lindowroseengine.com/wp-content/uploads/2024/07/lwre-news-v4n2.pdf)*, Volume 4, No. 2, Tool Bonus Issue, 2014, pg, 6.
+* "Straightline Chuck" by (unknown). *[Rose Engine News](https://lindowroseengine.com/wp-content/uploads/2024/07/lwre-news-v4n2.pdf)*, Volume 4, No. 2, Tool Bonus Issue, 2014, pg, 6.
 
 #### Books and Papers
 

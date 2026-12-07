@@ -23,8 +23,8 @@ For more information, see the article about [Guilloché](../Guilloche/).
 * "Deep Cutting into Metal on the Straight Line Machine and the Rose Engine" by John Moorhouse. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 144, Spring, 2021, pg. 14
 * "Diamond Cutting Tool" by John Moorhouse. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 141, Autumn, 2019, pg. 25
 * "Engine Turned Embossed Leather Book Covers" by Nicholas Edwards. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 142, Spring, 2020, pg. 26
-* "Engine Turning and the Development of the Lindow Rose Engine Lathe" by David Lindow. *[LW Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v2n2.pdf)*, Volume 2, No. 2 - Autumn-Winter, 2011, pg. 11
-* "Guilloché Turning" by (unknown). *[LW Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v4n3.pdf)*, Volume 4, No. 3, Winter, 2013-4, pg, 12
+* "Engine Turning and the Development of the Lindow Rose Engine Lathe" by David Lindow. *[LW Rose Engine News](https://lindowroseengine.com/wp-content/uploads/2024/07/lwre-news-v2n2.pdf)*, Volume 2, No. 2 - Autumn-Winter, 2011, pg. 11
+* "Guilloché Turning" by (unknown). *[LW Rose Engine News](https://lindowroseengine.com/wp-content/uploads/2024/07/lre-news-v4n3.pdf)*, Volume 4, No. 3, Winter, 2013-4, pg, 12
 * "High-end Horological Finishing & Designing 'Geo-Flowers' with a Geometric Chuck" by Joshua Salesin. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 144, Spring, 2021, pg. 21
 * "High-end Horological Finishing & Decoration" by Giulio Papi and Caroline Seamier. Book reviewed by John D.H. Mayeron. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 20, No. 3 - Fall-Winter, 2013, pg. 32
 * "Lienhard & Co -- A History" by Nicholas Edwards. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 142, Spring, 2020, pg. 9

@@ -33,7 +33,7 @@ Some brands of straight line engines include :
 #### Published Articles
 
 * "Art, History, and Processes of Guilloché Engraving" by G. Phil Poirier. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 27, Special Edition - April, 2020, pg. 3
-* "Guilloché Turning" by (unknown). *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v4n3.pdf)*, Volume 4, No. 3, Winter, 2013-4, pg, 12.
+* "Guilloché Turning" by (unknown). *[Rose Engine News](https://lindowroseengine.com/wp-content/uploads/2024/07/lre-news-v4n3.pdf)*, Volume 4, No. 3, Winter, 2013-4, pg, 12.
 
 #### Books
 

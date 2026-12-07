@@ -17,7 +17,7 @@ In this video, [ornamental turning crossing wheel intro](https://youtu.be/xxszpe
 
 <figure class="frame right" style="width: 200px"><a href="../assets/images/wiki/PhasingIndicator.png"><img alt="" loading="lazy" src="../assets/images/wiki/PhasingIndicator.png"/></a></figure>
 
-John Calver sent an idea in to the *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n1.pdf)* ,Volume 4, No. 1 - Spring-Summer, 2013, pg, 19:
+John Calver sent an idea in to the *[Rose Engine News](https://lindowroseengine.com/wp-content/uploads/2024/07/lwre-news-v4n1.pdf)* ,Volume 4, No. 1 - Spring-Summer, 2013, pg, 19:
 
 <div class="indent" markdown="1">
 
@@ -29,9 +29,9 @@ John Calver sent an idea in to the *[Rose Engine News](https://lindowmachinework
 
 #### Published Articles
 
-* "Crossing Wheel Pre-Development" by Steve White. *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v5n1.pdf)*, Volume 5, No. 1, Spring-Summer, 2014, pg, 19.
-* "[Lindow Rose Engine Alignment Procedures](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf)," Section 1, pg. 2
-* "Lindow Crossing Wheel" by Brian Clarry. *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v5n1.pdf)*, Volume 5, No. 1, Spring-Summer, 2014, pg, 16.
+* "Crossing Wheel Pre-Development" by Steve White. *[Rose Engine News](https://lindowroseengine.com/wp-content/uploads/2024/07/lwre-news-v5n1.pdf)*, Volume 5, No. 1, Spring-Summer, 2014, pg, 19.
+* "[Lindow Rose Engine Alignment Procedures](https://lindowroseengine.com/wp-content/uploads/2024/11/LRE-re-alignment-procedures.pdf)," Section 1, pg. 2
+* "Lindow Crossing Wheel" by Brian Clarry. *[Rose Engine News](https://lindowroseengine.com/wp-content/uploads/2024/07/lwre-news-v5n1.pdf)*, Volume 5, No. 1, Spring-Summer, 2014, pg, 16.
 
 #### Other
 
