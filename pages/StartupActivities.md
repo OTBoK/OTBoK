@@ -297,9 +297,9 @@ If your intent is to cut [graining](../Graining/) lines, then <90° may be desir
 
 The cutter needs to be aligned on the centerline of the spindle as shown in the picture to the right. This can be achieved by moving the cutting frame (or drill spindle) up or down in the quick-change tool post.
 
-You can test the cutter's alignment on the end of a piece and see how it matches up with the images of cuts to the left.
+You can test the cutter's alignment on the end of a piece and see how it matches up with the images of cuts to the right.
 
-* <cite>When the cutter is aligned too high</cite> in the quick-change tool post, it will create a pattern as shown in the first row of pictures to the left.
+* <cite>When the cutter is aligned too high</cite> in the quick-change tool post, it will create a pattern as shown in the first row of pictures to the right.
 * <cite>When the cutter is aligned too low</cite> in the quick-change tool post, it will create a pattern as shown in the second row of pictures.
 * <cite>When the cutter is aligned properly</cite>, it will create a pattern as shown in the third row.
 
