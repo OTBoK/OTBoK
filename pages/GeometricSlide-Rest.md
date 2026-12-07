@@ -2,7 +2,7 @@
 title: "Geometric Slide-Rest"
 permalink: /GeometricSlide-Rest/
 pmwiki: Main.GeometricSlide-Rest
-last_modified: 2024-12-16
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -22,5 +22,5 @@ Paul Cler implemented a number of lathes using this approach.
 * <cite>Ornamental Turning</cite>, by J.H. Evans.
   * Physical book - Chapter XXIX
   * [eBook, volume III](https://archive.org/details/cu31924092932122/page/n139/mode/2up) - Chapter XII
-* <cite>The Rose Engine</cite>, by Norman Tweddle
+* <cite>The Rose Engine Lathe</cite>, by Norman Tweddle
 * “Specification of the Richard Pudsey Dawson Slide Rest” - British patent number 2830, 27 October 1870.

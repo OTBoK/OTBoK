@@ -25,4 +25,4 @@ The **Rose Chuck** is similar in nature to the [Rose Cutting Frame](../RoseCutti
 * <cite>Holtzapffel Volume VI</cite>, compiled by John Edwards. Part 1, Chapter 2
 * <cite>Notes on the Rose Chuck and Pumping Apparatus</cite>, published by Holtzapffel & Co.
 * Patent #5570 registered by George William Budd on 6th May 1885
-* <cite>The Rose Engine</cite>, by Norman Tweddle
+* <cite>The Rose Engine Lathe</cite>, by Norman Tweddle
