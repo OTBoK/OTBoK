@@ -1,0 +1,109 @@
+# Link review before otbok.info moves to GitHub Pages
+
+Made 07 December 2026 from the built site at otbok.github.io/OTBoK/ (127 pages, 480 links to other sites). Inside the site every page, picture and PDF loads. Tick items off or delete them as they're settled; this file is in `tools/`, so it isn't published.
+
+## Your own sites - links to fix
+
+- `mdfre2.colvintools.com/MSMCSv3/...` is gone. The MDF-Rose-Engine-Lathe-2.0-Library repo has `MSMCSv2/` (live: MSMCS.html, MDFRE-2.0-Activity-AACalc.html, -Pearling.html, MSMCS-Upgrading.html) and the later `ELFOSv3/` and `ELFOSv4/` (Config-M3.html, Config-More-Auxillary-Pin.html, Activity-RPMCalc.html). Pick which version each link should point at.
+- `github.com/elfren/RoseEngine_SpindleAndAxis/.../Nextion/Enclosure_43` and `Enclosure_7i`: the repo's Nextion folder now holds `5i` and `7i`.
+
+  - [ ] https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_43 (404) - `ELFOS`, `MDFRoseEngineLathe`, `Nextion`
+  - [ ] https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_7i (404) - `ELFOS`, `MDFRoseEngineLathe`, `Nextion`
+  - [ ] https://mdfre2.colvintools.com/MSMCS-Upgrading.html (404) - `MDFRoseEngineLathe`
+  - [ ] https://mdfre2.colvintools.com/MSMCSv3/MDFRE-2.0-Activity-AACalc.html (404) - `StartupActivities`
+  - [ ] https://mdfre2.colvintools.com/MSMCSv3/MDFRE-2.0-Activity-Pearling.html (404) - `StartupActivities`
+  - [ ] https://mdfre2.colvintools.com/MSMCSv3/MDFRE-2.0-Activity-RPMCalc.html (404) - `StartupActivities`
+  - [ ] https://mdfre2.colvintools.com/MSMCSv3/MSMCS-Config-M3.html (404) - `StartupActivities`
+  - [ ] https://mdfre2.colvintools.com/MSMCSv3/MSMCS-Config-More-Auxillary-Pin.html (404) - `ELFOS`
+  - [ ] https://mdfre2.colvintools.com/MSMCSv3/MSMCS.html (404) - `ELFOS`, `MDFRoseEngineLathe`, `index`
+
+## Typing mistakes in links
+
+- [ ] https://OrnamentalTurners.com/wiki/Images/Images/PLUMIER-1749-EnglishVersionByEnriqueWulff.pdf - `Books`
+- [ ] https://https://youtu.be/qRc_jDJlDf8 - `StraightlineChuck`
+- [ ] https://www.circuitousroot.com/artifice/machine-shop/ornamental-turning/literature/early/index.htmlf - `Books`
+
+## Gone (404, or the site no longer exists) - replace, point at the Internet Archive, or remove
+
+- [ ] http://billooms.com/sourceOT.html (404) - `CuttingFrame`
+- [ ] http://www.mandalaroseworks.com/product/rose_engine (404) - `MandalaRoseEngineLathe`
+- [ ] http://www.ornamentalturning.co.uk/Q.A.Brocade%20Machine.pdf (404) - `BrocadeMachine`
+- [ ] http://www.ornamentalturning.co.uk/book_list.htm (404) - `EpicycloidalCuttingFrame`, `Reciprocrator`, `Undulator`
+- [ ] http://www.ornamentalturning.co.uk/ellipse_chuck.pdf (404) - `ObliqueChuck`
+- [ ] http://www.otga.org.au (no such site) - `OTOrgs`
+- [ ] http://www.rogueturner.com/root/MDF_Rose_Engine.html (404) - `ApproachesForImplementingTheRoseEngineLathesMovement`, `MDFRoseEngineLathe`
+- [ ] http://www.rogueturner.com/root/Ornamental_Obsessions_files/CuttingFrames-Spring2008.pdf (404) - `CuttingFrame`
+- [ ] https://OrnamentalTurners.com/wiki/Images/PLUMIER-1749.pdf (404) - `Books`
+- [ ] https://OrnamentalTurners.com/wiki/Images/plumier-1701-l-art-de-tourner-google-lyon.pdf (404) - `Books`
+- [ ] https://accu-finish.com (404) - `Sharpening`
+- [ ] https://en.m.wikipedia.org/wiki/Indicator_distance_amplifying_instrument (404) - `DialIndicator`
+- [ ] https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v3n1.pdf (404) - `ArtistsOrnamentallyTurningArt`
+- [ ] https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v6n1.pdf (404) - `ArtistsOrnamentallyTurningArt`
+- [ ] https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v7n1.pdf (404) - `ArtistsOrnamentallyTurningArt`
+- [ ] https://madelathe.com/2016/04/24/an-amplitude-adjuster/ (404) - `AmplitudeAdjuster`
+- [ ] https://thefifty9.com/wp-content/uploads/2020/08/51-dZXrPqcL._AC_.jpg (404) - `Books`
+- [ ] https://turnersco.com/the-amazing-automaton-lathe/ (404) - `AutomatonLathe`
+- [ ] https://www.axminstertools.com/us/axminster-eccentric-spiralling-chuck-900093?glCountry=US&glCurrency=USD (404) - `EccentricChuck`
+- [ ] https://www.skinnerinc.com/auctions/2623M/lots/232 (404) - `HoltzapffelRoseEngineLathe`
+
+## Other errors - check by hand
+
+- [ ] http://ornamentalturners.com/forums/index.php (500) - `CableWeldingJig`
+- [ ] http://ornamentalturners.com/forums/index.php?forums/the-mdf-rose-engine.22/ (500) - `MDFRoseEngineLathe`
+- [ ] http://www.bealltool.com/products/turning/colletchuck.php (308) - `ColletChuck`
+- [ ] http://www.the-sot.com/Matthews.php (ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED) - `Books`
+- [ ] https://escoulen.com/ (ERR URLError: <urlopen error [Errno 54] Connection reset by ) - `Rosette`
+- [ ] https://ia804501.us.archive.org/34/items/sim_scientific-american-supplement_1913-07-05_76_1957/sim_scientific-american-supplement_1913-07-05_76_1957.pdf (ERR URLError: <urlopen error timed out>) - `Undulator`
+- [ ] https://kentsupplies.com/beading-and-jewelry-tools/polishing-paste/oil-based-lapping-paste/13-pieces-set-of-20-gram-diamond-lapping-paste-polishing-compound-grits-0.25-to-40-microns.html (503) - `Sharpening`
+- [ ] https://latheengraver.miraheze.org/wiki/Main_Page (ERR URLError: <urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERS) - `LatheEngraver`
+- [ ] https://www.OrnamentalRoseEngine.com (ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED) - `CuttingFrame`
+- [ ] https://www.liming.org/millindex/ (ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED) - `MakingARoseEngineLathe`
+- [ ] https://www.phcfirst.com/ (ERR URLError: <urlopen error timed out>) - `OTAndAuto`
+- [ ] https://www.phcfirst.com/words-in-motion/2016/9/7/a-brief-history-of-automation (ERR URLError: <urlopen error timed out>) - `OTAndAuto`
+
+## Now lead somewhere else - update the address, or check it's still the right page
+
+(Plain www/https changes and youtu.be short links are left out - those are fine.)
+
+- [ ] http://www.ornamentalturning.co.uk -> https://www.the-sot.org/ - `AboutThisSite`, `EllipseChuck`
+- [ ] http://www.the-sot.com -> https://www.the-sot.org/ - `Books`, `BuyingARoseEngineLathe`, `GeometricChuck`, `OTOrgs`
+- [ ] https://OrnamentalTurning.co.uk -> https://www.the-sot.org/ - `EccentricCuttingFrame`, `EllipticalCuttingFrame`
+- [ ] https://lindowmachineworks.com -> https://lindowroseengine.com/ - `EccentricCuttingFrame`
+- [ ] https://lindowmachineworks.com/ -> https://lindowroseengine.com/ - `Lindow-WhiteRoseEngineLathe`
+- [ ] https://lindowmachineworks.com/item/lindow-oblique-dome-chuck/ -> https://lindowroseengine.com/ - `ObliqueChuck`
+- [ ] https://lindowmachineworks.com/lindow-rose-engine-menu -> https://lindowroseengine.com/ - `BezelChuck`
+- [ ] https://lindowmachineworks.com/lindow-rose-engine-menu/ -> https://lindowroseengine.com/ - `LevelingChuck`, `Lindow-WhiteRoseEngineLathe`, `MADELathe`, `PaperChuck`, `StraightlineChuck`
+- [ ] https://lindowmachineworks.com/lindow-rose-engine-menu/lindow-rose-engine-accessories/ -> https://lindowroseengine.com/ - `CrossSlide`, `CurvilinearSlide`, `DomeChuck`, `DrillSpindle`, `EccentricCuttingFrame`, `Goniostat`, `LevelingChuck`, `ObliqueChuck`, `PaperChuck`, `Rosette`, `StraightlineChuck`
+- [ ] https://lwmcnc.com/cnc-systems/past-models/ornamental-mills/ -> https://legacywoodworking.com/ - `Reciprocrator`
+- [ ] https://sites.google.com/site/tourdeforcewoodturning -> https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/tourdeforcewoodturning&followup=https://sites.google.com/site/tourdeforcewoodturning&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S421284958:1796671759641227 - `Books`
+- [ ] https://www.skinnerinc.com -> https://skinner.bonhams.com/ - `GeometricChuck`, `HoltzapffelRoseEngineLathe`
+
+## Refused an automatic check (401/403) - most are sites that block scripts and work in a browser; spot-check
+
+- [ ] http://ornamentalturners.org/ (403) - `Reciprocrator`
+- [ ] https://OrnamentalTurners.org (403) - `CuttingFrame`, `DomeChuck`, `Finials`, `HoltzapffelRoseEngineLathe`, `Ovals`, `PenTurning`, `RoseEngineLathe`, `Rosette`
+- [ ] https://download.e-bookshelf.de/download/0000/5860/96/L-G-0000586096-0002309089.pdf (403) - `Books`
+- [ ] https://goldmachinery.com (403) - `BrocadeMachine`
+- [ ] https://ornamentalturners.org (403) - `AmplitudeAdjuster`, `ArtistsOrnamentallyTurningArt`, `Barleycorn`, `Books`, `Boxes`, `CrossSlide`, `CurlingFinishOnBrass`, `CuttingFrame`, `DrillSpindle`, `ECFOnFlatSurfaces`, `ECFOnRoundSurfaces`, `EccentricChuck`, `EccentricCuttingFrame`, `EllipticalCompensator`, `EngineTurning`, `FixedToolTurning`, `GeometricChuck`, `Guilloche`, `Kaleidoscopes`, `LaserDecoration`, `LevelingChuck`, `MDFRoseEngineLathe`, `NestedSpheres`, `PaperChuck`, `Pumping`, `QuickChangeToolPost`, `Retractor`, `Sharpening`, `Threading`, `Workholding`
+- [ ] https://ornamentalturners.org/ (403) - `AcornBoxWithScrewLid`, `CuttingFrame`, `DomeChuck`, `GeometricChuck`, `LatheEngraver`, `Sharpening`, `Undulator`
+- [ ] https://player.vimeo.com/video/33538356 (401) - `Guilloche`
+- [ ] https://scholarcommons.scu.edu/cgi/viewcontent.cgi?article=1004&context=math_compsci (403) - `GeometricChuck`
+- [ ] https://www.amanatool.com/products/router-bits/router-bit-parts-accessories/high-precision-router-collet-reducers.html?rb_diameter=3968&rb_shank=2987 (403) - `MakingACuttingFrame`
+- [ ] https://www.carterproducts.com/ (403) - `SphericalSlide`
+- [ ] https://www.carterproducts.com/turning-tools/perfect-sphere (403) - `SphericalSlide`
+- [ ] https://www.freepatentsonline.com/5435215.pdf (403) - `OTNoRE`
+- [ ] https://www.graincentral.com/wp-content/uploads/2020/02/barley-018.jpg (403) - `Barleycorn`, `ECFOnFlatSurfaces`, `ECFOnRoundSurfaces`
+- [ ] https://www.merriam-webster.com/dictionary/matte (403) - `Graining`
+- [ ] https://www.omc-stepperonline.com/digital-stepper-driver-1-0-4-2a-20-50vdc-for-nema-17-23-24-stepper-motor-dm542t (403) - `ELFOS`
+- [ ] https://www.ornamentalturners.org (403) - `OTINewsletter`
+- [ ] https://www.osha.gov/wood-dust (403) - `StartupActivities`
+- [ ] https://www.printables.com (403) - `GeometricChuck`
+- [ ] https://www.printables.com/model/405736-geometric-chuck (403) - `GeometricChuck`
+- [ ] https://www.the-sot.org/extras/presentations.php (401) - `CurvilinearSlide`
+
+## From the conversion report (`source/conversion-report.md`)
+
+- [ ] Materials: 17 wood links (Ash, Boxwood, ...) were left as plain text - the Wood-*.html pages weren't converted. Add pages, link elsewhere, or leave as text.
+- [ ] Pictures that couldn't be copied: the barleycorn photo (graincentral.com, 403) and a book cover on Books (thefifty9.com, 404).
+- [ ] About 60 tables kept from the wiki's layout tables - read each page listed in the report to see it looks right.
+- [x] Amplitude Adjuster formulas - now MathML (07 December 2026).
