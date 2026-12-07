@@ -11,7 +11,7 @@ A **Brocade Machine** is basically a combination of a [Medallion Engine](../Meda
 
 ## Additional pictures of this device
 
-<figure class="frame center"><img alt="Lienhard Suisse Chaux-De-Fonds Horizontal &amp; Vertical Rotary Brocading Machine Image courtesy Gold International Machinery" loading="lazy" src="../assets/images/wiki/BrocadingMachine.jpeg"/><figcaption><strong>Lienhard Suisse Chaux-De-Fonds Horizontal &amp; Vertical Rotary Brocading Machine </strong> <br class="clearboth"/> <em>Image courtesy <a href="https://goldmachinery.com">Gold International Machinery</a></em></figcaption></figure>
+<figure class="frame center"><img alt="Lienhard Suisse Chaux-De-Fonds Horizontal &amp; Vertical Rotary Brocading Machine Image courtesy Gold International Machinery" loading="lazy" src="../assets/images/wiki/BrocadingMachine.jpeg"/><figcaption><strong>Lienhard Suisse Chaux-De-Fonds Horizontal &amp; Vertical Rotary Brocading Machine </strong> <br class="clearboth"/> <em>Image courtesy Gold International Machinery</em></figcaption></figure>
 
 ## More Information
 

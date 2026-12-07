@@ -90,7 +90,7 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 - [x] http://ornamentalturners.org/ (403) - `Reciprocrator` (works - Rich)
 - [x] https://OrnamentalTurners.org (403) - `CuttingFrame`, `DomeChuck`, `Finials`, `HoltzapffelRoseEngineLathe`, `Ovals`, `PenTurning`, `RoseEngineLathe`, `Rosette` (works - Rich)
 - [x] https://download.e-bookshelf.de/download/0000/5860/96/L-G-0000586096-0002309089.pdf (403) - `Books` (link removed - Rich)
-- [ ] https://goldmachinery.com (403) - `BrocadeMachine`
+- [x] https://goldmachinery.com (403) - `BrocadeMachine` (link removed, picture credit kept - Rich)
 - [x] https://ornamentalturners.org (403) - `AmplitudeAdjuster`, `ArtistsOrnamentallyTurningArt`, `Barleycorn`, `Books`, `Boxes`, `CrossSlide`, `CurlingFinishOnBrass`, `CuttingFrame`, `DrillSpindle`, `ECFOnFlatSurfaces`, `ECFOnRoundSurfaces`, `EccentricChuck`, `EccentricCuttingFrame`, `EllipticalCompensator`, `EngineTurning`, `FixedToolTurning`, `GeometricChuck`, `Guilloche`, `Kaleidoscopes`, `LaserDecoration`, `LevelingChuck`, `MDFRoseEngineLathe`, `NestedSpheres`, `PaperChuck`, `Pumping`, `QuickChangeToolPost`, `Retractor`, `Sharpening`, `Threading`, `Workholding` (works - Rich)
 - [x] https://ornamentalturners.org/ (403) - `AcornBoxWithScrewLid`, `CuttingFrame`, `DomeChuck`, `GeometricChuck`, `LatheEngraver`, `Sharpening`, `Undulator` (works - Rich)
 - [ ] https://player.vimeo.com/video/33538356 (401) - `Guilloche`
