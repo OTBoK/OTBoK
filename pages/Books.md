@@ -404,7 +404,7 @@ I purchased a used (but very good quality) copy for $14.00.
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Holtzapffel-4.jpeg"/></figure></div>
 </td><td>
-<div class="ebook"><strong>eBook</strong><br/><a href="https://archive.org/details/turningmechanica03holtuoft/page/n7">Internet Archive</a></div>
+<div class="ebook"><strong>eBook</strong><br/><a href="https://archive.org/details/turningmechanica04holtuoft/page/n7">Internet Archive</a></div>
 <h3> <strong>Turning and Mechanical Manipulation, Vol. 4</strong></h3>
 <p> Hand Or Simple Turning: Principles and Practice
 </p>
@@ -445,7 +445,7 @@ It is a highly detailed instruction manual covering all aspects of ornamental tu
 <div class="indent"><em>"... woodturners over the centuries have developed a whole range of extraordinary structures which seem at first sight to be quite impossible. In fact, all of these things can be made by anyone with basic woodturning skills, an ordinary lathe and simple hand tools - and this book shows you how."</em>
 </div><p>This is all stuff you can make on a "traditional" lathe, but works well when combined with items made on the rose engine lathe.
 </p>
-<p>Note: Holtzapffel's Turning and Mechanical Manipulation, vol. 4 is a good resource for helping with these endeavours. Springett's book is good as it gives more succinct instructions and great pictures (in the 2d edition).
+<p>Note: Holtzapffel's <cite>Turning and Mechanical Manipulation, vol. 4</cite> is a good resource for helping with these endeavours. Springett's book is good as it gives more succinct instructions and great pictures (in the 2d edition).
 </p>
 <p>David also made <a href="https://youtu.be/LX12OFJHQlg">this video</a> in 2008 about elliptical turning on a lathe, explaining it better than many have since.
 </p></td></tr><tr><td colspan="2">
