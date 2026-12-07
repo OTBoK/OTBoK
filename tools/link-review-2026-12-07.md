@@ -110,7 +110,7 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 
 ## From the conversion report (`source/conversion-report.md`)
 
-- [ ] Materials: 17 wood links (Ash, Boxwood, ...) were left as plain text - the Wood-*.html pages weren't converted. Add pages, link elsewhere, or leave as text.
-- [ ] Pictures that couldn't be copied: the barleycorn photo (graincentral.com, 403 - replaced 07 December 2026) and a book cover on Books (thefifty9.com, 404).
+- [x] Materials: 17 wood links (Ash, Boxwood, ...) were left as plain text - the Wood-*.html pages weren't converted. Add pages, link elsewhere, or leave as text. (left as plain text - Rich: the page is good)
+- [x] Pictures that couldn't be copied: the barleycorn photo (graincentral.com, 403 - replaced 07 December 2026) and a book cover on Books (thefifty9.com, 404). (the book cover was removed 07 December 2026, so both are settled)
 - [ ] About 60 tables kept from the wiki's layout tables - read each page listed in the report to see it looks right.
 - [x] Amplitude Adjuster formulas - now MathML (07 December 2026).
