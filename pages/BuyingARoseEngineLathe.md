@@ -39,6 +39,6 @@ The lathes are shown alphabetically, and no preference is given for one over ano
   * [Armbruster Mark II Rose Engine Lathe](../ArmbrusterMarkIIRoseEngineLathe/)
   * [Charpignon/Armbruster Lathe](../CharpignonArmbrusterLathe/)
   * [Erbschloe-Musterman Lathe](../Erbschloe-MustermanLathe/)
-* **Price Model $$$$**
+* **Price Model \$\$\$\$**
   * [Holtzapffel Rose Engine Lathe](../HoltzapffelRoseEngineLathe/)  (most certainly, this will be a used machine)
   * [MADE Lathe](../MADELathe/)
