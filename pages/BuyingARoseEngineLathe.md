@@ -2,7 +2,7 @@
 title: "Buying a Rose Engine Lathe"
 permalink: /BuyingARoseEngineLathe/
 pmwiki: Main.BuyingARoseEngineLathe
-last_modified: 2024-02-06
+last_modified: 2026-12-07
 ---
 
 ---
@@ -13,7 +13,7 @@ But there are others who like working on older machines to get them into working
 
 In the end, buying a new machine vs. repairing an older one (or building your own) is similar to home repairs. Some chose to have the work done whilst others do it themselves.
 
-Only one used option is shown below: a Holtzapffel. There were other companies, including: Birch, Evans, Fenn, Goyen, Hulot, Lukin, Munro, and Plant. Just knowing the company names will help the ornamental turner know what search terms to use to seek information on the Internet. The British ornamental turning group, [The Society of Ornamental Turners](http://www.the-sot.com) is a great place to start.
+Only one used option is shown below: a Holtzapffel. There were other companies, including: Birch, Evans, Fenn, Goyen, Hulot, Lukin, Munro, and Plant. Just knowing the company names will help the ornamental turner know what search terms to use to seek information on the Internet. The British ornamental turning group, [The Society of Ornamental Turners](https://www.the-sot.org/) is a great place to start.
 
 This [Vimeo video](https://vimeo.com/83194592?embedded=true&source=vimeo_logo&owner=5527565) shows Fred Armbruster in his shop. He's demonstrating a Birch ornamental turning lathe (starting around 0:38) and his Armbruster Rose Engine Lathe (starting around 1:22). The video is a bit long (almost 2 hours), but it shows one of the great inventors of the current day.
 

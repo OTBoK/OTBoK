@@ -25,7 +25,7 @@ Where possible, I've included links to electronic publications so you can get ac
 </p>
 <p><strong>Matthews</strong>, Martin, 1982
 </p>
-<p>You can order a newly reprinted copy from <a href="http://www.the-sot.com/Matthews.php">The Society of Ornamental Turners</a>.
+<p>You can order a newly reprinted copy through <a href="https://www.the-sot.org/">The Society of Ornamental Turners</a>' web site.
 </p></td></tr><tr><td colspan="2">
 <hr/>
 <p>
@@ -196,7 +196,7 @@ ISBN-10: 0341250627
 <hr/>
 <p><strong>Soulsby</strong>, Jeremy, 2010
 </p>
-<p>This is a very recent translation into English of the Hamelin-Bergeron edition (volume II &amp; the plates). It is a masterful work made available to us by a member of the <a href="http://www.the-sot.com">The Society of Ornamental Turners</a>, and should be available from this group (if they have any copies remaining). I can say that the cost of this set is significantly below the value provided.
+<p>This is a very recent translation into English of the Hamelin-Bergeron edition (volume II &amp; the plates). It is a masterful work made available to us by a member of <a href="https://www.the-sot.org/">The Society of Ornamental Turners</a>, and should be available through the Society's web site (if they have any copies remaining). I can say that the cost of this set is significantly below the value provided.
 </p>
 <p>This set of books (you need both) is amazingly useful in understanding the techniques used by turners 200+ years ago. There are so many topics addressed that I highly recommend this be in each turner's library. Among others, Springett's book, <cite>Woodturning Wizardry</cite>, is greatly enhanced by having access to the information in this book.
 </p></td></tr><tr><td colspan="2">

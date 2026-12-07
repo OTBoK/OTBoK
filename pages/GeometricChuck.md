@@ -58,7 +58,7 @@ A YouTube video about this piece in use is noted below.
 * <cite>[A Brief Account of Ibbetson's Geometric Chuck Manufactured by Holtzapffel & Co.](../assets/files/Book-IbbetsonGeometricChuck-Ibbetson.pdf)</cite> (1833), by John Holt Ibbetson, Esq.
 * <cite>[The Cycloid and All Forms of Cycloidal Curves](../assets/files/Book-Cycloids-Proctor.pdf) and on the Use of such Curves in Dealing with the Motions of Planets, Comets, &amp;c. and of Matter Projected from the Sun</cite> (1878), by Richard A Proctor.
 * <cite>Engine Turning 1680-1980</cite> (2017), by Martin Richard Matthews.
-* <cite>Holtzapffel Volume 6</cite> (2013), by John Edwards. John captured quite a bit about these devices here. It is out of print, but you may be able to get a copy from the [The Society of Ornamental Turners](http://www.the-sot.com).
+* <cite>Holtzapffel Volume 6</cite> (2013), by John Edwards. John captured quite a bit about these devices here. It is out of print, but you may be able to get a copy through [The Society of Ornamental Turners](https://www.the-sot.org/)' web site.
 
 <div class="indent" markdown="1">
 

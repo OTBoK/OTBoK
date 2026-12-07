@@ -58,7 +58,7 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 - [x] http://ornamentalturners.com/forums/index.php (500) - `CableWeldingJig` (link removed at Rich's request)
 - [x] http://ornamentalturners.com/forums/index.php?forums/the-mdf-rose-engine.22/ (500) - `MDFRoseEngineLathe` (link removed at Rich's request)
 - [x] http://www.bealltool.com/products/turning/colletchuck.php (308) - `ColletChuck` (now https://www.leevalley.com/en-ca/tools/beall-tools - Rich)
-- [ ] http://www.the-sot.com/Matthews.php (ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED) - `Books`
+- [x] http://www.the-sot.com/Matthews.php (ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED) - `Books` (now https://www.the-sot.org/; items "through the SOT's web site" - Rich: the site blocks direct links)
 - [ ] https://escoulen.com/ (ERR URLError: <urlopen error [Errno 54] Connection reset by ) - `Rosette`
 - [ ] https://ia804501.us.archive.org/34/items/sim_scientific-american-supplement_1913-07-05_76_1957/sim_scientific-american-supplement_1913-07-05_76_1957.pdf (ERR URLError: <urlopen error timed out>) - `Undulator`
 - [ ] https://kentsupplies.com/beading-and-jewelry-tools/polishing-paste/oil-based-lapping-paste/13-pieces-set-of-20-gram-diamond-lapping-paste-polishing-compound-grits-0.25-to-40-microns.html (503) - `Sharpening`
@@ -73,7 +73,7 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 (Plain www/https changes and youtu.be short links are left out - those are fine.)
 
 - [x] http://www.ornamentalturning.co.uk -> https://www.the-sot.org/ - `AboutThisSite`, `EllipseChuck` (already replaced, commit 16f26db)
-- [ ] http://www.the-sot.com -> https://www.the-sot.org/ - `Books`, `BuyingARoseEngineLathe`, `GeometricChuck`, `OTOrgs`
+- [x] http://www.the-sot.com -> https://www.the-sot.org/ - `Books`, `BuyingARoseEngineLathe`, `GeometricChuck`, `OTOrgs` (now https://www.the-sot.org/; items "through the SOT's web site" - Rich: the site blocks direct links)
 - [x] https://OrnamentalTurning.co.uk -> https://www.the-sot.org/ - `EccentricCuttingFrame`, `EllipticalCuttingFrame` (already replaced, commit 16f26db)
 - [ ] https://lindowmachineworks.com -> https://lindowroseengine.com/ - `EccentricCuttingFrame`
 - [ ] https://lindowmachineworks.com/ -> https://lindowroseengine.com/ - `Lindow-WhiteRoseEngineLathe`
