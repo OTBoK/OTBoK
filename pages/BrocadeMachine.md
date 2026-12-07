@@ -23,10 +23,6 @@ A **Brocade Machine** is basically a combination of a [Medallion Engine](../Meda
 
 * John Edwards compiled a great amount of information about this device in <cite>Holtzapffel, Volume VI</cite>.
 
-#### Web Sites
-
-* John Edwards has a [quick overview of the Brocade Machine](https://web.archive.org/web/20241217192524/https://www.ornamentalturning.co.uk/Q.A.Brocade%20Machine.pdf) (an archived copy from his former web site).
-
 #### Presentations
 
 * Marc Ferland gave an overview of his Gudel 4C Brocade Machine in a video captured by [The Society of Ornamental Turners](https://the-sot.org) (a membership is required to view the presentation).

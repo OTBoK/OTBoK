@@ -57,7 +57,7 @@ David Lindow gave a great presentation on how this device works for The Society 
 
 #### Books and Papers
 
-* [John Edwards](https://web.archive.org/web/20250210154816/https://ornamentalturning.co.uk/book_list.htm) compiled a great amount of information about this device in <cite>Holtzapffel, Volume VI</cite> (the link is an archived copy of his book list). His article for the Society of Ornamental Turners, [Ornamental Turning Lathes and Their Accessories](https://www.the-sot.org/craft.php), also covers the reciprocator in [chapter 8](https://www.the-sot.org/john01/lathes8.pdf).
+* John Edwards compiled a great amount of information about this device in <cite>Holtzapffel, Volume VI</cite>. His article for the Society of Ornamental Turners, [Ornamental Turning Lathes and Their Accessories](https://www.the-sot.org/craft.php), also covers the reciprocator in [chapter 8](https://www.the-sot.org/john01/lathes8.pdf).
 
 #### Web Sites
 

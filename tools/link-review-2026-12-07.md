@@ -29,7 +29,7 @@ The two 1749 Plumier PDFs now link to ArsMathematica.org (the source the page al
 
 ## Gone (404, or the site no longer exists) (done 07 December 2026)
 
-Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three Rose Engine News issues, Wikipedia. Internet Archive copies: rogueturner (2), Mandala now goes to https://mandalaroseworks.com/collections/rose-engine (corrected by Rich - the site sells 3D-printer parts too, but still has its rose engine pages), turnersco, madelathe, Skinner, Accu-Finish (now forwards to a missing GRS page), the Books cover picture. Axminster: no copy anywhere, the credit links to axminstertools.com. The ornamentalturning.co.uk links already went to archived copies; otga.org.au answers again.
+Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three Rose Engine News issues, Wikipedia. Internet Archive copies: rogueturner (2), Mandala now goes to https://mandalaroseworks.com/collections/rose-engine (corrected by Rich - the site sells 3D-printer parts too, but still has its rose engine pages), turnersco, madelathe, Skinner, Accu-Finish (now forwards to a missing GRS page), the Books cover picture. Axminster: no copy anywhere, the credit links to axminstertools.com. Every ornamentalturning.co.uk link (including the archived copies) removed at Rich's request, keeping the text; otga.org.au answers again.
 
 
 - [x] http://billooms.com/sourceOT.html (404) - `CuttingFrame`
@@ -72,9 +72,9 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 
 (Plain www/https changes and youtu.be short links are left out - those are fine.)
 
-- [ ] http://www.ornamentalturning.co.uk -> https://www.the-sot.org/ - `AboutThisSite`, `EllipseChuck`
+- [x] http://www.ornamentalturning.co.uk -> https://www.the-sot.org/ - `AboutThisSite`, `EllipseChuck` (already replaced, commit 16f26db)
 - [ ] http://www.the-sot.com -> https://www.the-sot.org/ - `Books`, `BuyingARoseEngineLathe`, `GeometricChuck`, `OTOrgs`
-- [ ] https://OrnamentalTurning.co.uk -> https://www.the-sot.org/ - `EccentricCuttingFrame`, `EllipticalCuttingFrame`
+- [x] https://OrnamentalTurning.co.uk -> https://www.the-sot.org/ - `EccentricCuttingFrame`, `EllipticalCuttingFrame` (already replaced, commit 16f26db)
 - [ ] https://lindowmachineworks.com -> https://lindowroseengine.com/ - `EccentricCuttingFrame`
 - [ ] https://lindowmachineworks.com/ -> https://lindowroseengine.com/ - `Lindow-WhiteRoseEngineLathe`
 - [ ] https://lindowmachineworks.com/item/lindow-oblique-dome-chuck/ -> https://lindowroseengine.com/ - `ObliqueChuck`

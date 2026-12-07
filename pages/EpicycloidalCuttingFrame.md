@@ -41,6 +41,6 @@ I have heard that these were developed (in the 1800s or early 1900s) for lathes 
 
 #### Books
 
-* <cite>Holtzapffel, Volume VI</cite>, by [John Edwards](https://web.archive.org/web/20250210154816/https://ornamentalturning.co.uk/book_list.htm) (an archived copy of his book list). His article for the Society of Ornamental Turners, [Ornamental Turning Lathes and Their Accessories](https://www.the-sot.org/craft.php), also covers this frame in [chapter 4](https://www.the-sot.org/john01/lathes4.pdf).
+* <cite>Holtzapffel, Volume VI</cite>, by John Edwards. His article for the Society of Ornamental Turners, [Ornamental Turning Lathes and Their Accessories](https://www.the-sot.org/craft.php), also covers this frame in [chapter 4](https://www.the-sot.org/john01/lathes4.pdf).
 * <cite>[Notes on the Epicycloidal Cutting Frame](https://archive.org/details/notesonepicycloi00bazl/page/n8)</cite> (1872), by Thomas Bazley.
 * <cite>[Turning and Mechanical Manipulation, vol. 5 - The Principles and Practice of Ornamental or Complex Turning](https://archive.org/details/HoltzapffelVol5_1884)</cite> (1884), by John Jacob Holtzapffel.
