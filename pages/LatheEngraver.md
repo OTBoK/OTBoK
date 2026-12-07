@@ -38,11 +38,7 @@ The LatheEngraver can be mounted directly onto a woodlathe with an additional pu
     * G-code from real-time control can be recorded and played back
     * G-code can also be written directly for use with other machines (including axis re-mapping)
 
-  <div class="indent" markdown="1">
-
-<https://transpirationturning.com/collections/latheengraver>
-
-</div>
+  <https://transpirationturning.com/collections/latheengraver>
 
 ## More Information
 

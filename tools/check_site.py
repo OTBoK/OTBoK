@@ -21,6 +21,7 @@ LEFTOVERS = [
     (re.compile(r"\[\[[^\]]+\]\]"), "pmwiki link [[...]]"),
     (re.compile(r"'''"), "pmwiki bold '''"),
     (re.compile(r"RAWHTMLBLOCK\d+"), "converter placeholder"),
+    (re.compile(r"</?(div|figure|aside|span|table|p)\b[^>]*>"), "HTML shown as text"),
     (re.compile(r"(?<![\w*])\*\*\w[^*\n]*\*\*(?![\w*])"), "Markdown bold not converted"),
     (re.compile(r"\]\((\.\./|https?://)[^)]*\)"), "Markdown link not converted"),
 ]

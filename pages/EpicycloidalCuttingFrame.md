@@ -7,12 +7,13 @@ last_modified: 2024-11-22
 
 ## Overview
 
+<aside class="boxed right" style="width: 305px">
 <table class="layout"><tr><td colspan="2">On the complexity scale, they fall into:</td></tr>
 <tr><td>1. <a href="../EccentricCuttingFrame/">Eccentric Cutting Frame</a></td><td><figure class="frame left" style="width: 100px"><a href="../assets/images/wiki/EccentricCuttingFrame.png"><img alt="" loading="lazy" src="../assets/images/wiki/EccentricCuttingFrame.png"/></a></figure></td></tr>
 <tr><td>2. <a href="../EllipticalCuttingFrame/">Elliptical Cutting Frame</a></td><td><figure class="frame left" style="width: 100px"><a href="../assets/images/wiki/EllipticalCuttingFrame.png"><img alt="" loading="lazy" src="../assets/images/wiki/EllipticalCuttingFrame.png"/></a></figure></td></tr>
 <tr><td>3. <a href="../RoseCuttingFrame/">Rose  Cutting Frame</a></td><td colspan="2"><figure class="frame left" style="width: 100px"><a href="../assets/images/wiki/RoseCuttingFrame.png"><img alt="" loading="lazy" src="../assets/images/wiki/RoseCuttingFrame.png"/></a></figure></td></tr>
 <tr><td>4. <strong>Epicycloidal  Cutting Frame</strong></td><td><figure class="frame left" style="width: 100px"><a href="../assets/images/wiki/EpicycloidalCuttingFrame.png"><img alt="" loading="lazy" src="../assets/images/wiki/EpicycloidalCuttingFrame.png"/></a></figure></td></tr>
-</table>
+</table></aside>
 
 Epicycloidal Cutting Frames (sometimes called a Geometric Cutting Frame) are ridiculously complex cutting frames that are basically the merger of an [Eccentric Cutting Frame](../EccentricCuttingFrame/)  with a [Geometric Chuck](../GeometricChuck/) , taking them to a new level.
 
@@ -40,6 +41,6 @@ I have heard that these were developed (in the 1800s or early 1900s) for lathes 
 
 #### Books
 
-* <cite><strong>Hotzapffel, Volume VI</strong></cite>, by [John Edwards](http://www.ornamentalturning.co.uk/book_list.htm)
+* <u><strong>Hotzapffel, Volume VI</strong></u>, by [John Edwards](http://www.ornamentalturning.co.uk/book_list.htm)
 * [**Notes on the Epicycloidal Cutting Frame**](https://archive.org/details/notesonepicycloi00bazl/page/n8) (1872), by Thomas Bazely.
 * [**Turning and Mechanical Manipulation, vol. 5** - The Principles and Practice of Ornamental or Complex Turning](https://archive.org/details/HoltzapffelVol5_1884) (1884), by John Jacob Holtzapffel.

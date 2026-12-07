@@ -42,12 +42,12 @@ The traditional approach to a rose engine is where the object rotates as on a tr
 
 To make these motions happen requires movement that would not happen easily on a traditional lathe.
 
-**<cite><a href="../Rocking/">Rocking</a></cite>** requires the head stock to rock back and forth. In the traditional approach, the headstock is mounted on shaft that provides for the rocking motion.
+**<u><a href="../Rocking/">Rocking</a></u>** requires the head stock to rock back and forth. In the traditional approach, the headstock is mounted on shaft that provides for the rocking motion.
 
 1. The upper shaft in the headstock is used to rotate the object.
 2. The lower shaft in the headstock is used to allow for the rocking motion.
 
-**<cite><a href="../Pumping/">Pumping</a></cite>** is lateral movement of the upper shaft in the head stock whilst also rotating. This would be a problem if the shaft were held in bearings, so it is typically held in bushings, or the shaft may float on a layer of oil (e.g., journal bearings).
+**<u><a href="../Pumping/">Pumping</a></u>** is lateral movement of the upper shaft in the head stock whilst also rotating. This would be a problem if the shaft were held in bearings, so it is typically held in bushings, or the shaft may float on a layer of oil (e.g., journal bearings).
 
 Whilst all that object movement is happening, a cutter, held in a [cutting frame](../CuttingFrame/) (or [drill spindle](../DrillSpindle/)) is cutting into the object. The cutting frame stays fixed, held in the [quick change tool post](../QuickChangeToolPost/) on a [cross slide]].
 
@@ -101,14 +101,14 @@ Videos of my first rose engine lathe in operation are below.
 <ol><li>If you are considering whether you want to pursue this hobby, this is a way to get started. The investment is not high.
 </li><li>This approach reuses older machines (which you may have sitting around, taking up space, or just something on which you stub your foot).
 </li></ol></td><td>
-<ol><li>The midi lathe is <strong><cite><em>much heavier</em></cite></strong> than a typical rose engine lathe's headstock, and needs quite a bit of work to stabilize it's motion.  This is a pretty significant design consideration.
+<ol><li>The midi lathe is <strong><u><em>much heavier</em></u></strong> than a typical rose engine lathe's headstock, and needs quite a bit of work to stabilize it's motion.  This is a pretty significant design consideration.
 </li><li>This lathe cannot be modified to accommodate a pumping motion.
 </li><li>This lathe also takes up quite a bit of space; far more than many other options.
 </li><li>Each of these machines is a one-off, and the craftsman or craftswoman who wants one will have to build their own.
 </li><li>There is not a large community of people to help if you get into problems.  (The ornamental turning community is pretty small already, but one-offs like this provide for an even smaller community.)
 </li></ol></td></tr></table>
 
-<span class="c-red"> <strong><cite>Update</cite></strong> :  I have abandoned this approach, and built an MDF rose engine lathe.  There are a number of reasons, but suffice it to say, the user community for MDF lathes makes the change worthwhile.</span>
+<span class="c-red"> <strong><u>Update</u></strong> :  I have abandoned this approach, and built an MDF rose engine lathe.  There are a number of reasons, but suffice it to say, the user community for MDF lathes makes the change worthwhile.</span>
 
 ## Rod Tallack's Approach
 

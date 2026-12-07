@@ -13,6 +13,6 @@ As more automation gets integrated into ornamental turning, it is being delivere
 
 The Teensy grew from the work done by Italian professors to help students get better at developing control systems. They called this prototyping system the [Arduino](https://en.wikipedia.org/wiki/Arduino), and it has been greatly adopted by the maker community.
 
-<cite><strong>Fear not though</strong></cite>: the programming efforts for this are being led by an awesome set of programmers who are posting their efforts on [GitHub](https://github.com/) in the [RoseEngine\_SpindleAndAxis](https://github.com/elfren/RoseEngine_SpindleAndAxis) project.
+<u><strong>Fear not though</strong></u>: the programming efforts for this are being led by an awesome set of programmers who are posting their efforts on [GitHub](https://github.com/) in the [RoseEngine\_SpindleAndAxis](https://github.com/elfren/RoseEngine_SpindleAndAxis) project.
 
 **Fun Fact:** The name **'Arduino**' comes from a bar in Ivrea, Italy, where some of the founders of the project used to meet.

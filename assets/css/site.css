@@ -255,6 +255,29 @@ figure.frame.center, .figure-stack.center { margin-left: auto; margin-right: aut
   }
 }
 
+/* ---- Framed boxes (a quotation or aside beside the text) ---------------- */
+
+aside.boxed {
+  border: 1px solid var(--rule);
+  background: var(--figure-bg);
+  padding: 10px 16px;
+  margin: 0 0 1em;
+  max-width: 100%;
+  font-size: .95rem;
+}
+aside.boxed.right { float: right; clear: right; margin-left: 1.5em; }
+aside.boxed.left { float: left; clear: left; margin-right: 1.5em; }
+aside.boxed.center { margin-left: auto; margin-right: auto; }
+aside.boxed > :first-child { margin-top: 0; }
+aside.boxed > :last-child { margin-bottom: 0; }
+
+@media (max-width: 600px) {
+  aside.boxed.right, aside.boxed.left { float: none; margin-left: 0; margin-right: 0; width: auto !important; }
+}
+
+/* The Creative Commons badge sits beside the licence text. */
+.cc-badge { float: right; margin: 0 0 8px 16px; line-height: 0; }
+
 /* ---- Tables ------------------------------------------------------------- */
 
 .page-body table {

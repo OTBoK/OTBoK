@@ -38,7 +38,7 @@ For more information, see the article about [Guilloché](../Guilloche/).
 
 #### Books
 
-* **<cite>Engine Turning  1680-1980</cite>** (2017), by Martin Richard Matthews.
+* **<u>Engine Turning  1680-1980</u>** (2017), by Martin Richard Matthews.
 
 #### Web Sites
 

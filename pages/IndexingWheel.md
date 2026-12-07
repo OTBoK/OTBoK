@@ -29,7 +29,7 @@ Indexing wheels like the yellow one shown to the right can be made with 3D print
 
 #### Books
 
-* <cite><a href="https://archive.org/embed/artofdoublecount00ashj"><strong>The Art of Double-Counting on the Lathe</strong></a> - Whereby a Variety of Patterns in the form of Ellipses, Triangles, Squares, Pentagons, Hexagons, and Octagons, 3, 4, 5, 6, and 8-Looped Figures, Besides Others of a More Complex Character may be produced by means of the Common Eccentric Chuck used in Combination with the Division Plate and the Eccentric and Elliptical Cutters.  With 60 Illustrations </cite> (1857), by Captain James Ash (inventor of the [Elliptical Cutting Frame](../EllipticalCuttingFrame/)).
+* <u><a href="https://archive.org/embed/artofdoublecount00ashj"><strong>The Art of Double-Counting on the Lathe</strong></a> - Whereby a Variety of Patterns in the form of Ellipses, Triangles, Squares, Pentagons, Hexagons, and Octagons, 3, 4, 5, 6, and 8-Looped Figures, Besides Others of a More Complex Character may be produced by means of the Common Eccentric Chuck used in Combination with the Division Plate and the Eccentric and Elliptical Cutters.  With 60 Illustrations </u> (1857), by Captain James Ash (inventor of the [Elliptical Cutting Frame](../EllipticalCuttingFrame/)).
 
 #### Presentations
 

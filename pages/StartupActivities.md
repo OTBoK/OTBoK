@@ -88,7 +88,7 @@ An overhead air filtration is also recommended; something like the PowerMatic PM
 <p><span class="c-red"> <strong>Headstock Rocking is Skewed to the Far Side</strong></span>
 </p></td></tr></table>
 
-<cite><strong>Note</strong>:</cite> This step is only critical if you need to ensure the uniformity in a box's inside and outside surfaces. If you are not needing to do that, you may certainly skip to the next step, but this is a good idea regardless.
+<u><strong>Note</strong>:</u> This step is only critical if you need to ensure the uniformity in a box's inside and outside surfaces. If you are not needing to do that, you may certainly skip to the next step, but this is a good idea regardless.
 
 The steps outlined below ensure that the headstock rocks the same distance towards the far side as the near side. The diagrams shown on the below demonstrate the idea.
 
@@ -342,7 +342,7 @@ The last thing to check is that the tension on the overhead cable is right.
 
 <div class="indent" markdown="1">
 
-**<cite>Note</cite>:** If you are not using a stepper motor to automate the movement of the cutter (e.g., on the Z, X, or B axis), then you can skip to the next step.
+**<u>Note</u>:** If you are not using a stepper motor to automate the movement of the cutter (e.g., on the Z, X, or B axis), then you can skip to the next step.
 
 </div>
 

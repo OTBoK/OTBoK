@@ -208,7 +208,7 @@ This preventative measure will help significantly reduce the dust which gets int
 
 ## Notes on making one
 
-**<cite>Key Note</cite>:** Cutting Frames are where the quality of ornamental cutting comes to life. If there is vibration in the cutting frame it will be transmitted to the cuts, and the quality of the work will be poor.
+**<u>Key Note</u>:** Cutting Frames are where the quality of ornamental cutting comes to life. If there is vibration in the cutting frame it will be transmitted to the cuts, and the quality of the work will be poor.
 
 When you are using the rose engine lathe, listen for noise in the cutting frame. The cutting frame should have a whir like a finely tuned machine, and the noise level should be low. If there is vibration, the noise level will be higher; sometimes much higher and the tone of the noise will be higher. It won't sound or run like a finely tuned machine.
 
@@ -313,7 +313,7 @@ Ed French developed a UCF which can be 3D-printed. The files needed are on his [
 </p></td></tr><tr><td>
 <p> 
 </p></td><td colspan="2">
-<p><cite><strong>Comments</strong></cite>
+<p><u><strong>Comments</strong></u>
 </p><ol><li>Bearings seated with <a href="https://www.mcmaster.com/products/loctite-620/?s=loctite-620">Loctite 620</a>
 </li></ol>
 </td></tr><tr><td colspan="3">
@@ -360,7 +360,7 @@ Ed French developed a UCF which can be 3D-printed. The files needed are on his [
 </p></td></tr><tr><td>
 <p> 
 </p></td><td colspan="2">
-<p><cite><strong>Comments</strong></cite>
+<p><u><strong>Comments</strong></u>
 </p><ol><li>When reversing direction for the cutter, be sure to always keep the flat under the set screw.
 </li><li>Wrench for the cutter screw is 0.035 hex Allen wrench
 </li><li>Fred can rebuild this cutting frame, replacing the bearings and cutting head.  Contact Fred for the cost and process.
@@ -388,7 +388,7 @@ Ed French developed a UCF which can be 3D-printed. The files needed are on his [
 </p></td></tr><tr><td>
 <p> 
 </p></td><td colspan="2">
-<p><cite><strong>Comments</strong></cite>
+<p><u><strong>Comments</strong></u>
 </p><ol><li>Wrench for the cutter screw is T7 Torx wrench.  Use the supplied wrench to minimize the torque applied to these small screws.  If lost, it is available from <a href="https://bondhus.com/">Bondus</a>; it is known as a <a href="https://bondhus.com/pages/torx-flag-tools">flag tool</a>.
 </li><li>Fred can rebuild this cutting frame.  Contact Fred for the cost and process.
 </li></ol>
@@ -427,7 +427,7 @@ Ed French developed a UCF which can be 3D-printed. The files needed are on his [
 </p></td></tr><tr><td>
 <p> 
 </p></td><td colspan="2">
-<p><cite><strong>Comments</strong></cite>
+<p><u><strong>Comments</strong></u>
 </p><ol><li>Wrench for the cutter screw is T7 Torx wrench.  Use one like the <a href="https://bondhus.com/">Bondus</a> <a href="https://bondhus.com/pages/torx-flag-tools">flag tool</a> to minimize the torque applied to these small screws.
 </li></ol></td></tr></table>
 

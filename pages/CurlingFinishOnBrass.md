@@ -17,7 +17,7 @@ Curling finish is added to brass parts to hide mars on the surface of the part a
 
 <div class="indent" markdown="1">
 
-<cite><strong>Turning and Mechanical Manipulation, Vol. 3</strong>:  Abrasive and Other Processes not Accomplished with Cutting Tools</cite>
+<u><strong>Turning and Mechanical Manipulation, Vol. 3</strong>:  Abrasive and Other Processes not Accomplished with Cutting Tools</u>
 
 </div>
 
@@ -31,4 +31,4 @@ Curling finish is added to brass parts to hide mars on the surface of the part a
 
 #### Books and Papers
 
-* <cite><strong>Turning and Mechanical Manipulation, Vol. 3</strong>:  Abrasive and Other Processes not Accomplished with Cutting Tools</cite>, by Charles Holtzapffel.
+* <u><strong>Turning and Mechanical Manipulation, Vol. 3</strong>:  Abrasive and Other Processes not Accomplished with Cutting Tools</u>, by Charles Holtzapffel.

@@ -426,7 +426,7 @@ The columns in the table below, the number of revolutions, represents the full r
 
 To generalize what was found, for a given number of Lobes(L),
 
-:   <div class="indent" markdown="1">
+<div class="indent" markdown="1">
 
 M3Speed<sub>L</sub> = Lobes × 50%
 
@@ -434,7 +434,7 @@ M3Speed<sub>L</sub> = Lobes × 50%
 
 There are solutions also at harmonic values to this speed. So, for a given harmonic value (H),
 
-:   <div class="indent" markdown="1">
+<div class="indent" markdown="1">
 
 M3Speed<sub>LH</sub> = M3Speed<sub>L</sub> ÷ H
 
@@ -442,7 +442,7 @@ M3Speed<sub>LH</sub> = M3Speed<sub>L</sub> ÷ H
 
 What was also found is that the number of revolutions (R) required to complete the pattern equals the harmonic.
 
-:   <div class="indent" markdown="1">
+<div class="indent" markdown="1">
 
 R = H
 
@@ -454,26 +454,26 @@ R = H
 </p></td><td>
 <p>So, if you want 5 lobes with a design at the 3rd harmonic, the speed of M3 would need to be:
 </p>
-<dl><dd><div class="indent">L = 5
-</div><div class="indent">H = 3
-</div><div class="indent">R = 3
-</div><div class="indent">M3Speed<sub>L5</sub> = 5 × 50%
-</div><div class="indent">M3Speed<sub>L5</sub> = 250%
-</div><div class="indent">M3Speed<sub>L5H3</sub> = 250% ÷ 3
-</div><div class="indent">M3Speed<sub>L5H3</sub> = 83.33%
-</div></dd></dl></td></tr></table>
+<div class="indent">L = 5
+<br/>H = 3
+<br/>R = 3
+<br/><br/>M3Speed<sub>L5</sub> = 5 × 50%
+<br/>M3Speed<sub>L5</sub> = 250%
+<br/><br/>M3Speed<sub>L5H3</sub> = 250% ÷ 3
+<br/>M3Speed<sub>L5H3</sub> = 83.33%
+</div></td></tr></table>
 
 <table class="layout"><tr><td>
 </td><td>
 <p>Where there are blank cells in this table, there is no good solution.  For example, there are desired solutions such as:
 </p>
-<dl><dd><div class="indent">L = 3
-</div><div class="indent">H = 3
-</div><div class="indent">M3Speed<sub>L3</sub> = 3 × 50%
-</div><div class="indent">M3Speed<sub>L3</sub> = 150%
-</div><div class="indent">M3Speed<sub>L3H3</sub> = 150% ÷ 3
-</div><div class="indent">M3Speed<sub>L3H3</sub> = 50%
-</div></dd></dl></td></tr><tr><td>
+<div class="indent">L = 3
+<br/>H = 3
+<br/><br/>M3Speed<sub>L3</sub> = 3 × 50%
+<br/>M3Speed<sub>L3</sub> = 150%
+<br/><br/>M3Speed<sub>L3H3</sub> = 150% ÷ 3
+<br/>M3Speed<sub>L3H3</sub> = 50%
+</div></td></tr><tr><td>
 <div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 100px; text-align: center;"> <img alt="" src="../assets/images/wiki/RPM-L1-P50-R1.png"/></div>
 <p><strong>1 Lobe</strong><br/><strong>1st Harmonic</strong>
 </p></td><td>
@@ -579,7 +579,7 @@ It is recommended that you pick one approach and always use that one. This will 
 
 When using rosette multiplication, the indexing for phasing is different when indexing the rosette than when indexing the spindle.
 
-**<cite>Example</cite>**
+**<u>Example</u>**
 For this example, an 8-sided rosette will be virtualized to be 7-sided by rotating the rosette at <sup><small>7</small></sup>/<sub><small>8</small></sub> speed (87.5%) of the spindle. The spindle (and the object) continues to run at 100%.
 
 <table class="layout"><tr><td rowspan="2">

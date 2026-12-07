@@ -28,10 +28,10 @@ A Nested Spheres, sometimes called a Chinese Ball or Boules de Canton, was popul
 
 #### Books and Papers
 
-* <cite><strong>Manuel du Tourneur, the Plates and Volume 2</strong></cite> (2010) by Jeremy Soulsby (an English translation of Louis-Eloy Bergeron's 1792 book)
-* <cite><strong>Tour de Force Wood Turning</strong></cite> (2013) by Claude Lethiecq. This paper is a great follow-up to the work done by Springett.
-* <cite><strong>Turning and Mechanical Manipulation, Vol. 4 - Hand Or Simple Turning: Principles and Practice</strong></cite> (1881) by John Jacob Holtzapffel.
-* <cite><strong>Woodturning Wizardry</strong></cite> (2005) by David Springett.
+* <u><strong>Manuel du Tourneur, the Plates and Volume 2</strong></u> (2010) by Jeremy Soulsby (an English translation of Louis-Eloy Bergeron's 1792 book)
+* <u><strong>Tour de Force Wood Turning</strong></u> (2013) by Claude Lethiecq. This paper is a great follow-up to the work done by Springett.
+* <u><strong>Turning and Mechanical Manipulation, Vol. 4 - Hand Or Simple Turning: Principles and Practice</strong></u> (1881) by John Jacob Holtzapffel.
+* <u><strong>Woodturning Wizardry</strong></u> (2005) by David Springett.
 
 #### Presentations
 

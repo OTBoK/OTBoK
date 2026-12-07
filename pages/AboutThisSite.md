@@ -2,16 +2,14 @@
 title: "About This Site"
 permalink: /AboutThisSite/
 pmwiki: Main.AboutThisSite
-last_modified: 2023-10-26
+last_modified: 2026-12-07
 ---
 
-Nothing will ever please me, no matter how excellent or beneficial, if I must retain the knowledge of it to myself. And if wisdom were given me under the express condition that it must be kept hidden and not uttered, I should refuse it. No good thing is pleasant to possess, without friends to share it.
-
-<div class="indent" markdown="1">
-
-From [Seneca the Younger](https://en.wikipedia.org/wiki/Seneca_the_Younger)'s "*[Moral Letters](https://en.wikipedia.org/wiki/Epistulae_Morales_ad_Lucilium)*" to [Lucilius](https://en.wikipedia.org/wiki/Lucilius_Junior), Letter 6, *"On Sharing Knowledge"*
-
-</div>
+<aside class="boxed right" style="width: 360px">
+<p>Nothing will ever please me, no matter how excellent or beneficial, if I must retain the knowledge of it to myself. And if wisdom were given me under the express condition that it must be kept hidden and not uttered, I should refuse it. No good thing is pleasant to possess, without friends to share it.
+</p>
+<div class="indent">From <a href="https://en.wikipedia.org/wiki/Seneca_the_Younger">Seneca the Younger</a>'s "<em><a href="https://en.wikipedia.org/wiki/Epistulae_Morales_ad_Lucilium">Moral Letters</a></em>" to <a href="https://en.wikipedia.org/wiki/Lucilius_Junior">Lucilius</a>, Letter 6, <em>"On Sharing Knowledge"</em>
+</div></aside>
 
 Ornamental turning is a bit of a niche in the woodturning community, and can be exasperating when trying to get started. I know I found it to be that way.
 
@@ -27,7 +25,7 @@ This is to be a free, web-based reference tool for those who are new to ornament
 
 The information presented here is given without any commercial gain. The Ornamental Turners Int'l choose to fund this and provide it free to all.
 
-The site uses wiki format so that others can maintain it also. If you are interested, please contact me at [OTBookOfKnowledge @ Gmail.com](mailto:OTBookOfKnowledge@Gmail.com).
+If you would like to contribute to this site, please contact me at [OTBookOfKnowledge @ Gmail.com](mailto:OTBookOfKnowledge@Gmail.com).
 
 ---
 
@@ -39,32 +37,18 @@ If you are seeking information about the history of this truly wonderful craft, 
 
 If this site helped you get started, and you enjoy it, then my goal has been achieved.
 
-:   <div class="indent" markdown="1">
-
-With kindest regards,
-
-</div>
-
-    <div class="indent" markdown="1">
-
-Rich Colvin
-
-</div>
-
-    <div class="indent" markdown="1">
-
-*Initial author*
-
-</div>
+<p class="indent">With kindest regards,<br>
+Rich Colvin<br>
+<em>Initial author</em></p>
 
 ---
 
-**<cite>The legal stuff</cite>:**
+**<u>The legal stuff</u>:**
 
-<figure class="frame right" style="width: 100px"><img alt="" loading="lazy" src="../assets/images/wiki/88x31.png"/></figure>
+<a class="cc-badge" href="http://creativecommons.org/licenses/by-sa/4.0/"><img src="../assets/images/wiki/88x31.png" width="88" height="31" alt="Creative Commons BY-SA 4.0 license"></a>
 
 This work is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/).
 
 To the extent that material may appear to be infringed, I assert that such alleged infringement is permissible under fair use principles in U.S. copyright laws. If you believe material has been used in an unauthorized manner, please contact me at the eMail listed above.
 
-**And please <cite>remember</cite>:** The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment. Safety measures should be followed to protect yourself and those in your shop. Be sure to read and follow all instructions from the manufacturer, and and utilize proper safety equipment. Never consume alcohol or anything that could impair your judgement before using tools.
+**And please <u>remember</u>:** The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment. Safety measures should be followed to protect yourself and those in your shop. Be sure to read and follow all instructions from the manufacturer, and utilize proper safety equipment. Never consume alcohol or anything that could impair your judgement before using tools.

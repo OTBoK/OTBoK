@@ -67,7 +67,7 @@ ELFOS versions are outlined below.
 <p> 
 </p></td></tr></table>
 
-**<cite>Notes</cite>:**
+**<u>Notes</u>:**
 
 1. M3 (motor 3) is a configurable axis, and is often used for controlling the [rosette phaser / multiplier](../RosettePhaserMultiplier/)
 2. M4 (motor 4) is a configurable axis, and is easily used for spherical slide
@@ -311,7 +311,7 @@ When using a Teensy 3.2, a microSD card reader is needed for loading the INI fil
 <p>Other drivers can also be used, but these have been extensively tested.
 </p></td></tr></table>
 
-**<cite>Notes</cite>:**
+**<u>Notes</u>:**
 
 1. The [StepperOnline DM542T](https://www.omc-stepperonline.com/digital-stepper-driver-1-0-4-2a-20-50vdc-for-nema-17-23-24-stepper-motor-dm542t) requires less re-configuration as options or connections change. However, it also requires more space than the on-board Pololu DRV8825s.
 2. The [Pololu DRV8825](https://www.pololu.com/product/2133) mounts onto the printed circuit board (PCB). However, it does require more work to ensure it is correctly setup or the chip can be overloaded, necessitating replacement.

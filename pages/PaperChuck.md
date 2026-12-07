@@ -17,7 +17,7 @@ A typical paper chuck is designed to hold an index card (e.g., 4" x 6"), and [Li
 
 <figure class="frame left" style="width: 400px"><a href="../assets/images/wiki/PaperChuck.png"><img alt="Traditional Paper Chuck" loading="lazy" src="../assets/images/wiki/PaperChuck.png"/></a><figcaption><strong>Traditional Paper Chuck</strong></figcaption></figure>
 
-<cite><strong>Note</strong>:</cite> the traditional paper chuck can only be used to show the effects of rocking motion, not pumping motion. There have been some who have made a cylinder (e.g., using a plastic tube) and affixed paper to that. Such a device can indeed show pumping motion. There are some examples below
+<u><strong>Note</strong>:</u> the traditional paper chuck can only be used to show the effects of rocking motion, not pumping motion. There have been some who have made a cylinder (e.g., using a plastic tube) and affixed paper to that. Such a device can indeed show pumping motion. There are some examples below
 
 ## Additional pictures of this device
 

@@ -50,7 +50,7 @@ When making very long pieces, an eccentric steady rest may be necessary. Jean-Cl
 
 #### Books and Papers
 
-* <cite><a href="https://archive.org/embed/artofdoublecount00ashj"><strong>The Art of Double-Counting on the Lathe</strong></a> - Whereby a Variety of Patterns in the form of Ellipses, Triangles, Squares, Pentagons, Hexagons, and Octagons, 3, 4, 5, 6, and 8-Looped Figures, Besides Others of a More Complex Character may be produced by means of the Common Eccentric Chuck used in Combination with the Division Plate and the Eccentric and Elliptical Cutters.  With 60 Illustrations </cite> (1857), by Captain James Ash (inventor of the [Elliptical Cutting Frame](../EllipticalCuttingFrame/)).
+* <u><a href="https://archive.org/embed/artofdoublecount00ashj"><strong>The Art of Double-Counting on the Lathe</strong></a> - Whereby a Variety of Patterns in the form of Ellipses, Triangles, Squares, Pentagons, Hexagons, and Octagons, 3, 4, 5, 6, and 8-Looped Figures, Besides Others of a More Complex Character may be produced by means of the Common Eccentric Chuck used in Combination with the Division Plate and the Eccentric and Elliptical Cutters.  With 60 Illustrations </u> (1857), by Captain James Ash (inventor of the [Elliptical Cutting Frame](../EllipticalCuttingFrame/)).
 * [Eccentric Turning](https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false) (1852), by an Amateur (actually, Nathaniel Brown Engleheart)
 * <cite>Turning and Mechanical Manipulation, vol. 5 - The Principles and Practice of Ornamental or Complex Turning</cite> (1884), by [John Jacob Holtzapffel](https://en.wikipedia.org/wiki/Holtzapffel). This is a great source of information.
 

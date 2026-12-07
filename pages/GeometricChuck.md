@@ -57,8 +57,8 @@ A YouTube video about this piece in use is noted below.
 
 * **[A Brief Account of Ibbetson's Geometric Chuck Manufactured by Holtzapffel & Co.](../assets/files/Book-IbbetsonGeometricChuck-Ibbetson.pdf)** (1833), by John Holt Ibbetson, Esq.
 * **[The Cycloid and All Forms of Cycloidal Curves](../assets/files/Book-Cycloids-Proctor.pdf)**<cite> and on the Use of such Curves in Dealing with the Motions of Planets, Comets, &amp;c. and of Matter Projected from the Sun</cite> (1878), by Richard A Proctor.
-* **<cite>Engine Turning  1680-1980</cite>** (2017), by Martin Richard Matthews.
-* **<cite>Holtzapffel Volume 6</cite>** (2013), by John Edwards. John captured quite a bit about these devices here. It is out of print, but you may be able to get a copy from the [The Society of Ornamental Turners](http://www.the-sot.com).
+* **<u>Engine Turning  1680-1980</u>** (2017), by Martin Richard Matthews.
+* **<u>Holtzapffel Volume 6</u>** (2013), by John Edwards. John captured quite a bit about these devices here. It is out of print, but you may be able to get a copy from the [The Society of Ornamental Turners](http://www.the-sot.com).
 
 <div class="indent" markdown="1">
 
@@ -68,7 +68,7 @@ This chuck is so complicated that John Jacob Holtzapffel never got around to put
 
 * **[Index to the Geometric Chuck](../assets/files/Book-IndextotheGeometricChuck-Bazley.pdf)**<cite>:  A Treatise Upon the Description, in the Lathe, of Simple and Compound Epitrochoidal or “Geometric” Curves</cite> (1875), by Thomas Sebastian Bazely, M.A..
 * **[Patterns for Turning](../assets/files/Book-PatternsForTurning-Elphinstone.pdf)**<cite> comprising Elliptical and other figures Cut on the Lathe Without the Use of Any Ornamental Chuck</cite> (1872), by H. W. Elphinstone.
-* <cite><strong>The Rose Engine Lathe</strong></cite> (1951), by Norman Tweddle. This book has some great examples of this tool in use.
+* <u><strong>The Rose Engine Lathe</strong></u> (1951), by Norman Tweddle. This book has some great examples of this tool in use.
 * **[Specimens in Eccentric Circular Turning](../assets/files/Book-SpecimensinEccentricCircularTurning-Ibbetson.pdf)**<cite> with Practical Instructions for Producing Corresponding Pieces in the Art</cite> (1884), by John Holt Ibbetson.
 
 #### Presentations

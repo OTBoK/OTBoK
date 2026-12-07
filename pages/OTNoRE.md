@@ -120,7 +120,7 @@ It has been a bit of a unicorn, and I could not find much information about it. 
 
 I've not used this device, so I cannot speak to how good it is. In talking with Jeff, he said it was remarkably good, but added that he was probably going to sell it.
 
-**<cite>Update</cite>:** In April 2022, Jeff Hankinson sent me [some pictures](../SorbyRS3000Pics/) of his, and also posted the video below on YouTube. He added these comments:
+**<u>Update</u>:** In April 2022, Jeff Hankinson sent me [some pictures](../SorbyRS3000Pics/) of his, and also posted the video below on YouTube. He added these comments:
 
 <div class="indent" markdown="1">
 

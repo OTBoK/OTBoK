@@ -42,7 +42,7 @@ The headstock is locked in place and does not rock or pump. Instead, the movemen
 1. the spindle is rotated clockwise and counter-clockwise in a back-and-forth, reciprocal motion whilst
 2. the cutter is moved along an axis (i.e., propelled along by a linear slide) and
 
-**<cite>Key note</cite>:** the movement of the spindle is driven by the rotation of the leadscrew used for linear movement of the cutter. This is the opposite of other activities like threading where the spindle drives the leadscrew.
+**<u>Key note</u>:** the movement of the spindle is driven by the rotation of the leadscrew used for linear movement of the cutter. This is the opposite of other activities like threading where the spindle drives the leadscrew.
 
 David Lindow gave a great presentation on how this device works for The Society of Ornamental Turners in February, 2022. The video of that presentation is available at that group's web site. You will probably need to be a member to get access to the video, but joining the SOT is great idea anyway.
 

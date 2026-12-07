@@ -9,7 +9,7 @@ last_modified: 2024-02-06
 
 A Segment Stop is used to control the range of rotational motion on the rose engine lathe, especially when using the [dome chuck](../DomeChuck/) or the [straightline chuck](../StraightlineChuck/) (and possibly the [pencil chuck](../PencilChuck/)).
 
-**<cite>NOTE</cite>:** this is a feature that should only be used on a rose engine lathe where the motion is controlled by a hand crank.
+**<u>NOTE</u>:** this is a feature that should only be used on a rose engine lathe where the motion is controlled by a hand crank.
 
 ## Usage Notes
 

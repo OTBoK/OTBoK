@@ -124,7 +124,7 @@ Steve White has a series of lessons, and they are great to watch for ideas. You 
 
 #### Books and Papers
 
-* **<cite>Engine Turning  1680-1980</cite>** (2017), by Martin Richard Matthews.
+* **<u>Engine Turning  1680-1980</u>** (2017), by Martin Richard Matthews.
 * [John Jacob Holtzapffel](https://en.wikipedia.org/wiki/Holtzapffel)'s 1884 book, is a great source of information.
 
 #### Presentations

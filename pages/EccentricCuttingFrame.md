@@ -7,12 +7,13 @@ last_modified: 2024-12-28
 
 ## Overview
 
+<aside class="boxed right" style="width: 305px">
 <table class="layout"><tr><td colspan="2">On the complexity scale, they fall into:</td></tr>
 <tr><td>1. <strong>Eccentric Cutting Frame</strong></td><td><figure class="frame left" style="width: 100px"><a href="../assets/images/wiki/EccentricCuttingFrame.png"><img alt="" loading="lazy" src="../assets/images/wiki/EccentricCuttingFrame.png"/></a></figure></td></tr>
 <tr><td>2. <a href="../EllipticalCuttingFrame/">Elliptical Cutting Frame</a></td><td><figure class="frame left" style="width: 100px"><a href="../assets/images/wiki/EllipticalCuttingFrame.png"><img alt="" loading="lazy" src="../assets/images/wiki/EllipticalCuttingFrame.png"/></a></figure></td></tr>
 <tr><td>3. <a href="../RoseCuttingFrame/">Rose  Cutting Frame</a></td><td colspan="2"><figure class="frame left" style="width: 100px"><a href="../assets/images/wiki/RoseCuttingFrame.png"><img alt="" loading="lazy" src="../assets/images/wiki/RoseCuttingFrame.png"/></a></figure></td></tr>
 <tr><td>4. <a href="../EpicycloidalCuttingFrame/">Epicycloidal  Cutting Frame</a></td><td><figure class="frame left" style="width: 100px"><a href="../assets/images/wiki/EpicycloidalCuttingFrame.png"><img alt="" loading="lazy" src="../assets/images/wiki/EpicycloidalCuttingFrame.png"/></a></figure></td></tr>
-</table>
+</table></aside>
 
 The Eccentric Cutting Frame is a variation of the fly cutter, but the cutter's body is held in a Drill Spindle. The cutter is spinning along the same axis as the Drill Spindle, but eccentrically from it (like the eccentric chuck).
 
@@ -72,7 +73,7 @@ The book, <cite>The Rose Engine Lathe</cite> by Norman Tweddle, has some great e
 
 #### Books and Papers
 
-* <cite><a href="https://archive.org/embed/artofdoublecount00ashj"><strong>The Art of Double-Counting on the Lathe</strong></a> - Whereby a Variety of Patterns in the form of Ellipses, Triangles, Squares, Pentagons, Hexagons, and Octagons, 3, 4, 5, 6, and 8-Looped Figures, Besides Others of a More Complex Character may be produced by means of the Common Eccentric Chuck used in Combination with the Division Plate and the Eccentric and Elliptical Cutters.  With 60 Illustrations </cite> (1857), by Captain James Ash (inventor of the [Elliptical Cutting Frame](../EllipticalCuttingFrame/)).
+* <u><a href="https://archive.org/embed/artofdoublecount00ashj"><strong>The Art of Double-Counting on the Lathe</strong></a> - Whereby a Variety of Patterns in the form of Ellipses, Triangles, Squares, Pentagons, Hexagons, and Octagons, 3, 4, 5, 6, and 8-Looped Figures, Besides Others of a More Complex Character may be produced by means of the Common Eccentric Chuck used in Combination with the Division Plate and the Eccentric and Elliptical Cutters.  With 60 Illustrations </u> (1857), by Captain James Ash (inventor of the [Elliptical Cutting Frame](../EllipticalCuttingFrame/)).
 * [Eccentric Turning](https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false), by an Amateur (actually, Nathaniel Brown Engleheart)
 * <cite>The Rose Engine Lathe</cite>, by Norman Tweddle. This book has some great examples of this tool in use.
 

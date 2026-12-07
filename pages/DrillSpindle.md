@@ -31,7 +31,7 @@ Cutting Frames are not hard to make if you have a metal lathe (or access to one)
 
 If you wish to make your own Drill Spindle, [Bill Ooms](http://billooms.com/resourceOT.html) has provided great directions. This design uses an ER style collet holder. This design works quite well, and an ER-16 can be used to hold up to a bit with a <sup>3</sup>/<sub>8</sub>" shank.
 
-**<cite>Key Note</cite>:** Drill Spindles are like cutting frames in that they are where the quality of ornamental cutting comes to life. If there is vibration in the drill spindle it will be transmitted to the cuts, and the quality of the work will be poor.
+**<u>Key Note</u>:** Drill Spindles are like cutting frames in that they are where the quality of ornamental cutting comes to life. If there is vibration in the drill spindle it will be transmitted to the cuts, and the quality of the work will be poor.
 
 When you are using the ornamental lathe, listen for noise in the drill spindle. The drill spindle should have a whir like a finely tuned machine, and the noise level should be low. If there is vibration, the noise level will be higher. Sometimes much higher. And the tone of the noise will be higher:L It won't sound or run like a finely tuned machine.
 

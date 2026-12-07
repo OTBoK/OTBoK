@@ -83,11 +83,7 @@ I've found the [Tormek grinder](https://www.Tormek.com/) to meet my needs, thoug
 * The [Sharpening Handbook](https://www.sharpeninghandbook.info/) is intended to also be a good resource for data about sharpening fly cutters. There is information on both [round rod cutters](https://www.sharpeninghandbook.info/WW-RoseEngineFlyCutter-Rod.html), and [traditional cutters](https://www.sharpeninghandbook.info/WW-RoseEngineFlyCutter-Traditional.html). This site is especially useful if you are looking to use a [Tormek](https://www.Tormek.com/) grinder.
 * Ed French created a number of sharpening jigs, and has posted them on [GitHub](https://www.GitHub.com) in his folder, [SharpeningJigs](https://github.com/elfren/SharpeningJigs). Ed posted the STL files, along with the Fusion 360 F3D files. Both the goniostats and the the pucks have a PDF in the folder discussing their use. Ed noted,
 
-  <div class="indent" markdown="1">
-
-*These pucks are designed to be used manually on a flat diamond hone or knife sharpener as well as on lapping machines. The carbide cutters are called split end or half straight. The pucks and goniostats can be 3d printed with 30% infill. The 3dPrintModifier may be used in slicer software to increase infill to 100% around the holes in the pucks.*
-
-</div>
+  *These pucks are designed to be used manually on a flat diamond hone or knife sharpener as well as on lapping machines. The carbide cutters are called split end or half straight. The pucks and goniostats can be 3d printed with 30% infill. The 3dPrintModifier may be used in slicer software to increase infill to 100% around the holes in the pucks.*
 
 #### Presentations
 

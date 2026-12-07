@@ -7,12 +7,13 @@ last_modified: 2024-12-16
 
 ## Overview
 
+<aside class="boxed right" style="width: 305px">
 <table class="layout"><tr><td colspan="2">On the complexity scale, they fall into:</td></tr>
 <tr><td>1. <a href="../EccentricCuttingFrame/">Eccentric Cutting Frame</a></td><td><figure class="frame left" style="width: 100px"><a href="../assets/images/wiki/EccentricCuttingFrame.png"><img alt="" loading="lazy" src="../assets/images/wiki/EccentricCuttingFrame.png"/></a></figure></td></tr>
 <tr><td>2. <a href="../EllipticalCuttingFrame/">Elliptical Cutting Frame</a></td><td><figure class="frame left" style="width: 100px"><a href="../assets/images/wiki/EllipticalCuttingFrame.png"><img alt="" loading="lazy" src="../assets/images/wiki/EllipticalCuttingFrame.png"/></a></figure></td></tr>
 <tr><td>3. <strong>Rose  Cutting Frame</strong></td><td colspan="2"><figure class="frame left" style="width: 100px"><a href="../assets/images/wiki/RoseCuttingFrame.png"><img alt="" loading="lazy" src="../assets/images/wiki/RoseCuttingFrame.png"/></a></figure></td></tr>
 <tr><td>4. <a href="../EpicycloidalCuttingFrame/">Epicycloidal  Cutting Frame</a></td><td><figure class="frame left" style="width: 100px"><a href="../assets/images/wiki/EpicycloidalCuttingFrame.png"><img alt="" loading="lazy" src="../assets/images/wiki/EpicycloidalCuttingFrame.png"/></a></figure></td></tr>
-</table>
+</table></aside>
 
 Rose Cutting Frames are a really interesting fly cutter where the cutter's holder rides along a rosette for it's movement (whilst also spinning).
 

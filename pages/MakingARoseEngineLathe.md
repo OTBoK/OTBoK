@@ -31,7 +31,7 @@ The [MDF Rose Engine Lathe](../MDFRoseEngineLathe/)  is oftentimes how people ge
 </li></ol></td><td>
 <ol><li>Depending on what the artist wants to do, the design may have to be started on a traditional lathe and moved to an ornamental lathe (or vice versa).
 <ul><li>These movements allow for the introduction of error, though the amount of error could be small enough that it won't matter.
-</li><li><strong><cite>Note</cite>:</strong> This was resolved in the MDF Rose Engine Lathe 2.0 design as it uses a spindle with a Morse taper.
+</li><li><strong><u>Note</u>:</strong> This was resolved in the MDF Rose Engine Lathe 2.0 design as it uses a spindle with a Morse taper.
 </li></ul></li><li>If you are wanting to pursue <a href="../FixedToolTurning/">fixed tool work</a> or <a href="../Guilloche/">guilloché</a>, the MDF Rose Engine lathe is probably not the right tool.
 </li></ol></td></tr></table>
 

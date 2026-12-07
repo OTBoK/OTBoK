@@ -115,7 +115,7 @@ Where possible, I've included links to electronic publications so you can get ac
 </p>
 <p>This published article relates to the Plumier book:
 </p>
-<ul><li><strong>Patterns Inspired by Charles Plumier’s <cite>Manuel du Tourneur</cite> </strong> by David Lindow.  Interpretation of historical patterns.  <a href="https://ornamentalturners.org">Ornamental Turners International</a> Newsletter, Volume 29, Special Edition 2 - December, 2022, pg. 19
+<ul><li><strong>Patterns Inspired by Charles Plumier’s <u>Manuel du Tourneur</u> </strong> by David Lindow.  Interpretation of historical patterns.  <a href="https://ornamentalturners.org">Ornamental Turners International</a> Newsletter, Volume 29, Special Edition 2 - December, 2022, pg. 19
 </li></ul><p>David M. MacMillan and Rollande Krandall have great web site, <a href="https://www.circuitousroot.com/artifice/machine-shop/ornamental-turning/literature/early/index.htmlf">Circuitous Root</a> which outlines some of these; however, this book is one of the earliest known books on ornamental turning, and like Bergeron, it is still referenced by many.
 </p></td></tr><tr><td colspan="2">
 <hr/>
@@ -321,9 +321,9 @@ I purchased a used (but very good quality) copy for $14.00.
 </p>
 <p>Claude unfortunately passed away in the 2010s, but his body of work remains an awe to all. He really took David Springett's <cite>Woodturning Wizardry</cite> to a whole new level. And in the introduction to this opus, Claude notes:
 </p>
-<dl><dd><div class="indent"><em>Had I not read David Springett's book <cite>Woodturning Wizardry</cite> back in 1993, this book would never have been written. So it is only fair that it is my turn to dedicate this book to him.</em>
-</div><div class="indent"><em>But even as I write this I am still not sure if I should be angry or grateful to him for having started this whole adventure.</em>
-</div></dd></dl><p>What is wonderful is that he documented his work and the techniques he used, and it is freely available at <a href="https://sites.google.com/site/tourdeforcewoodturning">this web site</a>. I snagged a copy of the complete document for this site just to be sure it is not lost.
+<div class="indent"><em>Had I not read David Springett's book <cite>Woodturning Wizardry</cite> back in 1993, this book would never have been written. So it is only fair that it is my turn to dedicate this book to him.</em>
+<br/><br/><em>But even as I write this I am still not sure if I should be angry or grateful to him for having started this whole adventure.</em>
+</div><p>What is wonderful is that he documented his work and the techniques he used, and it is freely available at <a href="https://sites.google.com/site/tourdeforcewoodturning">this web site</a>. I snagged a copy of the complete document for this site just to be sure it is not lost.
 </p>
 <p>This <a href="https://youtu.be/Xw1rs-DKdAs">YouTube video</a> shows Claude talking about the Chinese nested spheres he makes. It was recorded at the 2010 AAW symposium.
 </p></td></tr><tr><td colspan="2">
@@ -423,8 +423,8 @@ It is a highly detailed instruction manual covering all aspects of ornamental tu
 </p>
 <p>This is an excellent book that outlines how to make spheres within spheres, stars within cubes, and other amazing items.
 </p>
-<dl><dd><div class="indent"><em>"... woodturners over the centuries have developed a whole range of extraordinary structures which seem at first sight to be quite impossible. In fact, all of these things can be made by anyone with basic woodturning skills, an ordinary lathe and simple hand tools - and this book shows you how."</em>
-</div></dd></dl><p>This is all stuff you can make on a "traditional" lathe, but works well when combined with items made on the rose engine lathe.
+<div class="indent"><em>"... woodturners over the centuries have developed a whole range of extraordinary structures which seem at first sight to be quite impossible. In fact, all of these things can be made by anyone with basic woodturning skills, an ordinary lathe and simple hand tools - and this book shows you how."</em>
+</div><p>This is all stuff you can make on a "traditional" lathe, but works well when combined with items made on the rose engine lathe.
 </p>
 <p>Note: Holtzapffel's Turning and Mechanical Manipulation, vol. 4 is a good resource for helping with these endeavours. Springett's book is good as it gives more succinct instructions and great pictures (in the 2d edition).
 </p>

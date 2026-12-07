@@ -71,7 +71,7 @@ An alternate option recommended by Ed French is to affix the pulley to the beari
 
 #### Notes regarding the Belt Guide Top Pulley
 
-1. **<cite>Note</cite> :** A Belt Guide Top Pulley is not needed when making a Horizontal Cutting Frame. The cable from the is routed through the Belt Guide Side Pulleys and around the Cutter Head.
+1. **<u>Note</u> :** A Belt Guide Top Pulley is not needed when making a Horizontal Cutting Frame. The cable from the is routed through the Belt Guide Side Pulleys and around the Cutter Head.
 2. Two bearings are used (gray parts in the picture to the right).
 3. The **Bearing Grommet** has to be longer (blue part in the picture to the right).
 4. A **Spacer** was turned to separate the bearings so that the bearings are flush with both sides of the pulley (green part in the picture to the right).

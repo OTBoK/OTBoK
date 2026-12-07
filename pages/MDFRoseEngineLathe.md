@@ -43,7 +43,7 @@ Jon discusses stepper motors in the video below from the 2018 [Ornamental Turner
 
 There are a number of approaches for controlling the stepper motors, and these are outlined in the [Automation](../Automation/) page.
 
-One of note is the [ELFOS](../ELFOS/) system which is programmed to make this system a great tool for the artist. **<cite>Fear not though</cite>:** the complete user manual for this system is online at the [MDF Rose Ehgine Lathe 2.0 Library](http://mdfre2.colvintools.com/), and includes a whole host of information on how to use the system to achieve the desired artistic effects. The programming efforts for this are come from Edward French, an awesome programmer who is posting his efforts on [GitHub](https://github.com/) in the [RoseEngine\_SpindleAndAxis project](https://github.com/elfren/RoseEngine_SpindleAndAxis).
+One of note is the [ELFOS](../ELFOS/) system which is programmed to make this system a great tool for the artist. **<u>Fear not though</u>:** the complete user manual for this system is online at the [MDF Rose Ehgine Lathe 2.0 Library](http://mdfre2.colvintools.com/), and includes a whole host of information on how to use the system to achieve the desired artistic effects. The programming efforts for this are come from Edward French, an awesome programmer who is posting his efforts on [GitHub](https://github.com/) in the [RoseEngine\_SpindleAndAxis project](https://github.com/elfren/RoseEngine_SpindleAndAxis).
 
 Similar drive mechanisms have been used for implementing a leadscrew. This leadscrew movement can then be used to implement a [curvilinear slide](../CurvilinearSlide/) type of movement.
 

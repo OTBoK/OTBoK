@@ -95,9 +95,9 @@ It should be noted that the brush needs to have brass bristles. Plastic ones wil
 
 As mentioned, the wire shown in the picture to the right is connected to an earth ground. Mine is wired via the ground pin on an electrical plug. Others in the USA have told me they do the same, however you will need to ensure your electrical code requirement where you live.
 
-**<cite>Note 1</cite>:** It is a good practice to bond this grounding to the base for the machine also (on the MDF Rose Engine Lathe, bond to the metal plate on the top).
+**<u>Note 1</u>:** It is a good practice to bond this grounding to the base for the machine also (on the MDF Rose Engine Lathe, bond to the metal plate on the top).
 
-**<cite>Note 2</cite>:** Some have mentioned that certain types of drive belts do not accumulate static electricity as much as others. I have no experience with this, and can only add that grounding the wires as mentioned is a good practice.
+**<u>Note 2</u>:** Some have mentioned that certain types of drive belts do not accumulate static electricity as much as others. I have no experience with this, and can only add that grounding the wires as mentioned is a good practice.
 
 ## More Information
 

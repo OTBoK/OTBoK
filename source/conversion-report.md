@@ -9,6 +9,10 @@ Pages below have something a person should look at after the automatic conversio
 - Could not download https://thefifty9.com/wp-content/uploads/2020/08/51-dZXrPqcL._AC_.jpg: HTTP Error 404: Not Found — the page links to the original address instead
 - Could not download https://www.graincentral.com/wp-content/uploads/2020/02/barley-018.jpg: HTTP Error 403: Forbidden — the page links to the original address instead
 
+## Main.AboutThisSite
+
+- Edited by hand since the conversion — left as it is
+
 ## Main.AdditionalExamples
 
 - Kept a layout table (11 rows) — check it reads well

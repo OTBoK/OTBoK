@@ -30,7 +30,7 @@ The second use case, moving something at very slow speeds, is the primary purpos
 </p>
 <ul><li>for DC motors, this is typically a potentiometer to reduce the voltage
 </li><li>for AC motors, a VFD used to reduce the AC frequency.
-</li></ul><p><strong><cite>Downside</cite>:</strong> In either case, as the speed is reduced, the delivered torque is also reduced. At a certain point, there is not enough torque to sustain the operation.
+</li></ul><p><strong><u>Downside</u>:</strong> In either case, as the speed is reduced, the delivered torque is also reduced. At a certain point, there is not enough torque to sustain the operation.
 </p>
 <p>One good example of geared motor is the rotisserie (AKA, rotary spit) used on gas grills. I have seen examples of using this approach on a number of rose engine lathes. This is how my first machine was driven.
 </p></td></tr><tr><td>
@@ -43,9 +43,9 @@ The second use case, moving something at very slow speeds, is the primary purpos
 <figure class="frame right" style="width: 150px"><a href="../assets/images/wiki/VFD.png"><img alt="VFD on a PowerMatic Lathe" loading="lazy" src="../assets/images/wiki/VFD.png"/></a><figcaption><strong>VFD on a PowerMatic Lathe</strong></figcaption></figure>
 <ul><li>If the frequency is increased, the motor turns faster.
 </li><li>If the frequency is decreased, the motor turns slower.
-</li></ul><p><strong><cite>Downside #1</cite>:</strong> As the speed is reduced, the delivered torque is also reduced. At a certain point, there is not enough torque to sustain the operation.
+</li></ul><p><strong><u>Downside #1</u>:</strong> As the speed is reduced, the delivered torque is also reduced. At a certain point, there is not enough torque to sustain the operation.
 </p>
-<p><strong><cite>Downside #2</cite>:</strong> As the speed is reduced, the ability to cool the motor is often also reduced. Many motors have built in fans which depend on a certain speed to deliver adequate air volume. When spinning substantially slower, there is not sufficient volume of air.
+<p><strong><u>Downside #2</u>:</strong> As the speed is reduced, the ability to cool the motor is often also reduced. Many motors have built in fans which depend on a certain speed to deliver adequate air volume. When spinning substantially slower, there is not sufficient volume of air.
 </p>
 <p>One good example of motor using a VFD is the spindle drive on your "traditional" lathe. My PowerMatic lathe has such an option. But, it can only be used down to a certain speed. Often times, this is around 75 RPM which is far too fast for a rose engine lathe.
 </p>
@@ -62,7 +62,7 @@ The second use case, moving something at very slow speeds, is the primary purpos
 <figure class="frame right" style="width: 150px"><a href="../assets/images/wiki/PololuTic-2.png"><img alt="Pololu Tic" loading="lazy" src="../assets/images/wiki/PololuTic-2.png"/></a><figcaption><strong>Pololu Tic</strong></figcaption></figure>
 <p>The retention of torque is a very key aspect as it allows the turner to achieve great results in their cuts on the rose engine lathe. Many report that they are far better than were ever achieved using hand-cranked operations.
 </p>
-<p><strong><cite>Downside</cite>:</strong> The key downside to using stepper motors is that they require a bit more knowledge to setup. Controllers like the Pololu Tic 36v4 are available at a reasonable cost and are easy to hook up. Tuning them can be an endeavor, but is not terribly painful. (The instructions in <a href="https://mdfre2.colvintools.com/Documents/MDF%20RE%202.0%20-%20Instructions,%20Control%20System%20-%20Spindle%20Stepper%20Motor.pdf">this document</a> outline the approach used for the MDF Rose Engine Lathe 2.0. ) But once it is setup, it works wonderfully!
+<p><strong><u>Downside</u>:</strong> The key downside to using stepper motors is that they require a bit more knowledge to setup. Controllers like the Pololu Tic 36v4 are available at a reasonable cost and are easy to hook up. Tuning them can be an endeavor, but is not terribly painful. (The instructions in <a href="https://mdfre2.colvintools.com/Documents/MDF%20RE%202.0%20-%20Instructions,%20Control%20System%20-%20Spindle%20Stepper%20Motor.pdf">this document</a> outline the approach used for the MDF Rose Engine Lathe 2.0. ) But once it is setup, it works wonderfully!
 </p>
 <p>The MDF Rose Engine Lathe 2.0 is designed to use stepper motors, and the controls are already developed for you.
 </p></td></tr></table>

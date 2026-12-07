@@ -41,6 +41,10 @@ SKIP_PAGES = {"Main.HomePage"}           # converted separately from its source
 # to them become plain text. The OTIBoK group was an older draft of some Main pages.
 LEFTOVER_PAGES = {"Main.Template", "Main.WikiSandbox", "Category.Category", "Category.GroupFooter"}
 LEFTOVER_GROUPS = {"OTIBoK"}
+
+# Pages edited by hand after the conversion. A re-run leaves their files alone;
+# add a page here whenever you edit it, if you ever need to re-run this script.
+HAND_EDITED = {"Main.AboutThisSite"}
 OLD_HOSTS = {"otbok.info", "www.otbok.info"}
 IMAGE_EXT = re.compile(r"\.(jpe?g|png|gif|svg|webp)$", re.I)
 
@@ -178,6 +182,34 @@ def text_of(tag):
     return re.sub(r"\s+", " ", tag.get_text(" ")).strip()
 
 
+def convert_indented_lines(soup, root):
+    """pmwiki's double indent (-->) renders as <dl><dd> holding one <div class=indent> per
+    line. Make it a single indented block, one line per line, keeping blank lines between
+    groups (pmwiki's vspace) - e.g. the worked formulas on Rosette Phaser Multiplier."""
+    for dl in reversed(root.find_all("dl")):
+        if dl.find("dt"):
+            continue                       # a real definition list
+        box = soup.new_tag("div")
+        box["class"] = ["indent"]
+        lines = []
+        for dd in dl.find_all("dd", recursive=False):
+            inner = dd.find_all("div", class_="indent", recursive=False)
+            lines += inner if inner else [dd]
+        first = True
+        for line in lines:
+            gap = line.find("div", class_="vspace") is not None
+            for v in line.find_all("div", class_="vspace"):
+                v.decompose()
+            if not first:
+                box.append(soup.new_tag("br"))
+            first = False
+            for child in list(line.contents):
+                box.append(child.extract())
+            if gap:
+                box.append(soup.new_tag("br"))
+        dl.replace_with(box)
+
+
 def clean_tree(root, page):
     # 1. Hidden editor notes.
     for t in root.find_all(is_hidden):
@@ -267,10 +299,13 @@ def fix_inline_styles(root, page):
         else:
             note(page, f"Dropped inline style \"{st}\"")
             span.unwrap()
-    # <ins> was pmwiki's underline, used mostly for book titles and labels.
+    # <ins> was pmwiki's underline. In bold it marks a label ("Note:", "The legal stuff:"),
+    # which stays underlined; elsewhere it is mostly a book title, shown in italics.
     for ins in root.find_all("ins"):
         if ins.find_parent(re.compile("^h[1-6]$")):
             ins.unwrap()
+        elif ins.find_parent(["strong", "b"]) or ins.find(["strong", "b"]):
+            ins.name = "u"
         else:
             ins.name = "cite"
 
@@ -407,6 +442,18 @@ def convert_tables(soup, root, page):
             table.replace_with(stack)
             continue
 
+        # A one-cell table with a border is a framed box beside the text (e.g. a quotation).
+        if len(cells) == 1 and (table.get("border") or "0") not in ("0", ""):
+            box = soup.new_tag("aside")
+            box["class"] = ["boxed", align if align in ("left", "right") else "center"]
+            w = re.search(r"(\d+)px", table.get("width", "") or "")
+            if w:
+                box["style"] = f"width: {w.group(1)}px"
+            for child in list(cells[0].contents):
+                box.append(child.extract())
+            table.replace_with(box)
+            continue
+
         # A one-cell layout table -> just its contents.
         if len(cells) == 1:
             frag = cells[0]
@@ -455,16 +502,16 @@ def render_body(soup, root, page):
 
     # Coloured text and citations are inline HTML that Markdown has no syntax for.
     for el in root.find_all(["cite", "small", "big", "sup", "sub", "u"]):
-        if el.find_parent(["figure", "table"]):
+        if el.find_parent(["figure", "table", "aside"]):
             continue
         el.replace_with(NavigableString(stash(str(el))))
     for el in root.find_all("span", class_=re.compile("^c-")):
-        if el.find_parent(["figure", "table"]):
+        if el.find_parent(["figure", "table", "aside"]):
             continue
         el.replace_with(NavigableString(stash(str(el))))
 
-    for el in root.find_all(["figure", "table"]):
-        if el.find_parent(["figure", "table"]) or el.find_parent(class_="figure-stack"):
+    for el in root.find_all(["figure", "table", "aside"]):
+        if el.find_parent(["figure", "table", "aside"]) or el.find_parent(class_="figure-stack"):
             continue
         token = stash(str(el))
         el.replace_with(BeautifulSoup(f"<p>{token}</p>", "html.parser"))
@@ -480,6 +527,13 @@ def render_body(soup, root, page):
     for a in root.find_all("a", id=True):
         if not a.get("href"):
             a.replace_with(NavigableString(stash(f'<a id="{html.escape(a["id"])}"></a>')))
+
+    # Inside a bullet point the list already indents, and Markdown can't hold an HTML block
+    # there, so an indented line becomes a plain paragraph within the bullet.
+    for div in root.find_all("div", class_="indent"):
+        if div.find_parent("li"):
+            div.name = "p"
+            del div["class"]
 
     # Indented blocks: inner Markdown inside an HTML div (kramdown markdown="1").
     for div in reversed(root.find_all("div", class_="indent")):
@@ -554,12 +608,20 @@ def protect_liquid(md):
     return md
 
 
+def page_file(full):
+    """'Main.CuttingFrame' -> pages/CuttingFrame.md, 'Group.Name' -> pages/Group/Name.md."""
+    group, name = full.split(".", 1)
+    name = ascii_name(name)
+    return OUT_PAGES / (f"{name}.md" if group == "Main" else f"{group}/{name}.md")
+
+
 def convert_page(full):
     doc = BeautifulSoup((SRC_HTML / f"{full}.html").read_text(errors="replace"), "html.parser")
     root = doc.find(id="wikitext")
     if root is None:
         note(full, "No page text found — not converted")
         return None
+    convert_indented_lines(doc, root)
     clean_tree(root, full)
     rewrite_links(root, full)
     fix_inline_styles(root, full)
@@ -569,9 +631,7 @@ def convert_page(full):
     convert_tables(doc, root, full)
     body = render_body(doc, root, full)
     title = wiki_title(full)
-    group, name = full.split(".", 1)
-    name = ascii_name(name)
-    out = OUT_PAGES / (f"{name}.md" if group == "Main" else f"{group}/{name}.md")
+    out = page_file(full)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(front_matter(full, title, last_modified(doc)) + protect_liquid(body))
     return out
@@ -670,6 +730,9 @@ def main():
     converted = 0
     for full in PAGES:
         if full in SKIP_PAGES:
+            continue
+        if full in HAND_EDITED and page_file(full).exists():
+            note(full, "Edited by hand since the conversion — left as it is")
             continue
         if convert_page(full):
             converted += 1

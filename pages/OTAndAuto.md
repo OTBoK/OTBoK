@@ -7,13 +7,10 @@ last_modified: 2024-02-06
 
 ## Overview
 
-Automation is the technology by which a process or procedure is performed with minimal human assistance.
-
-<div class="indent" markdown="1">
-
-<small>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems by Mikell Groover</small>
-
-</div>
+<aside class="boxed right" style="width: 450px">
+<p>Automation is the technology by which a process or procedure is performed with minimal human assistance.
+</p><div class="indent"><small>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems by Mikell Groover</small>
+</div></aside>
 
 [Automation](https://en.wikipedia.org/wiki/Automation) of cutting movements is one of the defining elements of ornamental turning (OT). It is truly what separates ornamental turning from carving as both OT and carving can be used to achieve a desired shape.
 
