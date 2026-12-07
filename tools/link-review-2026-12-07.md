@@ -87,12 +87,12 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 
 ## Refused an automatic check (401/403) - most are sites that block scripts and work in a browser; spot-check
 
-- [ ] http://ornamentalturners.org/ (403) - `Reciprocrator`
-- [ ] https://OrnamentalTurners.org (403) - `CuttingFrame`, `DomeChuck`, `Finials`, `HoltzapffelRoseEngineLathe`, `Ovals`, `PenTurning`, `RoseEngineLathe`, `Rosette`
+- [x] http://ornamentalturners.org/ (403) - `Reciprocrator` (works - Rich)
+- [x] https://OrnamentalTurners.org (403) - `CuttingFrame`, `DomeChuck`, `Finials`, `HoltzapffelRoseEngineLathe`, `Ovals`, `PenTurning`, `RoseEngineLathe`, `Rosette` (works - Rich)
 - [ ] https://download.e-bookshelf.de/download/0000/5860/96/L-G-0000586096-0002309089.pdf (403) - `Books`
 - [ ] https://goldmachinery.com (403) - `BrocadeMachine`
-- [ ] https://ornamentalturners.org (403) - `AmplitudeAdjuster`, `ArtistsOrnamentallyTurningArt`, `Barleycorn`, `Books`, `Boxes`, `CrossSlide`, `CurlingFinishOnBrass`, `CuttingFrame`, `DrillSpindle`, `ECFOnFlatSurfaces`, `ECFOnRoundSurfaces`, `EccentricChuck`, `EccentricCuttingFrame`, `EllipticalCompensator`, `EngineTurning`, `FixedToolTurning`, `GeometricChuck`, `Guilloche`, `Kaleidoscopes`, `LaserDecoration`, `LevelingChuck`, `MDFRoseEngineLathe`, `NestedSpheres`, `PaperChuck`, `Pumping`, `QuickChangeToolPost`, `Retractor`, `Sharpening`, `Threading`, `Workholding`
-- [ ] https://ornamentalturners.org/ (403) - `AcornBoxWithScrewLid`, `CuttingFrame`, `DomeChuck`, `GeometricChuck`, `LatheEngraver`, `Sharpening`, `Undulator`
+- [x] https://ornamentalturners.org (403) - `AmplitudeAdjuster`, `ArtistsOrnamentallyTurningArt`, `Barleycorn`, `Books`, `Boxes`, `CrossSlide`, `CurlingFinishOnBrass`, `CuttingFrame`, `DrillSpindle`, `ECFOnFlatSurfaces`, `ECFOnRoundSurfaces`, `EccentricChuck`, `EccentricCuttingFrame`, `EllipticalCompensator`, `EngineTurning`, `FixedToolTurning`, `GeometricChuck`, `Guilloche`, `Kaleidoscopes`, `LaserDecoration`, `LevelingChuck`, `MDFRoseEngineLathe`, `NestedSpheres`, `PaperChuck`, `Pumping`, `QuickChangeToolPost`, `Retractor`, `Sharpening`, `Threading`, `Workholding` (works - Rich)
+- [x] https://ornamentalturners.org/ (403) - `AcornBoxWithScrewLid`, `CuttingFrame`, `DomeChuck`, `GeometricChuck`, `LatheEngraver`, `Sharpening`, `Undulator` (works - Rich)
 - [ ] https://player.vimeo.com/video/33538356 (401) - `Guilloche`
 - [ ] https://scholarcommons.scu.edu/cgi/viewcontent.cgi?article=1004&context=math_compsci (403) - `GeometricChuck`
 - [ ] https://www.amanatool.com/products/router-bits/router-bit-parts-accessories/high-precision-router-collet-reducers.html?rb_diameter=3968&rb_shank=2987 (403) - `MakingACuttingFrame`
@@ -102,7 +102,7 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 - [x] (replaced 07 December 2026 by assets/images/photos/BarleyCorns.jpg, Wikimedia Commons, CC BY-SA 2.0 KR) https://www.graincentral.com/wp-content/uploads/2020/02/barley-018.jpg (403) - `Barleycorn`, `ECFOnFlatSurfaces`, `ECFOnRoundSurfaces`
 - [ ] https://www.merriam-webster.com/dictionary/matte (403) - `Graining`
 - [ ] https://www.omc-stepperonline.com/digital-stepper-driver-1-0-4-2a-20-50vdc-for-nema-17-23-24-stepper-motor-dm542t (403) - `ELFOS`
-- [ ] https://www.ornamentalturners.org (403) - `OTINewsletter`
+- [x] https://www.ornamentalturners.org (403) - `OTINewsletter` (works - Rich)
 - [ ] https://www.osha.gov/wood-dust (403) - `StartupActivities`
 - [ ] https://www.printables.com (403) - `GeometricChuck`
 - [ ] https://www.printables.com/model/405736-geometric-chuck (403) - `GeometricChuck`
