@@ -276,7 +276,7 @@ The web site,
 
 <div class="indent" markdown="1">
 
-There is a good web site, [Traduction de l'Aide du logiciel CornLathe3](http://scalaire00.free.fr/Tournage-Ornemental/Docs%20COrnLathe/patterns/patterns-about_Fr.html), which has this convention outlined well, so I won't repeat it here. The page is partly in French, and partly in English, but you should be able to get the general idea. (By the way, a number of the earliest books on ornamental turning are in French, and there is a [great school](https://escoulen.com/) which teaches OT in southern France. So learning French could be a useful skill for OT, and for impressing your spouse!)
+There is a good web site, [Traduction de l'Aide du logiciel CornLathe3](http://scalaire00.free.fr/Tournage-Ornemental/Docs%20COrnLathe/patterns/patterns-about_Fr.html), which has this convention outlined well, so I won't repeat it here. The page is partly in French, and partly in English, but you should be able to get the general idea. (By the way, a number of the earliest books on ornamental turning are in French, and there is a [great school](https://www.escoulen.com/) which teaches OT in southern France. So learning French could be a useful skill for OT, and for impressing your spouse!)
 
 </div>
 

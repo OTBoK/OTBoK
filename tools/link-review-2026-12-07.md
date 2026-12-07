@@ -59,7 +59,7 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 - [x] http://ornamentalturners.com/forums/index.php?forums/the-mdf-rose-engine.22/ (500) - `MDFRoseEngineLathe` (link removed at Rich's request)
 - [x] http://www.bealltool.com/products/turning/colletchuck.php (308) - `ColletChuck` (now https://www.leevalley.com/en-ca/tools/beall-tools - Rich)
 - [x] http://www.the-sot.com/Matthews.php (ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED) - `Books` (now https://www.the-sot.org/; items "through the SOT's web site" - Rich: the site blocks direct links)
-- [ ] https://escoulen.com/ (ERR URLError: <urlopen error [Errno 54] Connection reset by ) - `Rosette`
+- [x] https://escoulen.com/ (ERR URLError: <urlopen error [Errno 54] Connection reset by ) - `Rosette` (now https://www.escoulen.com/ - Rich)
 - [ ] https://ia804501.us.archive.org/34/items/sim_scientific-american-supplement_1913-07-05_76_1957/sim_scientific-american-supplement_1913-07-05_76_1957.pdf (ERR URLError: <urlopen error timed out>) - `Undulator`
 - [ ] https://kentsupplies.com/beading-and-jewelry-tools/polishing-paste/oil-based-lapping-paste/13-pieces-set-of-20-gram-diamond-lapping-paste-polishing-compound-grits-0.25-to-40-microns.html (503) - `Sharpening`
 - [ ] https://latheengraver.miraheze.org/wiki/Main_Page (ERR URLError: <urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERS) - `LatheEngraver`
