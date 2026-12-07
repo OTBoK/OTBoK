@@ -48,7 +48,7 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 - [x] https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v6n1.pdf (404) - `ArtistsOrnamentallyTurningArt`
 - [x] https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v7n1.pdf (404) - `ArtistsOrnamentallyTurningArt`
 - [x] https://madelathe.com/2016/04/24/an-amplitude-adjuster/ (404) - `AmplitudeAdjuster`
-- [x] https://thefifty9.com/wp-content/uploads/2020/08/51-dZXrPqcL._AC_.jpg (404) - `Books`
+- [x] https://thefifty9.com/wp-content/uploads/2020/08/51-dZXrPqcL._AC_.jpg (404) - `Books` (picture removed, Rich, 07 December 2026)
 - [x] https://turnersco.com/the-amazing-automaton-lathe/ (404) - `AutomatonLathe`
 - [x] https://www.axminstertools.com/us/axminster-eccentric-spiralling-chuck-900093?glCountry=US&glCurrency=USD (404) - `EccentricChuck`
 - [x] https://www.skinnerinc.com/auctions/2623M/lots/232 (404) - `HoltzapffelRoseEngineLathe`
