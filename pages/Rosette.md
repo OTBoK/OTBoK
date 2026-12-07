@@ -7,9 +7,7 @@ last_modified: 2026-12-07
 
 ## Overview
 
-![](../assets/images/wiki/Rocking.png)
-
-![](../assets/images/wiki/Pumping.png)
+<div class="figure-stack right" style="width: 400px"><figure class="frame stacked"><a href="../assets/images/wiki/Rocking.png"><img alt="Rocking" loading="lazy" src="../assets/images/wiki/Rocking.png"/></a></figure><figure class="frame stacked"><a href="../assets/images/wiki/Pumping.png"><img alt="Pumping" loading="lazy" src="../assets/images/wiki/Pumping.png"/></a></figure></div>
 
 Rosettes are cams, and they are used to produce the rocking or pumping actions needed on rose engine lathes. The rosette is truly what makes the magic happen.
 
@@ -264,11 +262,7 @@ The web site,
 
 **Holtzapffel Rosettes**
 
-<figure class="frame center" style="width: 200px"><img alt="F-4" loading="lazy" src="../assets/images/wiki/Rosette-Paper-Chuck---Holtzapffel-Rosette-F4.png"/><figcaption>F-4</figcaption></figure>
-
-<figure class="frame center" style="width: 200px"><img alt="A-12" loading="lazy" src="../assets/images/wiki/Rosette-Paper-Chuck---Holtzapffel-Rosette-A12.png"/><figcaption>A-12</figcaption></figure>
-
-<figure class="frame center" style="width: 200px"><img alt="D-12" loading="lazy" src="../assets/images/wiki/Rosette-Paper-Chuck---Holtzapffel-Rosette-D12.png"/><figcaption>D-12</figcaption></figure>
+<div class="figure-row"><figure class="frame" style="width: 200px"><img alt="F-4" loading="lazy" src="../assets/images/wiki/Rosette-Paper-Chuck---Holtzapffel-Rosette-F4.png"/><figcaption>F-4</figcaption></figure><figure class="frame" style="width: 200px"><img alt="A-12" loading="lazy" src="../assets/images/wiki/Rosette-Paper-Chuck---Holtzapffel-Rosette-A12.png"/><figcaption>A-12</figcaption></figure><figure class="frame" style="width: 200px"><img alt="D-12" loading="lazy" src="../assets/images/wiki/Rosette-Paper-Chuck---Holtzapffel-Rosette-D12.png"/><figcaption>D-12</figcaption></figure></div>
 
 #### Web Sites
 

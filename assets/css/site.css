@@ -246,6 +246,10 @@ figure.frame.center, .figure-stack.center { margin-left: auto; margin-right: aut
 .figure-stack { margin-bottom: 1em; max-width: 100%; }
 .figure-stack figure.frame { margin: 0 0 10px; }
 
+/* Pictures side by side, wrapping onto the next line when the page is narrow */
+.figure-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 1em 0; clear: both; }
+.figure-row figure.frame { margin: 0; }
+
 @media (max-width: 600px) {
   figure.frame.right, figure.frame.left,
   .figure-stack.right, .figure-stack.left {
