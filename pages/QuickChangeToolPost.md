@@ -2,7 +2,7 @@
 title: "Quick Change Tool Post (QCTP)"
 permalink: /QuickChangeToolPost/
 pmwiki: Main.QuickChangeToolPost
-last_modified: 2024-02-08
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -60,4 +60,4 @@ These can be purchased as either piston style and wedge style.
 
 #### Published Articles
 
-* **Comparing Phase II Quick Change Tool Posts** by Ken Newton. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 20, No. 3 - Fall-Winter, 2013, pg. 34
+* "Comparing Phase II Quick Change Tool Posts" by Ken Newton. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 20, No. 3 - Fall-Winter, 2013, pg. 34

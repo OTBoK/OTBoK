@@ -2,7 +2,7 @@
 title: "Pumping"
 permalink: /Pumping/
 pmwiki: Main.Pumping
-last_modified: 2024-10-19
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -25,7 +25,7 @@ One artist who has used this to make some beautiful pieces is Christian Lindow, 
 
 #### Published Articles
 
-* “Pumping On the Rose Engine”, by John Tartly. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 21, No. 1 - Spring, 2014, pg. 13
+* “Pumping On the Rose Engine”, by John Tartly. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 21, No. 1 - Spring, 2014, pg. 13
 
 #### Presentations
 

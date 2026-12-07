@@ -2,7 +2,7 @@
 title: "Curvilinear Slide / Curvilinear Apparatus"
 permalink: /CurvilinearSlide/
 pmwiki: Main.CurvilinearSlide
-last_modified: 2026-08-29
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -40,8 +40,8 @@ If you want to make your own curvilinear slide, you will need to incorporate the
 
 #### Published Articles
 
-* **Adding Power to the Lindow Curvilinear Slide** by Tres Lennep. [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v5n2.pdf), Volume 5, No. 2, Fall-Winter, 2014-15, pg, 17.
-* **Curvilinear Follower** by Peter Williams. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 142, Spring, 2020, pg. 22
+* "Adding Power to the Lindow Curvilinear Slide" by Tres Lennep. *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v5n2.pdf)*, Volume 5, No. 2, Fall-Winter, 2014-15, pg, 17.
+* "Curvilinear Follower" by Peter Williams. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 142, Spring, 2020, pg. 22
 
 #### Presentations
 

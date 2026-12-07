@@ -2,7 +2,7 @@
 title: "Cutting Frame"
 permalink: /CuttingFrame/
 pmwiki: Main.CuttingFrame
-last_modified: 2026-03-29
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -435,16 +435,16 @@ Ed French developed a UCF which can be 3D-printed. The files needed are on his [
 
 #### Published Articles
 
-* **A Methodology for Evaluating Carbide Inserts** by Bill Ooms. [Ornamental Turners International](https://OrnamentalTurners.org) Newsletter, Volume 21, No. 1 - Spring, 2014, pg. 27
-* **A Note on Cutting Frame Bearings**  by David Lindow. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 29, Special Edition 2 - December, 2022, pg. 35
-* [**The Cutting Edge of OT**](http://www.rogueturner.com/root/Ornamental_Obsessions_files/CuttingFrames-Spring2008.pdf) by Jon Magill. This article has more pictures and details. [AAW](https://www.woodturner.org/)'s magazine, "American Woodturner" in Spring 2008, pages 32-35.
-* **Interchangeable Cutting Frames for the Cler Lathe** by Boyko Varney. [Ornamental Turners International](https://OrnamentalTurners.org) Newsletter, Volume 10, No. 3 - October, 2003, pg. 2
-* [**Lindow Rose Engine Alignment Procedures**](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf), Section 2, pg. 1
-* **Spencer Drills and Cutters** by (unknown). [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/07/lindow-white-rose-engine-news-v7n1.pdf), Volume 7, No. 1, Spring-Summer, 2017, pg, 12.
+* "A Methodology for Evaluating Carbide Inserts" by Bill Ooms. *[Ornamental Turners International](https://OrnamentalTurners.org) Newsletter*, Volume 21, No. 1 - Spring, 2014, pg. 27
+* "A Note on Cutting Frame Bearings"  by David Lindow. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 29, Special Edition 2 - December, 2022, pg. 35
+* "[The Cutting Edge of OT](http://www.rogueturner.com/root/Ornamental_Obsessions_files/CuttingFrames-Spring2008.pdf)" by Jon Magill. This article has more pictures and details. [AAW](https://www.woodturner.org/)'s magazine, *American Woodturner* in Spring 2008, pages 32-35.
+* "Interchangeable Cutting Frames for the Cler Lathe" by Boyko Varney. *[Ornamental Turners International](https://OrnamentalTurners.org) Newsletter*, Volume 10, No. 3 - October, 2003, pg. 2
+* "[Lindow Rose Engine Alignment Procedures](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf)," Section 2, pg. 1
+* "Spencer Drills and Cutters" by (unknown). *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/07/lindow-white-rose-engine-news-v7n1.pdf)*, Volume 7, No. 1, Spring-Summer, 2017, pg, 12.
 
 #### Books and Papers
 
-* [Eccentric Turning](https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false), by an Amateur (actually, Nathaniel Brown Engleheart)
+* <cite>[Eccentric Turning](https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false)</cite>, by an Amateur (actually, Nathaniel Brown Engleheart)
 * More information about cutting frames and cuttters (with pictures) is available in Holtzapffel's <cite>Turning and Mechanical Manipulation, vol. 5</cite>.
 
 #### Web Sites

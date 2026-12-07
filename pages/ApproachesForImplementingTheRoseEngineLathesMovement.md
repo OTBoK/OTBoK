@@ -2,7 +2,7 @@
 title: "Approaches for Implementing the Rose Engine Lathe's Movement"
 permalink: /ApproachesForImplementingTheRoseEngineLathesMovement/
 pmwiki: Main.ApproachesForImplementingTheRoseEngineLathesMovement
-last_modified: 2026-11-17
+last_modified: 2026-12-07
 ---
 
 ---
@@ -171,7 +171,7 @@ This [YouTube video](https://youtu.be/KyMAn3FiFIA?si=gVjofhGasYNeSD-Q) from Lign
 </li><li>There doesn't seem to be a large community of people to help if you get into problems.
 </li></ol></td></tr></table>
 
-There is a good article where this approach was taken: **Elementary Geometric Turning** by Roger Malcomson and George Popplewell. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 146, Spring, 2022, pg. 5
+There is a good article where this approach was taken: "Elementary Geometric Turning" by Roger Malcomson and George Popplewell. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 146, Spring, 2022, pg. 5
 
 ## Computer-Assisted Approach
 

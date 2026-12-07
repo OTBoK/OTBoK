@@ -2,7 +2,7 @@
 title: "Acorn Box with Screw Lid"
 permalink: /AcornBoxWithScrewLid/
 pmwiki: Main.AcornBoxWithScrewLid
-last_modified: 2024-02-05
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -15,8 +15,8 @@ These instructions were created by David Lindow and updated by Brad Davis.
 
 #### Books and Papers
 
-* [**Acorn Box with Screw Lid**](https://OrnamentalTurners.com/wiki/images/Acorn%20Box%20with%20Screw%20Lid%20-%20Seminar%20Version.pdf) by David Lindow. Instructions for this project.
-* [**Acorn Box with Screw Lid - Extra Pages**](https://OrnamentalTurners.com/wiki/images/Acorn%20Box%20with%20Screw%20Lid%20-%20Extra.pdf) by (unknown). Extra pages for the instructions for this project.
+* "[Acorn Box with Screw Lid](https://OrnamentalTurners.com/wiki/images/Acorn%20Box%20with%20Screw%20Lid%20-%20Seminar%20Version.pdf)" by David Lindow. Instructions for this project.
+* "[Acorn Box with Screw Lid - Extra Pages](https://OrnamentalTurners.com/wiki/images/Acorn%20Box%20with%20Screw%20Lid%20-%20Extra.pdf)" by (unknown). Extra pages for the instructions for this project.
 
 #### Presentations
 

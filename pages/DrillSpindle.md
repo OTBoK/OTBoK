@@ -2,7 +2,7 @@
 title: "Drill Spindle"
 permalink: /DrillSpindle/
 pmwiki: Main.DrillSpindle
-last_modified: 2026-02-18
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -66,14 +66,14 @@ Ed French developed a drill spindle which can be mostly 3D-printed. The files ne
 
 #### Published Articles
 
-* **Precision Drill Frame Construction** by Bill Ooms. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 22, No. 2 - November, 2015, pg. 18
-* **Spencer Drills and Cutters** by (unknown).
-  * [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 24, No. 1 - Spring, 2017, pg. 25
-  * [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/07/lindow-white-rose-engine-news-v7n1.pdf), Volume 7, No. 1, Spring-Summer, 2017, pg, 12.
+* "Precision Drill Frame Construction" by Bill Ooms. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 22, No. 2 - November, 2015, pg. 18
+* "Spencer Drills and Cutters" by (unknown).
+  * *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 24, No. 1 - Spring, 2017, pg. 25
+  * *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/07/lindow-white-rose-engine-news-v7n1.pdf)*, Volume 7, No. 1, Spring-Summer, 2017, pg, 12.
 
 #### Books and Papers
 
-* [Eccentric Turning](https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false), by an Amateur (actually, Nathaniel Brown Engleheart)
+* <cite>[Eccentric Turning](https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false)</cite>, by an Amateur (actually, Nathaniel Brown Engleheart)
 
 #### Web Sites
 

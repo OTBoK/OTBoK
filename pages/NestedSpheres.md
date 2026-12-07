@@ -2,7 +2,7 @@
 title: "Nested Spheres"
 permalink: /NestedSpheres/
 pmwiki: Main.NestedSpheres
-last_modified: 2024-03-07
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -21,17 +21,17 @@ A Nested Spheres, sometimes called a Chinese Ball or Boules de Canton, was popul
 
 #### Published Articles
 
-* **[Réalisation d'une boule de Canton](https://OrnamentalTurners.com/wiki/images/BouleDeCanton.pdf)** by Roger Pillot, in the French magazine [Le Bouvet n° 158](https://www.blb-bois.com/les-revues/le-bouvet/158-plan-table-basse-raccordement-moulure-horloge-en-bois-boule-de-canton), éditions BLB-bois. This is in French; even if you do not speak French, this is very informative.
-* **Some OT Ideas** by (unknown). [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 8, No. 1 - Spring, 2001, pg. 2
-* **Turning Chinese Balls** by David Arnold. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 12, No. 2 - May, 2005, pg. 2
-* **Variations on a Theme: The Chinese Ball** by Claude Lethiecq. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 7, No. 3 - Winter, 2000, pg. 3
+* "[Réalisation d'une boule de Canton](https://OrnamentalTurners.com/wiki/images/BouleDeCanton.pdf)" by Roger Pillot, in the French magazine [Le Bouvet n° 158](https://www.blb-bois.com/les-revues/le-bouvet/158-plan-table-basse-raccordement-moulure-horloge-en-bois-boule-de-canton), éditions BLB-bois. This is in French; even if you do not speak French, this is very informative.
+* "Some OT Ideas" by (unknown). *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 8, No. 1 - Spring, 2001, pg. 2
+* "Turning Chinese Balls" by David Arnold. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 12, No. 2 - May, 2005, pg. 2
+* "Variations on a Theme: The Chinese Ball" by Claude Lethiecq. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 7, No. 3 - Winter, 2000, pg. 3
 
 #### Books and Papers
 
-* <u><strong>Manuel du Tourneur, the Plates and Volume 2</strong></u> (2010) by Jeremy Soulsby (an English translation of Louis-Eloy Bergeron's 1792 book)
-* <u><strong>Tour de Force Wood Turning</strong></u> (2013) by Claude Lethiecq. This paper is a great follow-up to the work done by Springett.
-* <u><strong>Turning and Mechanical Manipulation, Vol. 4 - Hand Or Simple Turning: Principles and Practice</strong></u> (1881) by John Jacob Holtzapffel.
-* <u><strong>Woodturning Wizardry</strong></u> (2005) by David Springett.
+* <cite>Manuel du Tourneur, the Plates and Volume 2</cite> (2010) by Jeremy Soulsby (an English translation of Louis-Eloy Bergeron's 1792 book)
+* <cite>Tour de Force Wood Turning</cite> (2013) by Claude Lethiecq. This paper is a great follow-up to the work done by Springett.
+* <cite>Turning and Mechanical Manipulation, Vol. 4 - Hand Or Simple Turning: Principles and Practice</cite> (1881) by John Jacob Holtzapffel.
+* <cite>Woodturning Wizardry</cite> (2005) by David Springett.
 
 #### Presentations
 

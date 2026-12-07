@@ -2,7 +2,7 @@
 title: "Leveling Chuck"
 permalink: /LevelingChuck/
 pmwiki: Main.LevelingChuck
-last_modified: 2024-02-06
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -19,10 +19,10 @@ A Leveling Chuck is used allow the turner to adjust how an object is being held.
 
 #### Published Articles
 
-* **Ken Newton's Aligning Chuck** by Frank Dorion. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 26, No. 1 - Summer, 2019, pg. 4
-* [Lindow Rose Engine Alignment Procedures](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf), Section 1, pg. 13
-* **Using a Leveling Chuck** by Frank Dorion.
-   [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 18
+* "Ken Newton's Aligning Chuck" by Frank Dorion. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 26, No. 1 - Summer, 2019, pg. 4
+* "[Lindow Rose Engine Alignment Procedures](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf)," Section 1, pg. 13
+* "Using a Leveling Chuck" by Frank Dorion.
+   *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 26, No. 2 - Winter, 2019, pg. 18
 
 #### Presentations
 

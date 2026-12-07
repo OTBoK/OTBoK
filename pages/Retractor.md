@@ -2,7 +2,7 @@
 title: "Retractor"
 permalink: /Retractor/
 pmwiki: Main.Retractor
-last_modified: 2024-11-17
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -46,5 +46,5 @@ A typical retractor is a screw mechanism which is rotated using some form of mec
 
 #### Published Articles
 
-* **Fixed Tool Technique on a Rose Engine** by Al Collins. The why and how of using fixed tools. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 27, No. 2 - October, 2020, pg. 4
-* **Fixed Tool First Timer** by Arthur Kingdon. The Society of Ornamental Turners’ “Bulletin” 151, Autumn 2024,
+* "Fixed Tool Technique on a Rose Engine" by Al Collins. The why and how of using fixed tools. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 27, No. 2 - October, 2020, pg. 4
+* "Fixed Tool First Timer" by Arthur Kingdon. The Society of Ornamental Turners’ *Bulletin* 151, Autumn 2024,

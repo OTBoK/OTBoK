@@ -2,7 +2,7 @@
 title: "Sharpening"
 permalink: /Sharpening/
 pmwiki: Main.Sharpening
-last_modified: 2024-02-06
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -68,15 +68,15 @@ I've found the [Tormek grinder](https://www.Tormek.com/) to meet my needs, thoug
 
 #### Published Articles
 
-* [**Build an Overhead Drive**](https://OrnamentalTurners.com/wiki/images/AW-23-1-Build-An-Overhead-Drive.pdf), by Jon Magill. [American Association of Woodturners](https://www.woodturner.org/)' "American Woodturner", Volume 23, #1 - Spring 2008, pg 30
-* **Fixed Tool Technique on a Rose Engine** by Al Collins. Al gets into how he sharpens his fixed tools in this article. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 27, No. 2 - October, 2020, pg. 4
-* **Preparation of Cutters for LE Cutting Frame** by John Tarpley. [LW Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v1n1.pdf), Volume 1, No. 1</a> - Spring-Summer, 2010, pg. 7
+* "[Build an Overhead Drive](https://OrnamentalTurners.com/wiki/images/AW-23-1-Build-An-Overhead-Drive.pdf)," by Jon Magill. [American Association of Woodturners](https://www.woodturner.org/)' *American Woodturner*, Volume 23, #1 - Spring 2008, pg 30
+* "Fixed Tool Technique on a Rose Engine" by Al Collins. Al gets into how he sharpens his fixed tools in this article. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 27, No. 2 - October, 2020, pg. 4
+* "Preparation of Cutters for LE Cutting Frame" by John Tarpley. *[LW Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v1n1.pdf)*, Volume 1, No. 1</a> - Spring-Summer, 2010, pg. 7
 
 #### Books and Papers
 
-* [**Industrial Recipes**](https://archive.org/details/industrialrecipe00phin/page/n4/mode/2up), A Collection of Useful, Reliable, Practical Recipes, Rules, Processes, Methods, Wrinkles, and Practical Hints Forming a Reliable Workshop Companion for All Engaged in the Various Industrial Arts and Trades, (1913) by [Dr. John Phin](https://en.wikipedia.org/wiki/John_Phin), pg. 116-117
-* [**Ornamental Turning**](https://archive.org/details/cu31924031276433), (1903) by J.H. Evans, Chapter VI
-* [**Turning and Mechanical Manipulation, Vol. 3**](https://archive.org/details/turningmechanica03holtuoft) - Abrasive and Miscellaneous Processes, Which Cannot be Accomplished with Cutting Tools (1850), [Charles Holtzapffel](https://en.wikipedia.org/wiki/Holtzapffel), chapter XXXII .
+* <cite>[Industrial Recipes](https://archive.org/details/industrialrecipe00phin/page/n4/mode/2up)</cite>, A Collection of Useful, Reliable, Practical Recipes, Rules, Processes, Methods, Wrinkles, and Practical Hints Forming a Reliable Workshop Companion for All Engaged in the Various Industrial Arts and Trades, (1913) by [Dr. John Phin](https://en.wikipedia.org/wiki/John_Phin), pg. 116-117
+* <cite>[Ornamental Turning](https://archive.org/details/cu31924031276433)</cite>, (1903) by J.H. Evans, Chapter VI
+* <cite>[Turning and Mechanical Manipulation, Vol. 3](https://archive.org/details/turningmechanica03holtuoft)</cite> - Abrasive and Miscellaneous Processes, Which Cannot be Accomplished with Cutting Tools (1850), [Charles Holtzapffel](https://en.wikipedia.org/wiki/Holtzapffel), chapter XXXII .
 
 #### Web Sites
 

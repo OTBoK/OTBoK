@@ -2,7 +2,7 @@
 title: "Eccentric Chuck"
 permalink: /EccentricChuck/
 pmwiki: Main.EccentricChuck
-last_modified: 2025-07-24
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -44,14 +44,14 @@ When making very long pieces, an eccentric steady rest may be necessary. Jean-Cl
 
 #### Published Articles
 
-* **Challenges with the Double Eccentric Slide Setup** by Danny Wells. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 27, No. 1 - May, 2020, pg. 27
-* [**Ornamental Obsessions - Slightly Eccentric**](https://rogueturner.com/ewExternalFiles/Ornamental%20Obsessions.pdf) by Jon Magill. This article has more pictures and details. [AAW](https://www.woodturner.org/) magazine, "American Woodturner", Fall 2009, pg 60-62.
-* **Sauercracker - Constructing an Eccentric Chuck and how to make a Shell Pattern** by Jean-Claude Charpigon. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 144, Spring, 2021, pg. 2
+* "Challenges with the Double Eccentric Slide Setup" by Danny Wells. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 27, No. 1 - May, 2020, pg. 27
+* "[Ornamental Obsessions - Slightly Eccentric](https://rogueturner.com/ewExternalFiles/Ornamental%20Obsessions.pdf)" by Jon Magill. This article has more pictures and details. [AAW](https://www.woodturner.org/) magazine, *American Woodturner*, Fall 2009, pg 60-62.
+* "Sauercracker - Constructing an Eccentric Chuck and how to make a Shell Pattern" by Jean-Claude Charpigon. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 144, Spring, 2021, pg. 2
 
 #### Books and Papers
 
-* <u><a href="https://archive.org/embed/artofdoublecount00ashj"><strong>The Art of Double-Counting on the Lathe</strong></a> - Whereby a Variety of Patterns in the form of Ellipses, Triangles, Squares, Pentagons, Hexagons, and Octagons, 3, 4, 5, 6, and 8-Looped Figures, Besides Others of a More Complex Character may be produced by means of the Common Eccentric Chuck used in Combination with the Division Plate and the Eccentric and Elliptical Cutters.  With 60 Illustrations </u> (1857), by Captain James Ash (inventor of the [Elliptical Cutting Frame](../EllipticalCuttingFrame/)).
-* [Eccentric Turning](https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false) (1852), by an Amateur (actually, Nathaniel Brown Engleheart)
+* <cite><a href="https://archive.org/embed/artofdoublecount00ashj">The Art of Double-Counting on the Lathe</a> - Whereby a Variety of Patterns in the form of Ellipses, Triangles, Squares, Pentagons, Hexagons, and Octagons, 3, 4, 5, 6, and 8-Looped Figures, Besides Others of a More Complex Character may be produced by means of the Common Eccentric Chuck used in Combination with the Division Plate and the Eccentric and Elliptical Cutters.  With 60 Illustrations </cite> (1857), by Captain James Ash (inventor of the [Elliptical Cutting Frame](../EllipticalCuttingFrame/)).
+* <cite>[Eccentric Turning](https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false)</cite> (1852), by an Amateur (actually, Nathaniel Brown Engleheart)
 * <cite>Turning and Mechanical Manipulation, vol. 5 - The Principles and Practice of Ornamental or Complex Turning</cite> (1884), by [John Jacob Holtzapffel](https://en.wikipedia.org/wiki/Holtzapffel). This is a great source of information.
 
 #### Presentations

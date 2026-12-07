@@ -2,7 +2,7 @@
 title: "Holtzapffel Rose Engine Lathe"
 permalink: /HoltzapffelRoseEngineLathe/
 pmwiki: Main.HoltzapffelRoseEngineLathe
-last_modified: 2024-02-11
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -239,14 +239,14 @@ From [Newnes Engineer's Reference Book](https://archive.org/details/dli.ernet.78
 
 #### Published Articles
 
-* **Evans No. 1292 and Holtzapffel Eccentric Rosework Apparatus** by Nicholas Edwards. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 141, Autumn, 2019, pg. 23
-* **Holtzapffel's Register of Lathes-correction of scanned version** by Richard Boughton. [The Society of Ornamental Turners](https://the-sot.org/) Bulletin 147, Autumn, 2022, pg. 20
-* **Holtzapffel's Threads** by Mike Windsor. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 136, Summer, 2017, pg. 31
-* **Matching the Finish of a Holtzapffel Lathe Mahogany Stand** by Rob Lichty. [Ornamental Turners International](https://OrnamentalTurners.org) Newsletter, Volume 21, No. 2 - Summer, 2014, pg. 8
+* "Evans No. 1292 and Holtzapffel Eccentric Rosework Apparatus" by Nicholas Edwards. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 141, Autumn, 2019, pg. 23
+* "Holtzapffel's Register of Lathes-correction of scanned version" by Richard Boughton. *[The Society of Ornamental Turners](https://the-sot.org/) Bulletin* 147, Autumn, 2022, pg. 20
+* "Holtzapffel's Threads" by Mike Windsor. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 136, Summer, 2017, pg. 31
+* "Matching the Finish of a Holtzapffel Lathe Mahogany Stand" by Rob Lichty. *[Ornamental Turners International](https://OrnamentalTurners.org) Newsletter*, Volume 21, No. 2 - Summer, 2014, pg. 8
 
 #### Books and Papers
 
-* [Newnes Engineer's Reference Book](https://archive.org/details/dli.ernet.7823/page/3/mode/2up)
+* <cite>[Newnes Engineer's Reference Book](https://archive.org/details/dli.ernet.7823/page/3/mode/2up)</cite>
 
 #### Presentations
 

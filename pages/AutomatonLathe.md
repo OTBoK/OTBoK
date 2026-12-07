@@ -2,7 +2,7 @@
 title: "Automaton Lathe"
 permalink: /AutomatonLathe/
 pmwiki: Main.AutomatonLathe
-last_modified: 2024-02-05
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -15,7 +15,7 @@ This is considered the most dramatically ornate rose engine lathe from the eight
 
 #### Published Articles
 
-* **The Brains of the Automaton Lathe** by Nicholas Edwards. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 136, Summer, 2017, pg. 21
+* "The Brains of the Automaton Lathe" by Nicholas Edwards. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 136, Summer, 2017, pg. 21
 
 #### Web Sites
 

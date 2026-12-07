@@ -36,7 +36,7 @@ Where possible, I've included links to electronic publications so you can get ac
 <h3> <strong><em>Further Notes from</em> the Turning Shop</strong></h3>
 <p><strong>Jones</strong>, Bill, 1997<br/>142 pages
 </p>
-<p>This is the 2d book from Bill Jones as a follow-on to <strong><em>Notes from</em> the Turning Shop</strong>.  It is also a very worthwhile addition to your library. And, unlike other authors' books, this is not simply a re-write of their first work; it is a whole new set of information with very little overlap.
+<p>This is the 2d book from Bill Jones as a follow-on to <cite>Notes from the Turning Shop</cite>.  It is also a very worthwhile addition to your library. And, unlike other authors' books, this is not simply a re-write of their first work; it is a whole new set of information with very little overlap.
 </p></td></tr><tr><td colspan="2">
 <hr/>
 <p>
@@ -115,7 +115,7 @@ Where possible, I've included links to electronic publications so you can get ac
 </p>
 <p>This published article relates to the Plumier book:
 </p>
-<ul><li><strong>Patterns Inspired by Charles Plumier’s <u>Manuel du Tourneur</u> </strong> by David Lindow.  Interpretation of historical patterns.  <a href="https://ornamentalturners.org">Ornamental Turners International</a> Newsletter, Volume 29, Special Edition 2 - December, 2022, pg. 19
+<ul><li>“Patterns Inspired by Charles Plumier’s <cite>Manuel du Tourneur</cite>” by David Lindow.  Interpretation of historical patterns.  <cite><a href="https://ornamentalturners.org">Ornamental Turners International</a> Newsletter</cite>, Volume 29, Special Edition 2 - December, 2022, pg. 19
 </li></ul><p>David M. MacMillan and Rollande Krandall have great web site, <a href="https://www.circuitousroot.com/artifice/machine-shop/ornamental-turning/literature/early/index.html">Circuitous Root</a> which outlines some of these; however, this book is one of the earliest known books on ornamental turning, and like Bergeron, it is still referenced by many.
 </p></td></tr><tr><td colspan="2">
 <hr/>

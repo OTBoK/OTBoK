@@ -2,7 +2,7 @@
 title: "Goniostat"
 permalink: /Goniostat/
 pmwiki: Main.Goniostat
-last_modified: 2024-02-06
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -37,4 +37,4 @@ Drawings for the one designed by Mike Fallows are below.
 
 #### Books and Papers
 
-* [**Turning and Mechanical Manipulation, Vol. 3** - Abrasive and Other Processes not Accomplished with Cutting Tools](https://archive.org/details/turningmechanica03holtuoft) (1850), by Charles Holtzapffel
+* <cite>[Turning and Mechanical Manipulation, Vol. 3 - Abrasive and Other Processes not Accomplished with Cutting Tools](https://archive.org/details/turningmechanica03holtuoft)</cite> (1850), by Charles Holtzapffel

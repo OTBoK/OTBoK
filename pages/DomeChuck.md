@@ -44,16 +44,16 @@ Jon Magill made a combination dome chuck, [eccentric chuck](../EccentricChuck/),
 
 #### Published Articles
 
-* **Creating a Spiral-Appearing Fluted Spherical Box on a Dome Chuck** by Roy Lindley.
-  * Part 1 - [Ornamental Turners International](https://OrnamentalTurners.org) Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 8
-  * Part 2 - [Ornamental Turners International](https://OrnamentalTurners.org) Newsletter, Volume 27, No. 2 - October, 2020, pg. 11
-* **Dome Chuck to Straightline Kit** by (unknown). [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n2.pdf), Volume 4, No. 2, Tool Bonus Issue, 2014, pg, 6.
-* **Dome Chuck and Accessories** by (unknown). [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n2.pdf), Volume 4, No. 2, Tool Bonus Issue, 2014, pg, 7.
-* [**Lindow Rose Engine Alignment Procedures**](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf), Section 2, pg. 6
-* **Super Dome Chuck** by Bill Ooms. [Ornamental Turners International](https://OrnamentalTurners.org) Newsletter, Volume 21, No. 1 - Spring, 2014, pg. 24
-* **Walter Balliet's Dome Chuck** by Walter Balliet.
-  * [Ornamental Turners International](https://OrnamentalTurners.org) Newsletter, Volume 3, No. 4 - September, 1996, pg. 3
-  * [Ornamental Turners International](https://OrnamentalTurners.org) Newsletter, Volume 22, No. 2 - November, 2015, pg. 16
+* "Creating a Spiral-Appearing Fluted Spherical Box on a Dome Chuck" by Roy Lindley.
+  * Part 1 - *[Ornamental Turners International](https://OrnamentalTurners.org) Newsletter*, Volume 26, No. 2 - Winter, 2019, pg. 8
+  * Part 2 - *[Ornamental Turners International](https://OrnamentalTurners.org) Newsletter*, Volume 27, No. 2 - October, 2020, pg. 11
+* "Dome Chuck to Straightline Kit" by (unknown). *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n2.pdf)*, Volume 4, No. 2, Tool Bonus Issue, 2014, pg, 6.
+* "Dome Chuck and Accessories" by (unknown). *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n2.pdf)*, Volume 4, No. 2, Tool Bonus Issue, 2014, pg, 7.
+* "[Lindow Rose Engine Alignment Procedures](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf)," Section 2, pg. 6
+* "Super Dome Chuck" by Bill Ooms. *[Ornamental Turners International](https://OrnamentalTurners.org) Newsletter*, Volume 21, No. 1 - Spring, 2014, pg. 24
+* "Walter Balliet's Dome Chuck" by Walter Balliet.
+  * *[Ornamental Turners International](https://OrnamentalTurners.org) Newsletter*, Volume 3, No. 4 - September, 1996, pg. 3
+  * *[Ornamental Turners International](https://OrnamentalTurners.org) Newsletter*, Volume 22, No. 2 - November, 2015, pg. 16
 
 #### Books and Papers
 

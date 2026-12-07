@@ -70,10 +70,6 @@ An amplitude adjuster is a lever. By adjusting the pivot point (fulcrum), the ef
 
 The calculation for how the length of each of these segments of the lever's arms changes the movement is:
 
-HLAL = Headstock Lever Arm Length
-AALAL = AA Lever Arm Length
-RDD = Rubber Distance Down
-
 <dl class="symbols">
   <dt>HLAL</dt><dd>Headstock Lever Arm Length</dd>
   <dt>AALAL</dt><dd>AA Lever Arm Length</dd>
@@ -137,10 +133,10 @@ The instructions for making one for the MDF Rose Engine 2.0 are in the [MDF Rose
 
 #### Published Articles
 
-* **Amplitude Adjusters** by Al Collins. Al explains the history of amplitude adjusters and how they work, then surveys the current crop of these very useful rose engine accessories.
-   [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 27, No. 1 - May, 2020, pg. 16
-* **Amplitude Adjuster for an MDF Rose Engine** by Rich Colvin.
-   [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 23
+* "Amplitude Adjusters" by Al Collins. Al explains the history of amplitude adjusters and how they work, then surveys the current crop of these very useful rose engine accessories.
+   *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 27, No. 1 - May, 2020, pg. 16
+* "Amplitude Adjuster for an MDF Rose Engine" by Rich Colvin.
+   *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 26, No. 2 - Winter, 2019, pg. 23
 
 #### Web Sites
 

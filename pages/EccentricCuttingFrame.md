@@ -65,16 +65,16 @@ The book, <cite>The Rose Engine Lathe</cite> by Norman Tweddle, has some great e
 
 #### Published Articles
 
-* **The Eccentric Cutter** from James Lukin's <cite>Simple Decorative lathe Work</cite>, 1905. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 25, No. 1 - Summer, 2018, pg. 8
-* **A High Speed Eccentric Cutter** by Fred Armbruster.
-  * [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 6, No. 2 - Fall, 1999, pg. 1
-  * [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 20, No. 2 - Fall, 2013, pg. 18
-* **[Lindow Rose Engine Alignment Procedures](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf)**, Section 2, pg. 4 & pg. 8
+* "The Eccentric Cutter" from James Lukin's <cite>Simple Decorative lathe Work</cite>, 1905. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 25, No. 1 - Summer, 2018, pg. 8
+* "A High Speed Eccentric Cutter" by Fred Armbruster.
+  * *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 6, No. 2 - Fall, 1999, pg. 1
+  * *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 20, No. 2 - Fall, 2013, pg. 18
+* "[Lindow Rose Engine Alignment Procedures](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf)," Section 2, pg. 4 & pg. 8
 
 #### Books and Papers
 
-* <u><a href="https://archive.org/embed/artofdoublecount00ashj"><strong>The Art of Double-Counting on the Lathe</strong></a> - Whereby a Variety of Patterns in the form of Ellipses, Triangles, Squares, Pentagons, Hexagons, and Octagons, 3, 4, 5, 6, and 8-Looped Figures, Besides Others of a More Complex Character may be produced by means of the Common Eccentric Chuck used in Combination with the Division Plate and the Eccentric and Elliptical Cutters.  With 60 Illustrations </u> (1857), by Captain James Ash (inventor of the [Elliptical Cutting Frame](../EllipticalCuttingFrame/)).
-* [Eccentric Turning](https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false), by an Amateur (actually, Nathaniel Brown Engleheart)
+* <cite><a href="https://archive.org/embed/artofdoublecount00ashj">The Art of Double-Counting on the Lathe</a> - Whereby a Variety of Patterns in the form of Ellipses, Triangles, Squares, Pentagons, Hexagons, and Octagons, 3, 4, 5, 6, and 8-Looped Figures, Besides Others of a More Complex Character may be produced by means of the Common Eccentric Chuck used in Combination with the Division Plate and the Eccentric and Elliptical Cutters.  With 60 Illustrations </cite> (1857), by Captain James Ash (inventor of the [Elliptical Cutting Frame](../EllipticalCuttingFrame/)).
+* <cite>[Eccentric Turning](https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false)</cite>, by an Amateur (actually, Nathaniel Brown Engleheart)
 * <cite>The Rose Engine Lathe</cite>, by Norman Tweddle. This book has some great examples of this tool in use.
 
 #### Web Sites

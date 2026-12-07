@@ -2,7 +2,7 @@
 title: "Indexing Wheel / Division Plate"
 permalink: /IndexingWheel/
 pmwiki: Main.IndexingWheel
-last_modified: 2024-12-28
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -25,11 +25,11 @@ Indexing wheels like the yellow one shown to the right can be made with 3D print
 
 #### Published Articles
 
-* **[Phasing Fundamentals](https://OrnamentalTurners.com/wiki/images/AW-23-3-Phasing-Fundamentals.pdf)** by Jon Magill describes phasing in better details. [American Association of Woodturners](https://woodturner.org//)' magazine, "American Woodturner", Fall 2008, pg 62.
+* "[Phasing Fundamentals](https://OrnamentalTurners.com/wiki/images/AW-23-3-Phasing-Fundamentals.pdf)" by Jon Magill describes phasing in better details. [American Association of Woodturners](https://woodturner.org//)' magazine, *American Woodturner*, Fall 2008, pg 62.
 
 #### Books
 
-* <u><a href="https://archive.org/embed/artofdoublecount00ashj"><strong>The Art of Double-Counting on the Lathe</strong></a> - Whereby a Variety of Patterns in the form of Ellipses, Triangles, Squares, Pentagons, Hexagons, and Octagons, 3, 4, 5, 6, and 8-Looped Figures, Besides Others of a More Complex Character may be produced by means of the Common Eccentric Chuck used in Combination with the Division Plate and the Eccentric and Elliptical Cutters.  With 60 Illustrations </u> (1857), by Captain James Ash (inventor of the [Elliptical Cutting Frame](../EllipticalCuttingFrame/)).
+* <cite><a href="https://archive.org/embed/artofdoublecount00ashj">The Art of Double-Counting on the Lathe</a> - Whereby a Variety of Patterns in the form of Ellipses, Triangles, Squares, Pentagons, Hexagons, and Octagons, 3, 4, 5, 6, and 8-Looped Figures, Besides Others of a More Complex Character may be produced by means of the Common Eccentric Chuck used in Combination with the Division Plate and the Eccentric and Elliptical Cutters.  With 60 Illustrations </cite> (1857), by Captain James Ash (inventor of the [Elliptical Cutting Frame](../EllipticalCuttingFrame/)).
 
 #### Presentations
 

@@ -2,7 +2,7 @@
 title: "Fixed Tool Turning"
 permalink: /FixedToolTurning/
 pmwiki: Main.FixedToolTurning
-last_modified: 2024-02-06
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -40,4 +40,4 @@ This [YouTube video](https://youtu.be/tW8N9562sCg) describes tools, setup, and t
 
 #### Published Articles
 
-* **Fixed Tool Technique on a Rose Engine** by Al Collins. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 27, No. 2 - October, 2020, pg. 4
+* "Fixed Tool Technique on a Rose Engine" by Al Collins. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 27, No. 2 - October, 2020, pg. 4

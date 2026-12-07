@@ -113,12 +113,12 @@ The depth of cut can be deep as shown in the picture above where the cuts are on
 
 #### Published Articles
 
-* **The Eccentric Cutter** from James Lukin's <cite>Simple Decorative lathe Work</cite>, 1905. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 25, No. 1 - Summer, 2018, pg. 8
-* **A High Speed Eccentric Cutter** by Fred Armbruster.
-  * [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 6, No. 2 - Fall, 1999, pg. 1
-  * [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 20, No. 2 - Fall, 2013, pg. 18
-* **[Lindow Rose Engine Alignment Procedures](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf)**, Section 2, pg. 4 & pg. 8
+* "The Eccentric Cutter" from James Lukin's <cite>Simple Decorative lathe Work</cite>, 1905. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 25, No. 1 - Summer, 2018, pg. 8
+* "A High Speed Eccentric Cutter" by Fred Armbruster.
+  * *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 6, No. 2 - Fall, 1999, pg. 1
+  * *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 20, No. 2 - Fall, 2013, pg. 18
+* "[Lindow Rose Engine Alignment Procedures](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf)," Section 2, pg. 4 & pg. 8
 
 #### Books and Papers
 
-* [Eccentric Turning](https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false), by an Amateur (actually, Nathaniel Brown Engleheart). This is an excellent book with great examples and instructions on how they were produced. It is available as a re-print and that is probably sufficient for use.
+* <cite>[Eccentric Turning](https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false)</cite>, by an Amateur (actually, Nathaniel Brown Engleheart). This is an excellent book with great examples and instructions on how they were produced. It is available as a re-print and that is probably sufficient for use.

@@ -2,7 +2,7 @@
 title: "Rose Cutting Frame"
 permalink: /RoseCuttingFrame/
 pmwiki: Main.RoseCuttingFrame
-last_modified: 2024-12-16
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -41,7 +41,7 @@ The rose cutting frame can only be practically used to cut on the end of a cylin
 
 #### Books and Papers
 
-* [**Turning and Mechanical Manipulation, vol. 5** - The Principles and Practice of Ornamental or Complex Turning](https://archive.org/details/HoltzapffelVol5_1884) by John Jacob Holtzapffel.
+* <cite>[Turning and Mechanical Manipulation, vol. 5 - The Principles and Practice of Ornamental or Complex Turning](https://archive.org/details/HoltzapffelVol5_1884)</cite> by John Jacob Holtzapffel.
 
 <div class="indent" markdown="1">
 

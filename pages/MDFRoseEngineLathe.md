@@ -97,16 +97,16 @@ The [User Manual](https://mdfre2.colvintools.com/Documents/MDF%20RE%202.0%20-%20
 
 #### Published Articles
 
-* **Amplitude Adjuster for an MDF Rose Engine**, by Rich Colvin. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 23
-* **Build an Overhead Drive**, by Jon Magill. [**American Association of Woodturners**](https://woodturner.org/)' "American Woodturner", Spring 2008, Vol 23, #1, pg 30
-* **The Cutting Edge of OT**, by Jon Magill. [**American Association of Woodturners**](https://woodturner.org/)' "American Woodturner", Spring 2008, Vol 23, #1, pg 30
-* **Cutting Through the Layers**, by Jon Magill. [**American Association of Woodturners**](https://woodturner.org/)' "American Woodturner", Spring 2008, Vol 23, #2, pg 55
-* **It's a Small World**, by Jon Magill. [**American Association of Woodturners**](https://woodturner.org/)' "American Woodturner", Spring 2007, Vol 22, #1, pg 40
-* **Ornamental Obsessions - Slightly Eccentric**, by Jon Magill. [**American Association of Woodturners**](https://woodturner.org/)' "American Woodturner", Fall 2009, Vol 24, #3, pg 60
-* **Ornamental Snowflakes**, by Jon Magill. [**American Association of Woodturners**](https://woodturner.org/)' "American Woodturner", Winter 2008, Vol 23, #4, pg 34
-* **Phasing Fundamentals**, by Jon Magill. [**American Association of Woodturners**](https://woodturner.org/)' "American Woodturner", Fall 2008, Vol 23, #3, pg 62
-* **Rose-Engine Turning**, by Jon Magill. [**American Association of Woodturners**](https://woodturner.org/)' "American Woodturner", Spring 2007, Vol 22, #1, pg 46
-* **What is Old is New Again: A History of Contemporary Ornamental Turning**, by Jon Magill. [**American Association of Woodturners**](https://woodturner.org/)' "American Woodturner", February 2016, Vol 31, #1, pg 38
+* "Amplitude Adjuster for an MDF Rose Engine," by Rich Colvin. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 26, No. 2 - Winter, 2019, pg. 23
+* "Build an Overhead Drive," by Jon Magill. [American Association of Woodturners](https://woodturner.org/)' *American Woodturner*, Spring 2008, Vol 23, #1, pg 30
+* "The Cutting Edge of OT," by Jon Magill. [American Association of Woodturners](https://woodturner.org/)' *American Woodturner*, Spring 2008, Vol 23, #1, pg 30
+* "Cutting Through the Layers," by Jon Magill. [American Association of Woodturners](https://woodturner.org/)' *American Woodturner*, Spring 2008, Vol 23, #2, pg 55
+* "It's a Small World," by Jon Magill. [American Association of Woodturners](https://woodturner.org/)' *American Woodturner*, Spring 2007, Vol 22, #1, pg 40
+* "Ornamental Obsessions - Slightly Eccentric," by Jon Magill. [American Association of Woodturners](https://woodturner.org/)' *American Woodturner*, Fall 2009, Vol 24, #3, pg 60
+* "Ornamental Snowflakes," by Jon Magill. [American Association of Woodturners](https://woodturner.org/)' *American Woodturner*, Winter 2008, Vol 23, #4, pg 34
+* "Phasing Fundamentals," by Jon Magill. [American Association of Woodturners](https://woodturner.org/)' *American Woodturner*, Fall 2008, Vol 23, #3, pg 62
+* "Rose-Engine Turning," by Jon Magill. [American Association of Woodturners](https://woodturner.org/)' *American Woodturner*, Spring 2007, Vol 22, #1, pg 46
+* "What is Old is New Again: A History of Contemporary Ornamental Turning," by Jon Magill. [American Association of Woodturners](https://woodturner.org/)' *American Woodturner*, February 2016, Vol 31, #1, pg 38
 
 #### Web Sites
 

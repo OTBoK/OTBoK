@@ -2,7 +2,7 @@
 title: "Guilloché"
 permalink: /Guilloche/
 pmwiki: Main.Guilloché
-last_modified: 2024-02-06
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -32,12 +32,12 @@ Some brands of straight line engines include :
 
 #### Published Articles
 
-* **Art, History, and Processes of Guilloché Engraving** by G. Phil Poirier. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 27, Special Edition - April, 2020, pg. 3
-* **Guilloché Turning** by (unknown). [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v4n3.pdf), Volume 4, No. 3, Winter, 2013-4, pg, 12.
+* "Art, History, and Processes of Guilloché Engraving" by G. Phil Poirier. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 27, Special Edition - April, 2020, pg. 3
+* "Guilloché Turning" by (unknown). *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v4n3.pdf)*, Volume 4, No. 3, Winter, 2013-4, pg, 12.
 
 #### Books
 
-* **Guilloché: A History & Practical Manual**, 2017, by Calina C. Shevlin. This is excellent If you are interested in pursuing this segment of ornamental turning.
+* <cite>Guilloché: A History & Practical Manual</cite>, 2017, by Calina C. Shevlin. This is excellent If you are interested in pursuing this segment of ornamental turning.
 
 #### Web Sites
 

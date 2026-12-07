@@ -2,7 +2,7 @@
 title: "Engine Turning"
 permalink: /EngineTurning/
 pmwiki: Main.EngineTurning
-last_modified: 2024-11-22
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -17,28 +17,28 @@ For more information, see the article about [Guilloché](../Guilloche/).
 
 #### Published Articles
 
-* **Art, History, and Processes of Guilloché Engraving** by Phil Poirier. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 27, Special Edition - April, 2020, pg. 3
-* **The Birmingham Museum Collection of Patterning Machines** by John Edwards. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 136, Summer, 2017, pg. 16
-* **A Brief History of a Homespun Straight-line Engine**  by Tom Bales. Straight line engine construction with modern materials and techniques. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 29, Special Edition 2 - December, 2022, pg. 1
-* **Deep Cutting into Metal on the Straight Line Machine and the Rose Engine** by John Moorhouse. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 144, Spring, 2021, pg. 14
-* **Diamond Cutting Tool** by John Moorhouse. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 141, Autumn, 2019, pg. 25
-* **Engine Turned Embossed Leather Book Covers** by Nicholas Edwards. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 142, Spring, 2020, pg. 26
-* **Engine Turning and the Development of the Lindow Rose Engine Lathe** by David Lindow. [LW Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v2n2.pdf), Volume 2, No. 2 - Autumn-Winter, 2011, pg. 11
-* **Guilloché Turning** by (unknown). [LW Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v4n3.pdf), Volume 4, No. 3, Winter, 2013-4, pg, 12
-* **High-end Horological Finishing & Designing 'Geo-Flowers' with a Geometric Chuck** by Joshua Salesin. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 144, Spring, 2021, pg. 21
-* **High-end Horological Finishing & Decoration** by Giulio Papi and Caroline Seamier. Book reviewed by John D.H. Mayeron. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 20, No. 3 - Fall-Winter, 2013, pg. 32
-* **Lienhard & Co -- A History** by Nicholas Edwards. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 142, Spring, 2020, pg. 9
-* **Making Small Dies with Engine Turned Patterns** by John Moorhouse. An interesting engine turning technique.
-  * [The Society of Ornamental Turners](https://the-sot.org) Bulletin 142, Spring, 2020, pg. 6
-  * [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 27, No. 2 - October, 2020, pg. 28
-* **The Parts and Processes of a Rose Engine in the Modern Shop**  by G. Phil Poirier. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 27, Special Edition - July, 2020, pg. 3
-* **Slide Rest Construction Project: Engine Turning with a Cross Slide**  by Steve White. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 19, No. 1 - Spring, 2012, pg. 7
-* **The Straight-line Engraving Machine**  by G. Phil Poirier. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 28, Special Edition 1 - February, 2021, pg. 3
-* **Three Dimensional Engine Turned Patterns for Small Items** by John Moorhouse. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 143, Autumn, 2020, pg. 6
+* "Art, History, and Processes of Guilloché Engraving" by Phil Poirier. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 27, Special Edition - April, 2020, pg. 3
+* "The Birmingham Museum Collection of Patterning Machines" by John Edwards. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 136, Summer, 2017, pg. 16
+* "A Brief History of a Homespun Straight-line Engine"  by Tom Bales. Straight line engine construction with modern materials and techniques. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 29, Special Edition 2 - December, 2022, pg. 1
+* "Deep Cutting into Metal on the Straight Line Machine and the Rose Engine" by John Moorhouse. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 144, Spring, 2021, pg. 14
+* "Diamond Cutting Tool" by John Moorhouse. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 141, Autumn, 2019, pg. 25
+* "Engine Turned Embossed Leather Book Covers" by Nicholas Edwards. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 142, Spring, 2020, pg. 26
+* "Engine Turning and the Development of the Lindow Rose Engine Lathe" by David Lindow. *[LW Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v2n2.pdf)*, Volume 2, No. 2 - Autumn-Winter, 2011, pg. 11
+* "Guilloché Turning" by (unknown). *[LW Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v4n3.pdf)*, Volume 4, No. 3, Winter, 2013-4, pg, 12
+* "High-end Horological Finishing & Designing 'Geo-Flowers' with a Geometric Chuck" by Joshua Salesin. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 144, Spring, 2021, pg. 21
+* "High-end Horological Finishing & Decoration" by Giulio Papi and Caroline Seamier. Book reviewed by John D.H. Mayeron. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 20, No. 3 - Fall-Winter, 2013, pg. 32
+* "Lienhard & Co -- A History" by Nicholas Edwards. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 142, Spring, 2020, pg. 9
+* "Making Small Dies with Engine Turned Patterns" by John Moorhouse. An interesting engine turning technique.
+  * *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 142, Spring, 2020, pg. 6
+  * *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 27, No. 2 - October, 2020, pg. 28
+* "The Parts and Processes of a Rose Engine in the Modern Shop"  by G. Phil Poirier. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 27, Special Edition - July, 2020, pg. 3
+* "Slide Rest Construction Project: Engine Turning with a Cross Slide"  by Steve White. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 19, No. 1 - Spring, 2012, pg. 7
+* "The Straight-line Engraving Machine"  by G. Phil Poirier. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 28, Special Edition 1 - February, 2021, pg. 3
+* "Three Dimensional Engine Turned Patterns for Small Items" by John Moorhouse. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 143, Autumn, 2020, pg. 6
 
 #### Books
 
-* **<u>Engine Turning  1680-1980</u>** (2017), by Martin Richard Matthews.
+* <cite>Engine Turning 1680-1980</cite> (2017), by Martin Richard Matthews.
 
 #### Web Sites
 

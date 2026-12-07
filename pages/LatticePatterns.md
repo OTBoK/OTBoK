@@ -2,7 +2,7 @@
 title: "Lattice Patterns in Ornamental Turning"
 permalink: /LatticePatterns/
 pmwiki: Main.LatticePatterns
-last_modified: 2024-10-19
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -15,7 +15,7 @@ A lattice pattern is a pattern of overlapping rosette profiles in a rectangular 
 
 #### Books and Papers
 
-* [Eccentric Turning](https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false), by an Amateur (actually, Nathaniel Brown Engleheart)
+* <cite>[Eccentric Turning](https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false)</cite>, by an Amateur (actually, Nathaniel Brown Engleheart)
 
 #### Presentations
 

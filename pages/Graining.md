@@ -2,7 +2,7 @@
 title: "Graining"
 permalink: /Graining/
 pmwiki: Main.Graining
-last_modified: 2024-02-06
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -40,5 +40,5 @@ The process for implementing graining is:
 
 #### Books and Papers
 
-* [Eccentric Turning](https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false), by an Amateur (actually, Nathaniel Brown Engleheart)
-* [Turning and Mechanical Manipulation, vol. 5](https://archive.org/details/HoltzapffelVol5_1884/page/n111) by [John Jacob Holtzapffel](https://en.wikipedia.org/wiki/Holtzapffel)
+* <cite>[Eccentric Turning](https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false)</cite>, by an Amateur (actually, Nathaniel Brown Engleheart)
+* <cite>[Turning and Mechanical Manipulation, vol. 5](https://archive.org/details/HoltzapffelVol5_1884/page/n111)</cite> by [John Jacob Holtzapffel](https://en.wikipedia.org/wiki/Holtzapffel)

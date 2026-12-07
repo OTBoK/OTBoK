@@ -2,7 +2,7 @@
 title: "Omniversal Cutting Frame"
 permalink: /OmniversalCuttingFrame/
 pmwiki: Main.OmniversalCuttingFrame
-last_modified: 2024-02-06
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -21,4 +21,4 @@ In that article, John discusses how Walter Wenninga made a cutting frame to addr
 
 #### Published Articles
 
-* **The Omniversal Cutting Frame** by John Edwards. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 144, Spring 2021, pg. 8
+* "The Omniversal Cutting Frame" by John Edwards. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 144, Spring 2021, pg. 8

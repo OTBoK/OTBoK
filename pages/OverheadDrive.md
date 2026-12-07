@@ -2,7 +2,7 @@
 title: "Overhead Drive"
 permalink: /OverheadDrive/
 pmwiki: Main.OverheadDrive
-last_modified: 2024-10-19
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -103,4 +103,4 @@ As mentioned, the wire shown in the picture to the right is connected to an eart
 
 #### Published Articles
 
-* [**Build an Overhead Drive**](https://rogueturner.com/ewExternalFiles/Build%20overhead.pdf), by Jon Magill. [American Association of Woodturning](https://www.woodturner.org/)'s magazine, "American Woodturner", Spring 2008, pg 30.
+* "[Build an Overhead Drive](https://rogueturner.com/ewExternalFiles/Build%20overhead.pdf)," by Jon Magill. [American Association of Woodturning](https://www.woodturner.org/)'s magazine, *American Woodturner*, Spring 2008, pg 30.

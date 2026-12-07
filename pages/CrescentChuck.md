@@ -2,7 +2,7 @@
 title: "Crescent Chuck"
 permalink: /CrescentChuck/
 pmwiki: Main.CrescentChuck
-last_modified: 2024-10-19
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -19,7 +19,7 @@ One use for this chuck is to turn a design on a curved surface.
 
 #### Published Articles
 
-* “*The Bulletin of The Society of Ornamental Turners*”, Number 147, Autumn 2022. Pg. 32 shows one in use, along with an example piece made on it.
+* *The Bulletin of The Society of Ornamental Turners*, Number 147, Autumn 2022. Pg. 32 shows one in use, along with an example piece made on it.
 
 #### Books and Papers
 

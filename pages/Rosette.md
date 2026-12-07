@@ -2,7 +2,7 @@
 title: "Rosettes"
 permalink: /Rosette/
 pmwiki: Main.Rosette
-last_modified: 2026-11-17
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -171,7 +171,7 @@ The descriptions are read from the guide's drawings. The guide also has B, E, G,
 
 <figure class="frame right" style="width: 250px"><img alt="" loading="lazy" src="../assets/images/wiki/PhasingIndicator.png"/></figure>
 
-John Calver sent an idea in to the [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n1.pdf) (Volume 4, No. 1 - Spring-Summer, 2013, pg, 19):
+John Calver sent an idea in to the *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n1.pdf)* (Volume 4, No. 1 - Spring-Summer, 2013, pg, 19):
 
 <div class="indent" markdown="1">
 
@@ -237,22 +237,22 @@ The web site,
 
 #### Published Articles
 
-* **A Caddy to Safely Hold Rosettes** by Charles Waggoner. [OTI](https://OrnamentalTurners.org) Newsletter, Volume 21, No. 2 - Summer, 2014, pg. 19
-* **Changing Rosettes on a L-W Rose Engine** by Brian Clarry [LW Rose Engine News, Volume 2, No. 2](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v2n2.pdf) - Autumn-Winter, 2011, pg. 6
-* **A Geometric Cam Generator** by Al Collins. [OTI](https://OrnamentalTurners.org) Newsletter, Volume 15, No. 3 - Winter, 2008, pg. 8
-* **Cam (Rosette) Fundamentals**, with Emphasis on Ornamental Lathe and Rose Engine Applications, by Vern West. [OTI](https://OrnamentalTurners.org) Newsletter, Volume 21, No. 1 - Spring, 2014, pg. 21
-* [**Lindow Rose Engine Alignment Procedures**](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf), Section 1, pg. 7
-* **Lindow Rosettes** by (unknown). [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v6n1.pdf), Volume 6, No. 1, Spring-Summer, 2015, pg, 6.
-* **Of Rubbers and Rosettes** by David Lindow [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v3n1.pdf), Volume 3, No. 1 - Spring-Summer, 2012, pg, 10.
-* **Patterns and Phasing** by John Tarpley. [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v5n1.pdf), Volume 5, No. 1, Spring-Summer, 2014, pg, 12.
-* **Patterns On Side Grain Produced From Sine Waves** by John Tarpley. [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n1.pdf), Volume 4, No. 1 - Spring-Summer, 2013, pg, 20.
-* **Rosette-Cutting Jig** by Doug Ryan. [OTI](https://OrnamentalTurners.org) Newsletter, Volume 15, No. 3 - Winter, 2008, pg. 4
-* **Rosette Design and Fabrication** by Ian Lane. [The Society of Ornamental Turners](https://the-sot.org) Bulletin #145, Spring 2022, pg. 14.
-* **Rosette Design and Fabrication Part 2** by Ian Lane. [The Society of Ornamental Turners](https://the-sot.org) Bulletin #147, Autumn 2022, pg. 22.
-* **Rosette Iterations: Going Round and Round** by Michael J. Ezzo. [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v5n2.pdf), Volume 5, No. 2, Fall-Winter, 2014-15, pg, 25.
-* **Rosettes** by John Tarpley. [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v3n1.pdf), Volume 3, No. 1 - Spring-Summer, 2012, pg, 3.
-* **Rosettes** by (unknown). [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n2.pdf), Volume 4, No. 2, Tool Bonus Issue, 2014, pg, 3.
-* **Rosette Storage** by John Tarpley. [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n1.pdf), Volume 4, No. 1 - Spring-Summer, 2013, pg, 4.
+* "A Caddy to Safely Hold Rosettes" by Charles Waggoner. *[OTI](https://OrnamentalTurners.org) Newsletter*, Volume 21, No. 2 - Summer, 2014, pg. 19
+* "Changing Rosettes on a L-W Rose Engine" by Brian Clarry. *[LW Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v2n2.pdf)*, Volume 2, No. 2 - Autumn-Winter, 2011, pg. 6
+* "A Geometric Cam Generator" by Al Collins. *[OTI](https://OrnamentalTurners.org) Newsletter*, Volume 15, No. 3 - Winter, 2008, pg. 8
+* "Cam (Rosette) Fundamentals," with Emphasis on Ornamental Lathe and Rose Engine Applications, by Vern West. *[OTI](https://OrnamentalTurners.org) Newsletter*, Volume 21, No. 1 - Spring, 2014, pg. 21
+* "[Lindow Rose Engine Alignment Procedures](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf)," Section 1, pg. 7
+* "Lindow Rosettes" by (unknown). *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v6n1.pdf)*, Volume 6, No. 1, Spring-Summer, 2015, pg, 6.
+* "Of Rubbers and Rosettes" by David Lindow *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v3n1.pdf)*, Volume 3, No. 1 - Spring-Summer, 2012, pg, 10.
+* "Patterns and Phasing" by John Tarpley. *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v5n1.pdf)*, Volume 5, No. 1, Spring-Summer, 2014, pg, 12.
+* "Patterns On Side Grain Produced From Sine Waves" by John Tarpley. *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n1.pdf)*, Volume 4, No. 1 - Spring-Summer, 2013, pg, 20.
+* "Rosette-Cutting Jig" by Doug Ryan. *[OTI](https://OrnamentalTurners.org) Newsletter*, Volume 15, No. 3 - Winter, 2008, pg. 4
+* "Rosette Design and Fabrication" by Ian Lane. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* #145, Spring 2022, pg. 14.
+* "Rosette Design and Fabrication Part 2" by Ian Lane. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* #147, Autumn 2022, pg. 22.
+* "Rosette Iterations: Going Round and Round" by Michael J. Ezzo. *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v5n2.pdf)*, Volume 5, No. 2, Fall-Winter, 2014-15, pg, 25.
+* "Rosettes" by John Tarpley. *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v3n1.pdf)*, Volume 3, No. 1 - Spring-Summer, 2012, pg, 3.
+* "Rosettes" by (unknown). *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n2.pdf)*, Volume 4, No. 2, Tool Bonus Issue, 2014, pg, 3.
+* "Rosette Storage" by John Tarpley. *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n1.pdf)*, Volume 4, No. 1 - Spring-Summer, 2013, pg, 4.
 
 #### Books and Papers
 

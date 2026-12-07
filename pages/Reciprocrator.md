@@ -50,10 +50,10 @@ David Lindow gave a great presentation on how this device works for The Society 
 
 #### Published Articles
 
-* **Basket Weave Pattern on a Reciprocator** by Frank Dorion and Christian Lindow.
-  * [Ornamental Turners International](http://ornamentalturners.org/) Newsletter, Volume 28, No. 2 - December, 2021
-  * [The Society of Ornamental Turners](https://the-sot.org/) Bulletin 147, Autumn, 2022, pg. 10
-* [Sine Wave Rosette and Reciprocation Patterns on the End of a Piece](../SineWaveRosetteAndReciprocationPatternsOnTheEndOfAPiece/), by Roy Lindley. Published in the OTI Newsletter, 2025 Vol 31 No 2, and re-posted to the OTBoK.
+* "Basket Weave Pattern on a Reciprocator" by Frank Dorion and Christian Lindow.
+  * *[Ornamental Turners International](http://ornamentalturners.org/) Newsletter*, Volume 28, No. 2 - December, 2021
+  * *[The Society of Ornamental Turners](https://the-sot.org/) Bulletin* 147, Autumn, 2022, pg. 10
+* "[Sine Wave Rosette and Reciprocation Patterns on the End of a Piece](../SineWaveRosetteAndReciprocationPatternsOnTheEndOfAPiece/)," by Roy Lindley. Published in the *OTI Newsletter*, 2025 Vol 31 No 2, and re-posted to the OTBoK.
 
 #### Books and Papers
 

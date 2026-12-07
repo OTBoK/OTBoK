@@ -2,7 +2,7 @@
 title: "Geometric Chuck"
 permalink: /GeometricChuck/
 pmwiki: Main.GeometricChuck
-last_modified: 2026-07-04
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -46,19 +46,19 @@ A YouTube video about this piece in use is noted below.
 
 #### Published Articles
 
-* **Designing 'Geo-Flowers' with a Geometric Chuck** by Joshua Salesin. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 144, Spring, 2021, pg. 21
-* **Geometric Turning: The Manufacturer and Builder**, by (unknown). [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 20, No. 1 - Spring, 2013, pg. 5
-* **Plant's Geometric Chuck**, by (unknown). [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 25, No. 1 - Summer, 2018, pg. 19
-* **[Plant's Geometric Chuck](../assets/files/Article-PlantsGeometricChuck.pdf)** (parts I - IV), (1883). Published in “Amateur Mechanics”.
-* **[Wheels on Wheels on Wheels - Surprising Symmetry](../assets/files/Article-Wheels-on-Wheels-on-Wheels-Surprising-Symmetry-Farris.pdf)** (1986), by Frank A. Farris
-* There is also an article about one in the "English Mechanic and Mirror of Science", Vol VII, No. 171 (03 July 1868).
+* "Designing 'Geo-Flowers' with a Geometric Chuck" by Joshua Salesin. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 144, Spring, 2021, pg. 21
+* "Geometric Turning: The Manufacturer and Builder," by (unknown). *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 20, No. 1 - Spring, 2013, pg. 5
+* "Plant's Geometric Chuck," by (unknown). *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 25, No. 1 - Summer, 2018, pg. 19
+* "[Plant's Geometric Chuck](../assets/files/Article-PlantsGeometricChuck.pdf)" (parts I - IV), (1883). Published in *Amateur Mechanics*.
+* "[Wheels on Wheels on Wheels - Surprising Symmetry](../assets/files/Article-Wheels-on-Wheels-on-Wheels-Surprising-Symmetry-Farris.pdf)" (1986), by Frank A. Farris
+* There is also an article about one in the *English Mechanic and Mirror of Science*, Vol VII, No. 171 (03 July 1868).
 
 #### Books and Papers
 
-* **[A Brief Account of Ibbetson's Geometric Chuck Manufactured by Holtzapffel & Co.](../assets/files/Book-IbbetsonGeometricChuck-Ibbetson.pdf)** (1833), by John Holt Ibbetson, Esq.
-* **[The Cycloid and All Forms of Cycloidal Curves](../assets/files/Book-Cycloids-Proctor.pdf)**<cite> and on the Use of such Curves in Dealing with the Motions of Planets, Comets, &amp;c. and of Matter Projected from the Sun</cite> (1878), by Richard A Proctor.
-* **<u>Engine Turning  1680-1980</u>** (2017), by Martin Richard Matthews.
-* **<u>Holtzapffel Volume 6</u>** (2013), by John Edwards. John captured quite a bit about these devices here. It is out of print, but you may be able to get a copy from the [The Society of Ornamental Turners](http://www.the-sot.com).
+* <cite>[A Brief Account of Ibbetson's Geometric Chuck Manufactured by Holtzapffel & Co.](../assets/files/Book-IbbetsonGeometricChuck-Ibbetson.pdf)</cite> (1833), by John Holt Ibbetson, Esq.
+* <cite>[The Cycloid and All Forms of Cycloidal Curves](../assets/files/Book-Cycloids-Proctor.pdf) and on the Use of such Curves in Dealing with the Motions of Planets, Comets, &amp;c. and of Matter Projected from the Sun</cite> (1878), by Richard A Proctor.
+* <cite>Engine Turning 1680-1980</cite> (2017), by Martin Richard Matthews.
+* <cite>Holtzapffel Volume 6</cite> (2013), by John Edwards. John captured quite a bit about these devices here. It is out of print, but you may be able to get a copy from the [The Society of Ornamental Turners](http://www.the-sot.com).
 
 <div class="indent" markdown="1">
 
@@ -66,10 +66,10 @@ This chuck is so complicated that John Jacob Holtzapffel never got around to put
 
 </div>
 
-* **[Index to the Geometric Chuck](../assets/files/Book-IndextotheGeometricChuck-Bazley.pdf)**<cite>:  A Treatise Upon the Description, in the Lathe, of Simple and Compound Epitrochoidal or “Geometric” Curves</cite> (1875), by Thomas Sebastian Bazely, M.A..
-* **[Patterns for Turning](../assets/files/Book-PatternsForTurning-Elphinstone.pdf)**<cite> comprising Elliptical and other figures Cut on the Lathe Without the Use of Any Ornamental Chuck</cite> (1872), by H. W. Elphinstone.
-* <u><strong>The Rose Engine Lathe</strong></u> (1951), by Norman Tweddle. This book has some great examples of this tool in use.
-* **[Specimens in Eccentric Circular Turning](../assets/files/Book-SpecimensinEccentricCircularTurning-Ibbetson.pdf)**<cite> with Practical Instructions for Producing Corresponding Pieces in the Art</cite> (1884), by John Holt Ibbetson.
+* <cite>[Index to the Geometric Chuck](../assets/files/Book-IndextotheGeometricChuck-Bazley.pdf):  A Treatise Upon the Description, in the Lathe, of Simple and Compound Epitrochoidal or “Geometric” Curves</cite> (1875), by Thomas Sebastian Bazley, M.A..
+* <cite>[Patterns for Turning](../assets/files/Book-PatternsForTurning-Elphinstone.pdf) comprising Elliptical and other figures Cut on the Lathe Without the Use of Any Ornamental Chuck</cite> (1872), by H. W. Elphinstone.
+* <cite>The Rose Engine Lathe</cite> (1951), by Norman Tweddle. This book has some great examples of this tool in use.
+* <cite>[Specimens in Eccentric Circular Turning](../assets/files/Book-SpecimensinEccentricCircularTurning-Ibbetson.pdf) with Practical Instructions for Producing Corresponding Pieces in the Art</cite> (1884), by John Holt Ibbetson.
 
 #### Presentations
 

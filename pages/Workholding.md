@@ -2,7 +2,7 @@
 title: "Workholding"
 permalink: /Workholding/
 pmwiki: Main.Workholding
-last_modified: 2024-02-06
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -15,9 +15,9 @@ The spherical chuck is discussed also as that is a workholding device.
 
 #### Published Articles
 
-* **Another Method of Holding Medallion Work for Engine Turning** by John Carver. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 22, No. 1 - May, 2015, pg. 9
-* **Chucking Eggs** from the June 28, 1867 issue of the "English Mechanic and Mirror of Science", pg 240. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 25, No. 1 - Summer, 2018, pg. 12
-* **Using Top Wax to Hold Stock for Engine Turning** by Ramsay Holmes. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 22, No. 1 - May, 2015, pg. 8
+* "Another Method of Holding Medallion Work for Engine Turning" by John Carver. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 22, No. 1 - May, 2015, pg. 9
+* "Chucking Eggs" from the June 28, 1867 issue of the *English Mechanic and Mirror of Science*, pg 240. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 25, No. 1 - Summer, 2018, pg. 12
+* "Using Top Wax to Hold Stock for Engine Turning" by Ramsay Holmes. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 22, No. 1 - May, 2015, pg. 8
 
 #### Presentations
 

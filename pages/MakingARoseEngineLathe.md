@@ -2,7 +2,7 @@
 title: "Making a Rose Engine Lathe"
 permalink: /MakingARoseEngineLathe/
 pmwiki: Main.MakingARoseEngineLathe
-last_modified: 2024-02-06
+last_modified: 2026-12-07
 ---
 
 ---
@@ -45,7 +45,7 @@ There are two ornamental turning artists who are at the leading edge of driving 
 
 Bill Ooms is an accomplished artist who has created [great works](https://www.billooms.com/gallery.html). The piece that I consider to be his most beautiful is shown to the left (he was very kind to share it).
 
-The August 2014 edition of "American Woodturner", Vol 29, #4, has a great article about Dewey Garrett and his art.
+The August 2014 edition of *American Woodturner*, Vol 29, #4, has a great article about Dewey Garrett and his art.
 
 In my correspondence with Bill and Dewey, both have stated that they prefer the term "computer-assisted" over "CNC". Their reasoning is that the use of a computer to help the artist achieve his goal is quite different from the typical use of [computer numerical control (CNC)](https://en.wikipedia.org/wiki/Numerical_control), especially as CNC is identified with the repeated production of given object, not one-off artistic work.
 

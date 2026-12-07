@@ -2,7 +2,7 @@
 title: "Paper Chuck"
 permalink: /PaperChuck/
 pmwiki: Main.PaperChuck
-last_modified: 2024-02-06
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -40,8 +40,8 @@ A typical paper chuck is designed to hold an index card (e.g., 4" x 6"), and [Li
 
 #### Published Articles
 
-* **The Design and Use of a Tympan Chuck** by Frank Dorion. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 29, No. 2 - December, 2022, pg. 25
-* **Making a Tympan Chuck** by Ian Lane. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 142, Spring, 2020, pg. 23
+* "The Design and Use of a Tympan Chuck" by Frank Dorion. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 29, No. 2 - December, 2022, pg. 25
+* "Making a Tympan Chuck" by Ian Lane. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 142, Spring, 2020, pg. 23
 * If you choose to make one
   * There is a good article, [Make your Own Paper Chuck and Pen Holder](http://ornamentalturners.com/Articles/da-paper-chuck.html), written by Dave Arnold. [Ornamental Turners International](https://ornamentalturners.org) Resources.
   * There is also a good article, [A Simple Pen/Pencil Chuck](http://ornamentalturners.com/Articles/Pen%20Chuck%202.pdf), written by John Hermann. [Ornamental Turners International](https://ornamentalturners.org) Resources.

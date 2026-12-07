@@ -2,7 +2,7 @@
 title: "Curling Finish on Brass"
 permalink: /CurlingFinishOnBrass/
 pmwiki: Main.CurlingFinishOnBrass
-last_modified: 2024-02-06
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -17,7 +17,7 @@ Curling finish is added to brass parts to hide mars on the surface of the part a
 
 <div class="indent" markdown="1">
 
-<u><strong>Turning and Mechanical Manipulation, Vol. 3</strong>:  Abrasive and Other Processes not Accomplished with Cutting Tools</u>
+<cite>Turning and Mechanical Manipulation, Vol. 3: Abrasive and Other Processes not Accomplished with Cutting Tools</cite>
 
 </div>
 
@@ -27,8 +27,8 @@ Curling finish is added to brass parts to hide mars on the surface of the part a
 
 #### Published Articles
 
-* **Curling Finish on Brass—Then and Now** by Frank Dorion. [Ornamental Turners International](https://ornamentalturners.org) Newsletter, Volume 30, No. 2, pg. 7. This article is particularly excellent in showing the current methods & materials which can be used to accomplish this wondrous surface pattern.
+* "Curling Finish on Brass—Then and Now" by Frank Dorion. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 30, No. 2, pg. 7. This article is particularly excellent in showing the current methods & materials which can be used to accomplish this wondrous surface pattern.
 
 #### Books and Papers
 
-* <u><strong>Turning and Mechanical Manipulation, Vol. 3</strong>:  Abrasive and Other Processes not Accomplished with Cutting Tools</u>, by Charles Holtzapffel.
+* <cite>Turning and Mechanical Manipulation, Vol. 3:  Abrasive and Other Processes not Accomplished with Cutting Tools</cite>, by Charles Holtzapffel.

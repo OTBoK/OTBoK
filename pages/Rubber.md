@@ -2,7 +2,7 @@
 title: "Rubber"
 permalink: /Rubber/
 pmwiki: Main.Rubber
-last_modified: 2026-06-29
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -54,9 +54,9 @@ Norman Tweddle noted in his book, <cite>The Rose Engine Lathe</cite>, that the r
 
 #### Published Articles
 
-* **Of Rubbers and Rosettes**, by David Lindow. [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v3n1.pdf), Volume 3, No. 1 - Spring-Summer, 2012, pg, 10
-* **Patterns On Side Grain Produced From Sine Waves**, by John Tarpley. [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n1.pdf), Volume 4, No. 1 - Spring-Summer, 2013, pg, 20
-* **Rosettes**, by (unknown). Part about rubbers starts on pg. 5. [Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n2.pdf), Volume 4, No. 2, Tool Bonus Issue, 2014, pg, 3.
+* "Of Rubbers and Rosettes," by David Lindow. *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v3n1.pdf)*, Volume 3, No. 1 - Spring-Summer, 2012, pg, 10
+* "Patterns On Side Grain Produced From Sine Waves," by John Tarpley. *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n1.pdf)*, Volume 4, No. 1 - Spring-Summer, 2013, pg, 20
+* "Rosettes," by (unknown). Part about rubbers starts on pg. 5. *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n2.pdf)*, Volume 4, No. 2, Tool Bonus Issue, 2014, pg, 3.
 
 #### Books
 

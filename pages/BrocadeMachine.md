@@ -17,11 +17,11 @@ A **Brocade Machine** is basically a combination of a [Medallion Engine](../Meda
 
 #### Published Articles
 
-* **The Birmingham Museum Collection of Patterning Machines** by John Edwards. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 136, Summer, 2017, pg. 16
+* "The Birmingham Museum Collection of Patterning Machines" by John Edwards. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 136, Summer, 2017, pg. 16
 
 #### Books
 
-* John Edwards compiled a great amount of information about this device in <cite>Hotzapffel, Volume VI</cite>.
+* John Edwards compiled a great amount of information about this device in <cite>Holtzapffel, Volume VI</cite>.
 
 #### Web Sites
 

@@ -29,12 +29,12 @@ Elliptical cutting frames are often used for adding designs to the end of an obj
 
 #### Published Articles
 
-* **Some thoughts on the Elliptical Cutting Frame** by Malcolm Thorpe. [The Society of Ornamental Turners](https://the-sot.org) Bulletin 146, Spring, 2022, pg. 19
+* "Some thoughts on the Elliptical Cutting Frame" by Malcolm Thorpe. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 146, Spring, 2022, pg. 19
 
 #### Books and Papers
 
-* <u><a href="https://archive.org/embed/artofdoublecount00ashj"><strong>The Art of Double-Counting on the Lathe</strong></a> - Whereby a Variety of Patterns in the form of Ellipses, Triangles, Squares, Pentagons, Hexagons, and Octagons, 3, 4, 5, 6, and 8-Looped Figures, Besides Others of a More Complex Character may be produced by means of the Common Eccentric Chuck used in Combination with the Division Plate and the Eccentric and Elliptical Cutters.  With 60 Illustrations </u> (1857), by Captain James Ash (inventor of the [Elliptical Cutting Frame](../EllipticalCuttingFrame/)).
-* [**Turning and Mechanical Manipulation, vol. 5** - The Principles and Practice of Ornamental or Complex Turning](https://archive.org/details/HoltzapffelVol5_1884) (1884), by John Jacob Holtzapffel.
+* <cite><a href="https://archive.org/embed/artofdoublecount00ashj">The Art of Double-Counting on the Lathe</a> - Whereby a Variety of Patterns in the form of Ellipses, Triangles, Squares, Pentagons, Hexagons, and Octagons, 3, 4, 5, 6, and 8-Looped Figures, Besides Others of a More Complex Character may be produced by means of the Common Eccentric Chuck used in Combination with the Division Plate and the Eccentric and Elliptical Cutters.  With 60 Illustrations </cite> (1857), by Captain James Ash (inventor of the [Elliptical Cutting Frame](../EllipticalCuttingFrame/)).
+* <cite>[Turning and Mechanical Manipulation, vol. 5 - The Principles and Practice of Ornamental or Complex Turning](https://archive.org/details/HoltzapffelVol5_1884)</cite> (1884), by John Jacob Holtzapffel.
 
 #### Web Sites
 
