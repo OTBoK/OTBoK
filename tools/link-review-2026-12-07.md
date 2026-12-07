@@ -95,7 +95,7 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 - [x] https://ornamentalturners.org/ (403) - `AcornBoxWithScrewLid`, `CuttingFrame`, `DomeChuck`, `GeometricChuck`, `LatheEngraver`, `Sharpening`, `Undulator` (works - Rich)
 - [x] https://player.vimeo.com/video/33538356 (401) - `Guilloche` (works - Rich)
 - [x] https://scholarcommons.scu.edu/cgi/viewcontent.cgi?article=1004&context=math_compsci (403) - `GeometricChuck` (works - Rich)
-- [ ] https://www.amanatool.com/products/router-bits/router-bit-parts-accessories/high-precision-router-collet-reducers.html?rb_diameter=3968&rb_shank=2987 (403) - `MakingACuttingFrame`
+- [x] https://www.amanatool.com/products/router-bits/router-bit-parts-accessories/high-precision-router-collet-reducers.html?rb_diameter=3968&rb_shank=2987 (403) - `MakingACuttingFrame` (works - Rich)
 - [ ] https://www.carterproducts.com/ (403) - `SphericalSlide`
 - [ ] https://www.carterproducts.com/turning-tools/perfect-sphere (403) - `SphericalSlide`
 - [ ] https://www.freepatentsonline.com/5435215.pdf (403) - `OTNoRE`
