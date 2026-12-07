@@ -2,7 +2,7 @@
 title: "Pearling Tool"
 permalink: /PearlingTool/
 pmwiki: Main.PearlingTool
-last_modified: 2024-02-06
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -13,10 +13,6 @@ The Pearling Tool is a hand-operated fly cutter which uses an ID rosette, which 
 
 ## Additional pictures of this device
 
-<figure class="frame center plain"><a href="../assets/images/wiki/PearlingTool2.png"><img alt="" loading="lazy" src="../assets/images/wiki/PearlingTool2.png"/></a></figure>
+<div class="figure-row"><figure class="frame plain" style="width: 226px"><a href="../assets/images/wiki/PearlingTool2.png"><img alt="" loading="lazy" src="../assets/images/wiki/PearlingTool2.png"/></a></figure><figure class="frame plain" style="width: 280px"><a href="../assets/images/wiki/PearlingTool3.png"><img alt="" loading="lazy" src="../assets/images/wiki/PearlingTool3.png"/></a></figure><figure class="frame plain" style="width: 232px"><a href="../assets/images/wiki/PearlingTool4.png"><img alt="" loading="lazy" src="../assets/images/wiki/PearlingTool4.png"/></a></figure></div>
 
-<figure class="frame center plain"><a href="../assets/images/wiki/PearlingTool3.png"><img alt="" loading="lazy" src="../assets/images/wiki/PearlingTool3.png"/></a></figure>
-
-<figure class="frame center plain"><a href="../assets/images/wiki/PearlingTool4.png"><img alt="" loading="lazy" src="../assets/images/wiki/PearlingTool4.png"/></a></figure>
-
-<small><em>Images courtesy Mike Stacey</em></small>
+<p style="text-align: center"><small><em>Images courtesy Mike Stacey</em></small></p>
