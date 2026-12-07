@@ -1,0 +1,101 @@
+(:title Microcontroller :)
+
+----
+! %navy% Overview
+
+Microcontrollers are specialized computers typically used for a single purpose. Examples of microcontrollers commonly used these days include:
+
+* [[https://en.wikipedia.org/wiki/Arduino | Arduino]]
+* [[https://www.espressif.com/en/products/socs/esp32 | ESP32]]
+* [[Teensy Microcontroller | Teensy]] - this is what is used for the [[ | MDF Rose Engine Lathe 2.0]] for the multiple stepper motor control system
+* [[https://www.pololu.com/category/212/tic-stepper-motor-controllers | Tic]] - this is what is used for the MDF Rose Engine Lathe 2.0 for the spindle-only stepper motor control system
+
+And there are many more.
+
+Typical uses for a microcontroller is in automating movement such as driving a stepper motor. They are typically integrated with sensors like limit switches. For these reasons, they are found in many household items, including toasters!
+
+More information is available on Wikipedia at [[https://en.wikipedia.org/wiki/Microcontroller | Microcontroller]].
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+
+https://OrnamentalTurners.com/wiki/images/BeltWelder.jpg
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+>><<
+
+>>comment<<
+!!! {+Published Articles+}
+
+* '''Amplitude Adjuster for an MDF Rose Engine''' by Rich Colvin. [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 23
+>><<
+
+>>comment<<
+!!! {+Books and Papers+}
+>><<
+
+>>comment<<
+!!! {+Web Sites+}
+>><<
+
+>>comment<<
+!!! {+Presentations+}
+>><<
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

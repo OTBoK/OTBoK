@@ -1,0 +1,253 @@
+(:title Amplitude Adjuster :)
+
+----
+! %navy% Overview
+
+%rframe width=400px% [[https://OrnamentalTurners.com/wiki/images/AA-1.png | https://OrnamentalTurners.com/wiki/images/AA-1.png]] | '''Vertical Amplitude Adjuster Terminology'''
+
+A rosette's amplitude is the measure of the movement that the rosette imparts upon the spindle. At times, that amplitude may be too great or too small for what the artist wants to achieve. These include:
+
+* an amplitude of 0.070" may be fine for a bowl, but that would be mountainous on a pen.
+* that same amplitude may be too small for a collar on a larger form.
+
+An Amplitude Adjuster is used to reduce or increase the amplitude of the Rosette. (Reducing the amplitude is the most common use; it is rare to increase it.)
+
+So, the amplitude adjuster extends the capabilities for a given rosette. For example, if you use an amplitude adjuster, then you will not have to buy a new 24-lobe rosette with a different amplitude for each operation, when you only want to adjust the amplitude.
+
+--------------------
+
+%lframe width=200px% [[https://OrnamentalTurners.com/wiki/images/AA_Dynamic.png | https://OrnamentalTurners.com/wiki/images/AA_Dynamic.png]] | '''Dynamic Amplitude Adjuster'''[[<<]]'''on an MDF Rose Engine 2.0'''
+
+One enhancement implemented on the MDF Rose Engine 2.0 is a '''dynamic amplitude adjuster'''.  This allows the amount of amplitude adjustment to be dynamically changed as the piece is being cut.
+
+This is used with some other device such as a curvilinear slide.
+
+There are two use cases, and they apply to the turning of tapered pieces.
+
+1. The artist desires that the rosette's design stay consistent across the length of the taper.  An example of this is to use the puffy-4 rosette to make a square piece, and keep the sides square despite the changing diameter.
+
+2. The artist desires that the rosette's design change across the length of the taper.  An example of this is using an F-4 rosette to make the post for a ring stand.  
+The upper part of the post will need a very low amplitude to not be to "pointy", but much of the design for that rosette will be lost.  
+Towards the bottom of that post, the amplitude can be increased as the diameter is increased, displaying more of the rosette's design.
+
+%comment% ########################################################################
+%comment% ### Additional pictures of this device
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+>><<
+
+
+%comment% ########################################################################
+%comment% ### Examples of work produced with this device
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+
+%comment% ########################################################################
+%comment% ### Examples of this device in use
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+
+
+The amplitude adjuster I made for my [[ https://mdfre2.colvintools.com | MDF rose engine lathe ]] is outlined on [[ https://mdfre2.colvintools.com/Documents/MDF%20RE%202.0%20-%20Instructions,%20Jigs,%20Fixtures,%20and%20Add-Ons.pdf | this web page link]]. 
+
+[[https://youtu.be/VDwb5xCJsiE | This video]] below shows it in action.
+
+The amplitude adjuster which Al Collins implemented on his [[https://madelathe.com/2016/04/24/an-amplitude-adjuster/ | MADE lathe]], is a horizontal amplitude adjuster (using a design from Fred Armbruster). The video on that web page shows well how this works.
+
+
+%comment% ########################################################################
+%comment% ### Usage Notes
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+
+There are two types of amplitude adjusters : horizontal and vertical. The horizontal one is simpler, but cannot be easily implemented on an MDF Rose Engine due to space constraints, among other reasons. The concepts below apply to that one.
+
+%rframe width=425px% [[https://OrnamentalTurners.com/wiki/images/AAValues.png | https://OrnamentalTurners.com/wiki/images/AAValues.png]] | '''Vertical Amplitude Adjustment'''
+
+The chart to the right shows the effects Tom Johanson measured on his vertical amplitude adjuster.
+
+* Y axis - the vertical distance (in inches) that the amplitude adjuster Rubber (the green part above) is positioned from the spindle axis. In this case, a movement above the spindle axis is a positive number; below is a negative number.
+** Positive (+) numbers are distances above the spindle axis, away from the headstock pivot point.
+** Zero is positioning the amplitude adjuster Rubber at the spindle axis. At this point, there is no amplitude adjustment (e.g., 100%).
+** Negative (-) numbers are distances below the spindle axis, towards the headstock pivot point.
+
+* X axis - the effective amplitude (as a % of the rosette's amplitude)
+
+Tom's amplitude adjuster is based on a slightly different design than the one I built, but the curve is the same. You can notice that the amplitude adjustment is not a straight line; rather, it is curved.
+
+>>comment<<
+The math used to calculate amplitude adjustment is below if you want to understand it. If you do not want to do the math, here is a calculator which I use to get me close enough.
+
+But, if you need to be very accurate, use a Dial Indicator to set the desired amplitude.
+>><<
+
+(:table border=0 width=100%:)
+(:cellnr width=40%:)
+----
+(:cell:)
+&nbsp;
+(:tableend:)
+
+Ray Simmons noted that a [[rubber]] with a large radius effectively works as an amplitude adjuster by smoothing out the ups and down of the lobes.
+
+%comment% ########################################################################
+%comment% ### How it works
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+
+An amplitude adjuster is a lever. By adjusting the pivot point (fulcrum), the effect of the rosette is amplified (usually in a negative way).
+
+!! %navy% Vertical Amplitude Adjusters with Vertical AA Rubber Movement
+
+%rframe width=350px% [[https://OrnamentalTurners.com/wiki/images/AACalc.png | https://OrnamentalTurners.com/wiki/images/AACalc.png]]
+
+The calculation for how the length of each of these segments of the lever's arms changes the movement is:
+
+(:table :)
+(:cellnr width=50px :)
+&nbsp;
+(:cell width=60px :)
+'''HLAL'''
+(:cell width=250px :)
+= Headstock Lever Arm Length
+(:cellnr :)
+&nbsp;
+(:cell :)
+'''AALAL'''
+(:cell :)
+= AA Lever Arm Length
+(:cellnr :)
+&nbsp;
+(:cell :)
+'''RDD'''
+(:cell width=250px :)
+= Rubber Distance Down
+(:tableend:)
+
+
+(:table :)
+(:cellnr width=50px rowspan=3 :)
+&nbsp;
+(:cell width=60px rowspan=3 valign=center align=right :)
+AA% =
+(:cell width=200px valign=center align=center :)
+HLAL * (AALAL - RDD)
+(:cell width=40px rowspan=3 valign=center align=left :)
+* 100%
+(:cellnr valign=center align=center :)
+-------
+(:cellnr valign=center align=center :)
+AALAL * (HLAL - RDD)
+(:tableend:)
+
+or
+
+(:table :)
+(:cellnr width=50px rowspan=3 :)
+&nbsp;
+(:cell width=60px rowspan=3 valign=center align=right :)
+RDD =
+(:cell width=200px valign=center align=center :)
+HLAL * AALAL * (1-AA%)
+(:cellnr valign=center align=center :)
+-------
+(:cellnr valign=center align=center :)
+HLAL * (AALAL * AA%)
+(:tableend:)
+
+>>comment<<
+%center% %width=600px% [[https://OrnamentalTurners.com/wiki/images/AACalcForumla2.png | https://OrnamentalTurners.com/wiki/images/AACalcForumla2.png]]
+or
+%center% %width=600px% [[https://OrnamentalTurners.com/wiki/images/AACalcForumla1.png | https://OrnamentalTurners.com/wiki/images/AACalcForumla1.png]]
+>><<
+
+(:table border=0 width=100%:)
+(:cellnr width=40%:)
+----
+(:cell:)
+&nbsp;
+(:tableend:)
+
+Based on those equations, the '''AA Lever Arm''' must not be at the axis of the headstock's rotation (i.e., the AA Lever Arm Length &#8800; Headstock Lever Arm Length).
+
+!! %navy% Vertical Amplitude Adjusters with Horizontal AA Rubber Movement
+
+%rframe width=350px% [[https://OrnamentalTurners.com/wiki/images/AACalc2.png | https://OrnamentalTurners.com/wiki/images/AACalc2.png]]
+
+Jean-Claude Charpignon developed this type of AA for his fixed tool machine. 
+
+''(Still working on the math for this one ...)''
+
+
+%comment% ########################################################################
+%comment% ### Notes on making one
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+Some lessons learnt include:
+# The pivot point for the amplitude adjuster's lever arm must not be the axis of rotation for the headstock (i.e., Headstock Lever Arm Length must be different from the AA Lever Arm Length).
+# The rosette rubber shapes are easy to model in Fusion 360 and 3D print.
+# A 3D-printed rosette rubber works well.
+
+!!! %navy% Dynamic Amplitude Adjusters
+# When implementing a dynamic amplitude adjuster, add one or more limit switches.  The AA is implemented on the side of the machine away from the operator, so limit switches can help ensure the movement of the rubber does not crash against the limits of movement.
+
+-------------
+
+The instructions for making one for the MDF Rose Engine 2.0 are in the [[https://mdfre2.colvintools.com/ | MDF Rose Engine 2.0 Library]].
+
+
+%comment% ########################################################################
+%comment% ### More Information
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+!!! {+Published Articles+}
+* '''Amplitude Adjusters''' by Al Collins. Al explains the history of amplitude adjusters and how they work, then surveys the current crop of these very useful rose engine accessories. [[<<]] [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 27, No. 1 - May, 2020, pg. 16
+
+* '''Amplitude Adjuster for an MDF Rose Engine''' by Rich Colvin. [[<<]] [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 23
+
+>>comment<<
+!!! {+Books+}
+>><<
+
+!!! {+Web Sites+}
+* [[https://mdfre2.colvintools.com/ | MDF Rose Engine 2.0 Library]]
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

@@ -1,0 +1,94 @@
+(:title Nextion Human Machine Interface :)
+
+----
+! %navy% Overview
+%rframe width=400px% [[https://OrnamentalTurners.com/wiki/images/NextionScreen1.png | https://OrnamentalTurners.com/wiki/images/NextionScreen1.png]] | '''Nextion Human Machine Interface'''
+As more automation gets integrated into ornamental turning, there is a need for a human-machine interface (HMI). Touch screens are quite useful for that (e.g., like used with an iPad). The screen of use by many in the maker community is from Nextion.
+
+An example of the screen developed for the MDF Rose Engine is below:
+
+%lframe width=300px% [[https://OrnamentalTurners.com/wiki/images/NextionScreen2.png | https://OrnamentalTurners.com/wiki/images/NextionScreen2.png]] | '''Nextion HMI for the MDF Rose Engine'''
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+
+https://OrnamentalTurners.com/wiki/images/BeltWelder.jpg
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+>>comment<<
+!!! {+Published Articles+}
+
+* '''Amplitude Adjuster for an MDF Rose Engine''' by Rich Colvin. [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 23
+>><<
+
+>>comment<<
+!!! {+Books and Papers+}
+>><<
+
+!!! {+Web Sites+}
+
+* %newwin% [[https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_43 | 3D-printable Enclosure for 4.3" Nextion Display]]
+
+* %newwin% [[https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_7i | 3D-printable Enclosure for 7" Nextion Display]] - The 7" display is recommended
+
+>>comment<<
+!!! {+Presentations+}
+>><<
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

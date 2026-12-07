@@ -1,0 +1,112 @@
+(:title Fading :)
+
+----
+! %navy% Overview
+%rframe width=300px% [[https://OrnamentalTurners.com/wiki/images/MDF%20RE%20Fading%20Wedge2.jpg | https://OrnamentalTurners.com/wiki/images/MDF%20RE%20Fading%20Wedge2.jpg]] | '''Fading Wedge'''\\
+on an MDF Rose Engine Lathe
+
+Fading is used to disengage the rosette during certain parts of the object's revolution.
+
+As shown in the second picture to the left, the area in blue is where the rosette is outlining the pattern, and the area in red is where the fading wedge has disengaged the rosette. The amount of fading determines the amount of part which is red, vs. which is blue.
+
+%lframe width=200px% [[https://OrnamentalTurners.com/wiki/images/Rosette-Plain-4.png | https://OrnamentalTurners.com/wiki/images/Rosette-Plain-4.png]] | '''Plain 4 Rosette'''
+
+%lframe width=200px% [[https://OrnamentalTurners.com/wiki/images/Rosette-Plain-4-Faded.png | https://OrnamentalTurners.com/wiki/images/Rosette-Plain-4-Faded.png]] | '''Plain 4 Rosette with Fading'''
+
+On the MDF rose engine lathe, this is implemented using a wedge. The fading wedge is shown in the picture on the right. It is the part with the scale markings on yellow tape (inside the red box).
+
+To use it, the black, lower thumb screw is loosened and the wedge slid down between the headstock and the body. The amount it is lowered determines the amount of fading. Once in place, the thumb screw is then tightened to keep the setting in place.
+
+There are other approaches, including use of a [[retractor]], where the fading is increased or decreased by a linkage to the spindle drive. This could be used in conjunction with movement of the cutting frame (i.e., by use of a leadscrew) to create some really amazing art.
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+
+https://OrnamentalTurners.com/wiki/images/BeltWelder.jpg
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+
+* This YouTube video, [[https://youtu.be/jGw18zy0ANk | MDF Rose Engine Lathe : #9 - Fading]], is a quick overview of of fading on the MDF Rose Engine lathe.
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+%rframe width=400px% [[https://OrnamentalTurners.com/wiki/images/Rosette-Plain-4-Faded-Details.png | https://OrnamentalTurners.com/wiki/images/Rosette-Plain-4-Faded-Details.png]]
+The picture to the right shows what part of the machine determines the cutting of the shape of the object.  It is an end view of the object, showing the parts of the rotational cycle where there is an exchange on which part drives the shape.
+
+* When the Fading Wedge is engaged more, the 
+%red% red slices
+of the "pie" are more prominent in the cut pattern.
+
+* Conversely, when the Fading Wedge is engaged less, the 
+%blue% blue slices
+of the "pie" become more prominent in the cut pattern (showing the effects of the rosette more).
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+
+! %navy% Notes on making one
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+>><<
+
+>>comment<<
+!!! {+Published Articles+}
+
+* '''Amplitude Adjuster for an MDF Rose Engine''' by Rich Colvin. [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 23
+>><<
+
+>>comment<<
+!!! {+Books and Papers+}
+>><<
+
+>>comment<<
+!!! {+Web Sites+}
+>><<
+
+>>comment<<
+!!! {+Presentations+}
+>><<
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

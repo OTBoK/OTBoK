@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <title>OTI BoK | Main / Stepper Motor </title>
+  <!-- Skin Copyright 2017-2024 Petko Yotov www.pmwiki.org/petko ; Skin License GNU GPLv2+ -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel='stylesheet' href='https://otbok.info/pub/skins/pmwiki-responsive/skin.css' type='text/css' />
+  <!--HTMLHeader--><script src='https://otbok.info/pub/pmwiki-darktoggle.js' 
+      data-config='{"enable":3,"label":"Color theme: ","modes":["Light","Dark","Auto"]}'></script><meta http-equiv='Content-Type' content='text/html; charset=utf-8' /><style type='text/css'><!--
+--></style>  <meta name='robots' content='index,follow' />
+<script type='text/javascript' src='https://otbok.info/pub/pmwiki-utils.js?st=1723542805'
+          data-config='{&quot;sortable&quot;:1,&quot;highlight&quot;:0,&quot;copycode&quot;:&quot;&quot;,&quot;toggle&quot;:0,&quot;localtimes&quot;:0,&quot;rediquiet&quot;:0,&quot;updrop&quot;:false,&quot;pmtoc&quot;:{&quot;Enable&quot;:1,&quot;MaxLevel&quot;:6,&quot;MinNumber&quot;:3,&quot;ParentElement&quot;:&quot;&quot;,&quot;NumberedHeadings&quot;:&quot;&quot;,&quot;EnableBacklinks&quot;:0,&quot;EnableQMarkup&quot;:0,&quot;contents&quot;:&quot;Contents&quot;,&quot;hide&quot;:&quot;hide&quot;,&quot;show&quot;:&quot;show&quot;}}' data-fullname='Main.StepperMotor'></script>
+</head>
+<body data-group="Main" data-fullname="Main.StepperMotor">
+  <div id="bodywrap">
+    <input id="wikileft-toggle" type="checkbox"/>
+    <label for="wikileft-toggle" id="wikileft-toggle-label"></label>
+
+    <input id="wikihead-search-toggle" type="checkbox"/>
+    <label for="wikihead-search-toggle" id="wikihead-search-toggle-label"></label>
+    <input id="wikicmds-toggle" type="checkbox"/>
+
+
+<!--PageHeaderFmt-->
+    <header id="wikihead">
+      <div id="wikihead-content">
+        <span id="wikilogo"><a href="https://otbok.info/index.php"><img src="https://ornamentalturners.com/wiki/images/OTI_Logo_Sm.png" alt="OTI BoK"/></a></span>
+        <form id="wikihead-searchform" action="https://otbok.info/index.php" method="get">
+          <span class="pmToggleDarkTheme" title="Toggle dark theme"></span>
+          <span class="headnav" id="wikihead-recent-changes-link">
+            <a href="https://otbok.info/index.php?n=Main.RecentChanges" accesskey="c">Recent Changes</a> -
+          </span>
+          <span id="wikihead-searchlink"><a href="https://otbok.info/index.php?n=Site.Search">Search</a>:</span>
+          <input type="hidden" name="n" value="Main.StepperMotor" />
+          <input type="hidden" name="action" value="search" />
+          <input id="wikihead-searchquery" type="search" name="q" value="" class="inputbox searchbox" placeholder="Search" />
+          <input id="wikihead-searchsubmitbtn" type="submit" class="inputbutton searchbutton" value="Go" />
+        </form>
+      </div><!--wikiheadcontent-->
+    </header><!--wikihead-->
+<!--/PageHeaderFmt-->
+
+    <div id="wikimid">
+<!--PageLeftFmt-->
+      <nav id="wikisidebar">
+        <div id="wikileft">
+          <div class='PmTOCdiv'></div>
+<div class='vspace'></div><h3><a class='wikilink' href='https://otbok.info/index.php?n=Main.HomePage'>Index</a></h3>
+<p class='vspace'><a class='wikilink' href='https://otbok.info/index.php?n=Main.Template'>Template</a>  
+</p>
+<p class='vspace'  style='text-align: right;'> <span style='font-size: 83%;'><a class='wikilink' href='https://otbok.info/index.php?n=Site.SideBar?action=edit'>edit SideBar</a></span>
+</p>
+
+        </div>
+      </nav>
+<!--/PageLeftFmt-->
+
+      <div id="wikibody">
+        <main>
+<!--PageActionFmt-->
+        <label for="wikicmds-toggle" id="wikicmds-toggle-label"></label>
+        <div id='wikicmds'><ul><li class='browse'>      <a accesskey=''  rel='nofollow'  class='selflink' href='https://otbok.info/index.php?n=Main.StepperMotor'>View</a> 
+</li><li class='edit'>      <a accesskey='e'  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.StepperMotor?action=edit'>Edit</a>
+</li><li class='diff'>   <a accesskey='h'  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.StepperMotor?action=diff'>History</a>
+</li><li class='print'>     <a accesskey=''  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.StepperMotor?action=print'>Print</a>
+</li></ul>
+</div>
+<!--/PageActionFmt-->
+<!--PageTitleFmt-->
+          <div id='wikititle'>
+            <div class='pagegroup'><a href='https://otbok.info/index.php?n=Main'>Main</a> /</div>
+            <h1 class='pagetitle'>Stepper Motor</h1>
+          </div>
+<!--/PageTitleFmt-->
+
+<!--PageText-->
+<div id='wikitext'>
+<div class='vspace'></div><hr />
+<h1><span  style='color: navy;'> Overview</span></h1>
+<p>Stepper Motors are useful for ornamental turning lathes when you need:
+</p>
+<div class='vspace'></div><ol><li>accurate positioning (e.g., for indexing operations), or
+</li><li>to move something at very slow speeds.
+</li></ol><p class='vspace'>The first use case is a key part of the controls for the MDF Rose Engine Lathe 2.0. In particular, it is key for:
+</p>
+<div class='vspace'></div><ol><li>Indexing and
+</li><li>Synchronizing movement of an linear slide with the spindle.
+</li></ol><p class='vspace'>The second use case, moving something at very slow speeds, is the primary purpose for using stepper motors in ornamental turning. Turning a spindle at a very slow speed can be achieved using a number of methods, and the ones historically pursued are outlined below.
+</p>
+<div class='vspace'></div>
+<table border='0' width='100%' ><tr><td width='30px%'  valign='top'>
+<p>&nbsp;
+</p></td><td width='150px%'  valign='top'>
+<p><strong>Geared Motor</strong>
+</p></td><td  valign='top'>
+<p>With this approach, a gearing mechanism is used to slow the speed of the motor to some rate appropriate for the use.
+</p>
+<p class='vspace'>In some cases, this is combined with a speed mechanism
+</p>
+<div class='vspace'></div><ul><li>for DC motors, this is typically a potentiometer to reduce the voltage
+</li><li>for AC motors, a VFD used to reduce the AC frequency.
+</li></ul><p class='vspace'><strong><ins>Downside</ins>:</strong> In either case, as the speed is reduced, the delivered torque is also reduced. At a certain point, there is not enough torque to sustain the operation.
+</p>
+<p class='vspace'>One good example of geared motor is the rotisserie (AKA, rotary spit) used on gas grills. I have seen examples of using this approach on a number of rose engine lathes. This is how my first machine was driven.
+</p></td></tr><tr><td  valign='top'>
+<p>&nbsp;
+</p></td><td  valign='top'>
+<p><strong><a class='urllink' href='https://en.wikipedia.org/wiki/Variable-frequency_drive' rel='nofollow'>Variable Frequency Drive</a> (VFD)</strong>
+</p></td><td  valign='top'>
+<p>With this approach, an AC motor is used, and a VFD is used to change the frequency of the motor's incoming power. For example, in the USA, the power coming into your house is 60 Hz.
+</p>
+<div class='vspace'></div><div class='img imgcaption'><span class='frame rfloat'> <a class='urllink' href='https://OrnamentalTurners.com/wiki/images/VFD.png' rel='nofollow'><img width='150px' src='https://OrnamentalTurners.com/wiki/images/VFD.png' alt='' /></a><br /><span class='caption'><strong>VFD on a PowerMatic Lathe</strong></span></span></div>
+<div class='vspace'></div><ul><li>If the frequency is increased, the motor turns faster.
+</li><li>If the frequency is decreased, the motor turns slower.
+</li></ul><p class='vspace'><strong><ins>Downside #1</ins>:</strong> As the speed is reduced, the delivered torque is also reduced. At a certain point, there is not enough torque to sustain the operation.
+</p>
+<p class='vspace'><strong><ins>Downside #2</ins>:</strong> As the speed is reduced, the ability to cool the motor is often also reduced. Many motors have built in fans which depend on a certain speed to deliver adequate air volume. When spinning substantially slower, there is not sufficient volume of air.
+</p>
+<p class='vspace'>One good example of motor using a VFD is the spindle drive on your "traditional" lathe. My PowerMatic lathe has such an option. But, it can only be used down to a certain speed. Often times, this is around 75 RPM which is far too fast for a rose engine lathe.
+</p>
+<p class='vspace'>Another example is the speed control available for routers and other fixed speed tools. Rockler sells one, item number 25278.
+</p></td></tr><tr><td  valign='top'>
+<p>&nbsp;
+</p></td><td  valign='top'>
+<p><strong>Stepper motor</strong>
+</p></td><td  valign='top'>
+<p>Stepper motors are great for spindle rotation on the rose engine lathe, and for other uses such as linear movement (e.g., a <a class='wikilink' href='https://otbok.info/index.php?n=Main.CurvilinearSlide'>curvilinear slide</a>).
+</p>
+<p class='vspace'>Stepper motors can run very slowly: I have designed implementations which deliver speeds at 4 to 5 minutes per revolution. And, at this speed there is no loss of torque.
+</p>
+<div class='vspace'></div><div class='img imgcaption'><span class='frame rfloat'> <a class='urllink' href='https://OrnamentalTurners.com/wiki/images/PololuTic.png' rel='nofollow'><img width='150px' src='https://OrnamentalTurners.com/wiki/images/PololuTic.png' alt='' /></a><br /><span class='caption'><strong>Pololu Tic</strong></span></span></div>
+<p class='vspace'>The retention of torque is a very key aspect as it allows the turner to achieve great results in their cuts on the rose engine lathe. Many report that they are far better than were ever achieved using hand-cranked operations.
+</p>
+<p class='vspace'><strong><ins>Downside</ins>:</strong> The key downside to using stepper motors is that they require a bit more knowledge to setup. Controllers like the Pololu Tic 36v4 are available at a reasonable cost and are easy to hook up. Tuning them can be an endeavor, but is not terribly painful. (The instructions in <a class='urllink' href='https://mdfre2.colvintools.com/Documents/MDF%20RE%202.0%20-%20Instructions,%20Control%20System%20-%20Spindle%20Stepper%20Motor.pdf' rel='nofollow'>this document</a> outline the approach used for the MDF Rose Engine Lathe 2.0. ) But once it is setup, it works wonderfully!
+</p>
+<p class='vspace'>The MDF Rose Engine Lathe 2.0 is designed to use stepper motors, and the controls are already developed for you.
+</p></td></tr></table>
+<div class='vspace'></div><div  style='display: none;' > 
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> Additional pictures of this device</span></h1>
+<div class='img imgonly'><img src='https://OrnamentalTurners.com/wiki/images/BeltWelder.jpg' alt='' /></div>
+</div>
+<div class='vspace'></div><div  style='display: none;' > 
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> Examples of work produced with this device</span></h1>
+</div>
+<div class='vspace'></div><div  style='display: none;' > 
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> Examples of this device in use</span></h1>
+</div>
+<div class='vspace'></div>
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<p><a id='HowItWorks'></a>
+</p><h1><span  style='color: navy;'> How it works</span></h1>
+<p>A stepper motor turns in small, equal steps.  Most stepper motors used on ornamental turning machines take 200 full steps for one turn (1.8&deg; each).
+</p>
+<p class='vspace'>The motor is run by a <strong>stepper drive</strong> (also called a driver), which takes two signals from a <strong>controller</strong>:
+</p>
+<div class='vspace'></div><ul><li><strong>Step</strong> - each pulse moves the motor one step.
+</li><li><strong>Direction</strong> - which way to step.
+</li></ul><p class='vspace'>The controller might be a computer running LinuxCNC (as in Rosetta), a small board such as an Arduino or a Pololu Tic, or a ready-made unit.  How far the motor turns is set by how many pulses are sent; how fast it turns is set by how quickly they are sent.
+</p>
+<p class='vspace'>Most stepper motors run <strong>open loop</strong>:  nothing checks that the motor actually moved.  If it is asked to go too fast, or the load is too great, it <strong>loses steps</strong> (or stalls) and from then on is out of position - without any warning.  For indexing work, a lost step means a pattern that does not line up.
+</p>
+<div class='vspace'></div>
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<p><a id='Microstepping'></a>
+</p><h1><span  style='color: navy;'> Usage Notes:  Microstepping and Speed</span></h1>
+<h2><span  style='color: navy;'> Microsteps</span></h2>
+<p>Almost all modern drives can split each full step into smaller <strong>microsteps</strong>.  The drive's switches set how many pulses make one turn of the motor - for example:
+</p>
+<div class='vspace'></div>
+<table border='1' cellpadding='5' style='border-collapse: collapse; margin-left: 30px;' ><tr><td  valign='top'> <strong>Microsteps per full step</strong>
+</td><td  valign='top'> 1 (full step)
+</td><td  valign='top'> 2
+</td><td  valign='top'> 8
+</td><td  valign='top'> 16
+</td><td  valign='top'> 32
+</td><td  valign='top'> 64
+</td></tr><tr><td  valign='top'> <strong>Pulses per motor turn</strong>
+</td><td  valign='top'> 200
+</td><td  valign='top'> 400
+</td><td  valign='top'> 1,600
+</td><td  valign='top'> 3,200
+</td><td  valign='top'> 6,400
+</td><td  valign='top'> 12,800
+</td></tr></table>
+<p class='vspace'>More microsteps make the motor run <strong>smoother and quieter</strong>, especially at slow speeds.  At full step, a slowly turning spindle moves in a series of small jerks and can vibrate (resonate); with microstepping the steps are so small that the motion is smooth.  For a rose engine, where the work turns very slowly, this matters.
+</p>
+<p class='vspace'>More microsteps do <strong>not</strong> make the motor proportionally more accurate.  The force holding the motor at each microstep is small (at 32 microsteps per full step, only about 5% of the motor's holding torque), so a little friction or load can leave the motor a few microsteps away from where it was sent.  Microstepping gives smoothness;  the accuracy of a full step stays about the same.
+</p>
+<p class='vspace'><a id='Scale'></a>
+</p><h2><span  style='color: navy;'> Scale (pulses per unit)</span></h2>
+<p>The controller needs to know how many pulses move the axis one unit - one inch (or mm), one degree, or one revolution.  This is usually called the <strong>scale</strong> (or "steps per unit"):
+</p>
+<div class='vspace'></div>
+<table border='0' style='margin-left: 30px;' ><tr><td bgcolor='fff2cc' style='padding-left: 10px; padding-right: 10px;'  valign='top'> <strong>Scale</strong> = pulses per motor turn &times; motor turns per unit
+</td></tr></table>
+<p class='vspace'><strong>Examples:</strong>
+</p><ul><li>A cross slide with a 10 turns-per-inch screw, driven through 20 : 120 tooth pulleys (6 : 1), with the drive at 6,400 pulses per turn:  6,400 &times; 6 &times; 10 = <strong>384,000 pulses per inch</strong>.
+</li><li>A spindle driven through 12 : 108 tooth pulleys (9 : 1), with the drive at 6,400 pulses per turn:  6,400 &times; 9 = <strong>57,600 pulses per revolution</strong> (160 pulses per degree).
+</li></ul><p class='vspace'>If the drive's microstep switches are changed, the scale must be changed to match - otherwise every move is the wrong size.
+</p>
+<div class='vspace'></div><h2><span  style='color: navy;'> Microsteps against top speed</span></h2>
+<p>Every pulse has to be sent, so the faster an axis moves, the more pulses each second:
+</p>
+<div class='vspace'></div>
+<table border='0' style='margin-left: 30px;' ><tr><td bgcolor='fff2cc' style='padding-left: 10px; padding-right: 10px;'  valign='top'> Pulses per second = speed &times; scale <br class='clearboth' />
+<p>Top speed = most pulses per second &divide; scale
+</p></td></tr></table>
+<p class='vspace'>The most pulses per second is set by the slowest link:
+</p>
+<div class='vspace'></div><ul><li><strong>The controller</strong> - how fast it can send pulses.  This varies widely:  a small board such as a Pololu Tic sends up to 50,000 a second;  LinuxCNC with a parallel port often manages 10,000 to 50,000;  LinuxCNC with a Mesa FPGA card can send millions.
+</li><li><strong>The drive</strong> - each drive has a fastest input it accepts, and needs each pulse to last a minimum time.  A StepperOnline DM542T, for example, accepts up to 200,000 pulses a second.
+</li><li><strong>The motor</strong> - a stepper motor's torque falls as it turns faster.  Many motors give little useful torque above about 600 to 1,000 rpm (less with a low supply voltage).  Past that, it loses steps or stalls, however fast the pulses arrive.
+</li></ul><p class='vspace'>For the cross slide example above (6 : 1 pulleys, 10 turns per inch):
+</p>
+<div class='vspace'></div>
+<table border='1' cellpadding='5' style='border-collapse: collapse; margin-left: 30px;' ><tr><td rowspan='2' style='vertical-align: bottom;'  valign='top'> <strong>Pulses per motor turn</strong>
+</td><td rowspan='2' style='vertical-align: bottom;'  valign='top'> <strong>Scale</strong> <br class='clearboth' />
+<p>(pulses per inch)
+</p></td><td colspan='4' style='vertical-align: bottom;'  valign='top'> <strong>Top speed</strong>
+</td></tr><tr><td  valign='top'> 20,000
+</td><td  valign='top'> 50,000
+</td><td  valign='top'> 200,000
+</td><td  valign='top'> pulses / sec
+</td></tr><tr><td  valign='top'> 800
+</td><td  valign='top'> 48,000
+</td><td  valign='top'> 0.42
+</td><td  valign='top'> 1.04
+</td><td  valign='top'> 4.17
+</td><td  valign='top'> in/sec
+</td></tr><tr><td  valign='top'> 1,600
+</td><td  valign='top'> 96,000
+</td><td  valign='top'> 0.21
+</td><td  valign='top'> 0.52
+</td><td  valign='top'> 2.08
+</td><td  valign='top'> in/sec
+</td></tr><tr><td  valign='top'> 3,200
+</td><td  valign='top'> 192,000
+</td><td  valign='top'> 0.10
+</td><td  valign='top'> 0.26
+</td><td  valign='top'> 1.04
+</td><td  valign='top'> in/sec
+</td></tr><tr><td  valign='top'> 6,400
+</td><td  valign='top'> 384,000
+</td><td  valign='top'> 0.05
+</td><td  valign='top'> 0.13
+</td><td  valign='top'> 0.52
+</td><td  valign='top'> in/sec
+</td></tr><tr><td  valign='top'> 12,800
+</td><td  valign='top'> 768,000
+</td><td  valign='top'> 0.03
+</td><td  valign='top'> 0.07
+</td><td  valign='top'> 0.26
+</td><td  valign='top'> in/sec
+</td></tr></table>
+<p class='vspace'>Remember the motor too:  at 1 inch per second, this slide's motor turns 60 times per inch = 3,600 rpm - far faster than most stepper motors can manage.  Here the motor, not the pulses, sets the real limit, at about 0.17 to 0.28 inch per second (600 to 1,000 rpm).
+</p>
+<div class='vspace'></div><h2><span  style='color: navy;'> Choosing the microstep setting</span></h2>
+<ol><li>Decide the fastest each axis needs to go.  For ornamental turning this is usually slow - the spindle a few rpm, a slide a fraction of an inch per second - though a quick move back to the start is handy.
+</li><li>Work out the motor's rpm at that speed, and check the motor can do it.
+</li><li>Work out the pulses per second at that speed for a few microstep settings (the tables above), and check the controller and the drive can send and take them, with some to spare.
+</li><li>Choose the <strong>most</strong> microsteps that still pass both checks - the smoothest movement for the speed you need.
+</li></ol><p class='vspace'><strong>Example - a slowly turning spindle:</strong> at 9 : 1 and 6,400 pulses per turn (57,600 per revolution), one revolution in 5 minutes needs only 192 pulses a second - smooth, and easy for any controller.  At full step (1,800 per revolution) the same speed is 6 pulses a second:  the spindle visibly ticks round.  And 6,400 still allows 208 rpm at 200,000 pulses a second, or 52 rpm at 50,000 - plenty for indexing.
+</p>
+<div class='vspace'></div><div  style='display: none;' > 
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> Notes on making one</span></h1>
+</div>
+<div class='vspace'></div>
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> More Information</span></h1>
+<div  style='display: none;' > 
+<h3><ins>Published Articles</ins></h3>
+<ul><li><strong>Amplitude Adjuster for an MDF Rose Engine</strong> by Rich Colvin. <a class='urllink' href='https://ornamentalturners.org' rel='nofollow'>Ornamental Turners International</a> Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 23
+</li></ul></div>
+<div class='vspace'></div><div  style='display: none;' > 
+<h3><ins>Books and Papers</ins></h3>
+</div>
+<div class='vspace'></div><h3><ins>Web Sites</ins></h3>
+<ul><li>More information is available on Wikipedia at <a class='urllink' href='https://en.wikipedia.org/wiki/Stepper_motor' rel='nofollow'>Stepper Motor</a>.
+</li><li>Controls for ornamental turning machines that use stepper motors include Rosetta (<a class='urllink' href='https://rosetta.colvintools.com/' rel='nofollow'>rosetta.colvintools.com</a>), ELFOS and LatheEngraver.
+</li></ul><div class='vspace'></div><div  style='display: none;' > 
+<h3><ins>Presentations</ins></h3>
+</div>
+<div class='vspace'></div><div  style='display: none;' > 
+<h3><ins>Other</ins></h3>
+</div>
+<div class='vspace'></div><div  style='display: none;' >  ##########  Standard Footer for all pages ########## 
+</div>
+<table border='1' width='100%' bgcolor='LightGray' ><tr><td width='100%'  valign='top'>
+<p  style='text-align: center;'> <a class='wikilink' href='https://otbok.info/index.php?n=Main.AboutThisSite'>About this Site</a>
+</p>
+<p class='vspace'><span style='font-size: 83%;'><strong>Disclaimer</strong>: eMail comments to me at <a class='urllink' href='mailto:OTBookOfKnowledge@Gmail.com' rel='nofollow'>OTBookOfKnowledge @ Gmail.com</a>. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.</span>
+</p></td></tr></table>
+</div>
+
+        </main>
+
+      </div><!--wikibody-->
+
+    </div><!--wikimid-->
+
+
+<!--PageFooterFmt-->
+    <footer id='wikifoot'>
+      <div id="wikifoot-links" class="footnav">
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.StepperMotor?action=edit">Edit</a> -
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.StepperMotor?action=diff">History</a> -
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.StepperMotor?action=print" target="_blank">Print</a> -
+        <a href="https://otbok.info/index.php?n=Main.RecentChanges">Recent Changes</a> -
+        <a href="https://otbok.info/index.php?n=Site.Search">Search</a>
+      </div>
+      <div id="wikifoot-lastmod" class="lastmod">Page last modified on November 17, 2026, at 08:34 pm</div>
+    </footer>
+<!--/PageFooterFmt-->
+    <div id="wikioverlay"></div>
+  </div><!--bodywrap-->
+
+  <script type='text/javascript' src='https://otbok.info/pub/skins/pmwiki-responsive/skin.js' async></script>
+
+<!--HTMLFooter-->
+
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl506289'},{'dcenter':'p3'},{'cp_id':'2513361'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+

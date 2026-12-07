@@ -1,0 +1,104 @@
+(:title Pololu Tic :)
+
+----
+! %navy% Overview
+%rframe width=250px% https://OrnamentalTurners.info/images/PololuTic.png | '''Pololu Tic 36v4'''
+
+The Pololu Tic 36v4 is an all-inclusive, very inexpensive, and simple way to get started with using stepper motors on a rose engine.  Whilst it can only work with one stepper motor, it is a great way to move from hand-cranking the spindle to having the spindle driven by a motor.
+
+As noted elsewhere, a stepper motor provides a nice way to drive the spindle at very low speeds and not lose torque.  The Pololu Tic 36v4 makes the controls on this stepper motor match those seen on a traditional, variable speed lathe:
+
+* Start/Stop
+* Spindle Speed
+* Spindle Direction
+
+The implementation of this is quite simple, only requiring:
+
+* Pololu Tic 36v4 stepper motor controller
+* A way to control the speed.  Usually a [[https://en.wikipedia.org/wiki/Rotary_encoder | rotary encoder]] is used.
+* 24 VDC power supply
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+
+https://OrnamentalTurners.com/wiki/images/BeltWelder.jpg
+>><<
+
+
+>>comment<<
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+----
+! %navy% Examples of work produced with this device
+>><<
+
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+>><<
+
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+>><<
+
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+The documentation for building such a system, along with the components required is on the [[https://mdfre2.colvintools.com/ | MDF Rose Engine Library]].  The  document is on the 2nd shelf, and it titled {+Control System for Spindle Stepper Motor+}.
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+>>comment<<
+!!! {+Published Articles+}
+
+* '''Amplitude Adjuster for an MDF Rose Engine''' by Rich Colvin. [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 23
+>><<
+
+>>comment<<
+!!! {+Books and Papers+}
+>><<
+
+!!! {+Web Sites+}
+
+* %newwin% [[https://mdfre2.colvintools.com/ | MDF Rose Engine Library]]
+
+>>comment<<
+!!! {+Presentations+}
+>><<
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)
+>>>>>>> 

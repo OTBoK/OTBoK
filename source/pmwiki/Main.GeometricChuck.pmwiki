@@ -1,0 +1,148 @@
+(:title Geometric Chuck :) 
+
+----
+! %navy% Overview
+%rframe width=400px% [[https://OTBoK.info/images/Chuck-Geometric-Ibbetson.png | https://OTBoK.info/images/Chuck-Geometric-Ibbetson.png]] | '''2 Stage Geometric Chuck by Ibbetson'''
+A Geometric Chuck (sometimes called an Epicycloidal Chuck) is used for cutting patterns made up of rolling centres.
+
+%lframe width=400px% [[https://OTBoK.info/images/GeometricChuck.jpg | https://OTBoK.info/images/GeometricChuck.jpg]] | '''Geometric Chuck'''\\
+[-''Image courtesy of Skinner, Inc. [[https://www.skinnerinc.com | www.skinnerinc.com]]''-]
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+
+%cframe width=100pct% [[https://OTBoK.info/images/GeometricChuck2.jpg | https://OTBoK.info/images/GeometricChuck2.jpg]] | '''Newer Geometric Chuck'''
+
+(:table border=0 width=100%:)
+(:cellnr width=60%:)
+%cframe width=95pct% [[https://OTBoK.info/images/Chuck-Geometric-Plant.png | https://OTBoK.info/images/Chuck-Geometric-Plant.png]] | '''5 Stage Geometric Chuck by Plant'''
+
+(:cell width=40%:)
+%cframe width=95pct% [[https://OTBoK.info/images/Chuck-Geometric-Plant2.png | https://OTBoK.info/images/Chuck-Geometric-Plant2.png]] | '''Drawing of Plant's 5 Stage Geometric Chuck'''
+(:tableend:)
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+
+* This \
+%newwin% [[https://youtu.be/_onQqF61MuI | YouTube video]] from Chuck Bommarito (aka, [[https://www.youtube.com/user/outsidescrewball/feed | outsidescrewball]]) shows a Leinhard Rose Geometric Chuck in use. The video is a bit long, but does show the chuck well, as well as a piece made on it.
+
+* This \
+%newwin% [[https://youtu.be/_ogsfwigpF4 | YouTube video]] shows an Ibbetson Geometric Chuck on Holtzapffel rose engine lathe No. 1636.
+
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+In Norman Tweddle’s book, {+The Rose Engine Lathe+}, there is a good discussion on the setup and use of this device.
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+
+Basically, it is achieved by rolling one object around another, forming a composite of two perfectly circular motions. The geometric mathematics behind this chuck's movement are explained by \
+%newwin% [[https://en.wikipedia.org/wiki/Frank_Farris | Dr. Frank Farris]] in his 1996 paper, \
+%newwin% "[[https://scholarcommons.scu.edu/cgi/viewcontent.cgi?article=1004&context=math_compsci | Wheels on Wheels on Wheels-Surprising Symmetry]]". There is also a nice article on this at \
+%newwin% [[https://mathworld.wolfram.com | Wolfram MathWorld]].
+
+Frank Dorion gave a lecture on the \
+%newwin% [[https://youtu.be/rrL48OXiKPU | design and functions of a geometric chuck]]. He also built an oversized wooden model of one, helping to explain its function. This is one of the best overviews presented to date.
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+
+%rframe width=200px% [[https://OTBoK.info/images/3D-Printed-Geometric-Chuck.png | https://OTBoK.info/images/3D-Printed-Geometric-Chuck.png]] | '''3D Printed Geometric Chuck'''
+
+A fella named Thomas posted \
+%newwin% [[https://www.printables.com/model/405736-geometric-chuck | instructions]] on \
+%newwin% [[https://www.printables.com | Printables.com]] for 3D printing one.  
+
+A YouTube video about this piece in use is noted below.
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+!!! {+Published Articles+}
+
+* '''Designing 'Geo-Flowers' with a Geometric Chuck''' by Joshua Salesin.  \
+%newwin% [[https://the-sot.org | The Society of Ornamental Turners]] Bulletin 144, Spring, 2021, pg. 21
+
+* '''Geometric Turning: The Manufacturer and Builder''', by (unknown). \
+%newwin% [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 20, No. 1 - Spring, 2013, pg. 5
+
+* '''Plant's Geometric Chuck''', by (unknown). \
+%newwin% [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 25, No. 1 - Summer, 2018, pg. 19
+
+* %newwin% '''[[https://OTBoK.info/images/Article-PlantsGeometricChuck.pdf | Plant's Geometric Chuck]]''' (parts I - IV), (1883).  Published in &ldquo;Amateur Mechanics&rdquo;.
+
+* %newwin% '''[[https://OTBoK.info/images/Article-Wheels on Wheels on Wheels-Surprising Symmetry-Farris.pdf | Wheels on Wheels on Wheels - Surprising Symmetry]]''' (1986), by Frank A. Farris
+
+* There is also an article about one in the "English Mechanic and Mirror of Science", Vol VII, No. 171 (03 July 1868).
+
+
+!!! {+Books and Papers+}
+* %newwin% '''[[https://OTBoK.info/images/Book-IbbetsonGeometricChuck-Ibbetson.pdf | A Brief Account of Ibbetson's Geometric Chuck Manufactured by Holtzapffel &amp; Co.]]''' (1833), by John Holt Ibbetson, Esq.
+
+* %newwin% '''[[https://OTBoK.info/images/Book-Cycloids-Proctor.pdf | The Cycloid and All Forms of Cycloidal Curves]]'''{+ and on the Use of such Curves in Dealing with the Motions of Planets, Comets, &amp;c. and of Matter Projected from the Sun+} (1878), by Richard A Proctor.
+
+* '''{+Engine Turning  1680-1980+}''' (2017), by Martin Richard Matthews.
+
+* '''{+Holtzapffel Volume 6+}''' (2013), by John Edwards.  John captured quite a bit about these devices here. It is out of print, but you may be able to get a copy from the [[http://www.the-sot.com | The Society of Ornamental Turners]].
+
+-> This chuck is so complicated that John Jacob Holtzapffel never got around to putting it into his last published work, {+Turning and Mechanical Manipulation, vol. 5+}, and he never got around to publishing the planned volume 6 (fortunately, John Edwards did).
+
+* %newwin% '''[[https://OTBoK.info/images/Book-IndextotheGeometricChuck-Bazley.pdf | Index to the Geometric Chuck]]'''{+:  A Treatise Upon the Description, in the Lathe, of Simple and Compound Epitrochoidal or &ldquo;Geometric&rdquo; Curves+} (1875), by Thomas Sebastian Bazely, M.A..
+
+* %newwin% '''[[https://OTBoK.info/images/Book-PatternsForTurning-Elphinstone.pdf | Patterns for Turning]]'''{+ comprising Elliptical and other figures Cut on the Lathe Without the Use of Any Ornamental Chuck+} (1872), by H. W. Elphinstone.
+
+* {+'''The Rose Engine Lathe'''+} (1951), by Norman Tweddle.  This book has some great examples of this tool in use.
+
+* %newwin% '''[[https://OTBoK.info/images/Book-SpecimensinEccentricCircularTurning-Ibbetson.pdf | Specimens in Eccentric Circular Turning]]'''{+ with Practical Instructions for Producing Corresponding Pieces in the Art+} (1884), by John Holt Ibbetson.
+
+
+>>comment<<
+!!! {+Web Sites+}
+
+* x
+>><<
+
+
+!!! {+Presentations+}
+
+* %newwin% [[https://youtu.be/rrL48OXiKPU | '''Design and functions of a geometric chuck''']] by Frank Dorion.
+
+* Roy Lindley gave a demonstration to the club about geometric chuck patterns.  The recording for this video is in the [[https://ornamentalturners.org/ | Ornamental Turners Int'l (OTI)]] member meeting videos, March 2023.
+
+* %newwin% [[https://youtu.be/8u0pCR5jPbs | '''3D Printed Geometric Chuck''']] (YouTube video) by PT.
+
+
+!!! {+Other+}
+
+* (put spreadsheets here)
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

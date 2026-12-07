@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <title>OTI BoK | Main / G-code for Ornamental Turning  </title>
+  <!-- Skin Copyright 2017-2024 Petko Yotov www.pmwiki.org/petko ; Skin License GNU GPLv2+ -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel='stylesheet' href='https://otbok.info/pub/skins/pmwiki-responsive/skin.css' type='text/css' />
+  <!--HTMLHeader--><script src='https://otbok.info/pub/pmwiki-darktoggle.js' 
+      data-config='{"enable":3,"label":"Color theme: ","modes":["Light","Dark","Auto"]}'></script><meta http-equiv='Content-Type' content='text/html; charset=utf-8' /><style type='text/css'><!--
+--></style>  <meta name='robots' content='index,follow' />
+<script type='text/javascript' src='https://otbok.info/pub/pmwiki-utils.js?st=1723542805'
+          data-config='{&quot;sortable&quot;:1,&quot;highlight&quot;:0,&quot;copycode&quot;:&quot;&quot;,&quot;toggle&quot;:0,&quot;localtimes&quot;:0,&quot;rediquiet&quot;:0,&quot;updrop&quot;:false,&quot;pmtoc&quot;:{&quot;Enable&quot;:1,&quot;MaxLevel&quot;:6,&quot;MinNumber&quot;:3,&quot;ParentElement&quot;:&quot;&quot;,&quot;NumberedHeadings&quot;:&quot;&quot;,&quot;EnableBacklinks&quot;:0,&quot;EnableQMarkup&quot;:0,&quot;contents&quot;:&quot;Contents&quot;,&quot;hide&quot;:&quot;hide&quot;,&quot;show&quot;:&quot;show&quot;}}' data-fullname='Main.G-codeForOrnamentalTurning'></script>
+</head>
+<body data-group="Main" data-fullname="Main.G-codeForOrnamentalTurning">
+  <div id="bodywrap">
+    <input id="wikileft-toggle" type="checkbox"/>
+    <label for="wikileft-toggle" id="wikileft-toggle-label"></label>
+
+    <input id="wikihead-search-toggle" type="checkbox"/>
+    <label for="wikihead-search-toggle" id="wikihead-search-toggle-label"></label>
+    <input id="wikicmds-toggle" type="checkbox"/>
+
+
+<!--PageHeaderFmt-->
+    <header id="wikihead">
+      <div id="wikihead-content">
+        <span id="wikilogo"><a href="https://otbok.info/index.php"><img src="https://ornamentalturners.com/wiki/images/OTI_Logo_Sm.png" alt="OTI BoK"/></a></span>
+        <form id="wikihead-searchform" action="https://otbok.info/index.php" method="get">
+          <span class="pmToggleDarkTheme" title="Toggle dark theme"></span>
+          <span class="headnav" id="wikihead-recent-changes-link">
+            <a href="https://otbok.info/index.php?n=Main.RecentChanges" accesskey="c">Recent Changes</a> -
+          </span>
+          <span id="wikihead-searchlink"><a href="https://otbok.info/index.php?n=Site.Search">Search</a>:</span>
+          <input type="hidden" name="n" value="Main.G-codeForOrnamentalTurning" />
+          <input type="hidden" name="action" value="search" />
+          <input id="wikihead-searchquery" type="search" name="q" value="" class="inputbox searchbox" placeholder="Search" />
+          <input id="wikihead-searchsubmitbtn" type="submit" class="inputbutton searchbutton" value="Go" />
+        </form>
+      </div><!--wikiheadcontent-->
+    </header><!--wikihead-->
+<!--/PageHeaderFmt-->
+
+    <div id="wikimid">
+<!--PageLeftFmt-->
+      <nav id="wikisidebar">
+        <div id="wikileft">
+          <div class='PmTOCdiv'></div>
+<div class='vspace'></div><h3><a class='wikilink' href='https://otbok.info/index.php?n=Main.HomePage'>Index</a></h3>
+<p class='vspace'><a class='wikilink' href='https://otbok.info/index.php?n=Main.Template'>Template</a>  
+</p>
+<p class='vspace'  style='text-align: right;'> <span style='font-size: 83%;'><a class='wikilink' href='https://otbok.info/index.php?n=Site.SideBar?action=edit'>edit SideBar</a></span>
+</p>
+
+        </div>
+      </nav>
+<!--/PageLeftFmt-->
+
+      <div id="wikibody">
+        <main>
+<!--PageActionFmt-->
+        <label for="wikicmds-toggle" id="wikicmds-toggle-label"></label>
+        <div id='wikicmds'><ul><li class='browse'>      <a accesskey=''  rel='nofollow'  class='selflink' href='https://otbok.info/index.php?n=Main.G-codeForOrnamentalTurning'>View</a> 
+</li><li class='edit'>      <a accesskey='e'  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.G-codeForOrnamentalTurning?action=edit'>Edit</a>
+</li><li class='diff'>   <a accesskey='h'  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.G-codeForOrnamentalTurning?action=diff'>History</a>
+</li><li class='print'>     <a accesskey=''  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.G-codeForOrnamentalTurning?action=print'>Print</a>
+</li></ul>
+</div>
+<!--/PageActionFmt-->
+<!--PageTitleFmt-->
+          <div id='wikititle'>
+            <div class='pagegroup'><a href='https://otbok.info/index.php?n=Main'>Main</a> /</div>
+            <h1 class='pagetitle'>G-code for Ornamental Turning </h1>
+          </div>
+<!--/PageTitleFmt-->
+
+<!--PageText-->
+<div id='wikitext'>
+<div class='vspace'></div><hr />
+<h1><span  style='color: navy;'> Overview</span></h1>
+<p><strong>G-code</strong> is the language most computer-controlled machines are programmed in.  A G-code program is a list of lines, each telling the machine to move, or to change how it moves.  It is standardised (RS274/NGC, ISO 6983), so the same ideas work on most controllers - <a class='wikilink' href='https://otbok.info/index.php?n=Main.LinuxCNC'>LinuxCNC</a> (and so <a class='wikilink' href='https://otbok.info/index.php?n=Main.Rosetta'>Rosetta</a>), the <a class='wikilink' href='https://otbok.info/index.php?n=Main.LatheEngraver'>LatheEngraver</a>, and many others - though each controller has its own details.
+</p>
+<p class='vspace'>On an ornamental turning machine, the usual axis letters are:
+</p><ul><li><strong>X</strong> - the cross slide:  the cutter moving towards or away from the work's centre (rocking, on a rose engine).
+</li><li><strong>Z</strong> - along the lathe's bed (pumping, on a rose engine).
+</li><li><strong>C</strong> (or A or B) - turning the work, in degrees.
+</li><li><strong>U</strong>, <strong>V</strong>, <strong>W</strong> - extra slides, such as a <a class='wikilink' href='https://otbok.info/index.php?n=Main.CurvilinearSlide'>curvilinear slide</a>.
+</li></ul><p class='vspace'>This page covers a few ideas that matter for ornamental turning in particular.  The controller's own G-code reference covers the rest (see More Information, below).
+</p>
+<p class='vspace'><span  style='display: none;'> ########################################################################</span>
+<span  style='display: none;'> ### Usage Notes</span>
+<span  style='display: none;'> ########################################################################</span>
+</p>
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<p><a id='UsageNotes'></a>
+</p><h1><span  style='color: navy;'> Usage Notes</span></h1>
+<table border='0' width='100%' ><tr><td width='40%'  valign='top'>
+<hr />
+</td><td  valign='top'>
+<p>&nbsp;
+</p></td></tr></table>
+<p><a id='StartRadius'></a>
+</p><h2><span  style='color: navy;'> Working from Where the Cutter Starts</span></h2>
+<p>On a <a class='wikilink' href='https://otbok.info/index.php?n=Main.RoseEngineLathe'>rose engine</a>, the turner sets the cutter against the work by eye.  A G-code program for ornamental work is usually written the same way:  it moves the cutter <strong>from wherever it is</strong>, not to fixed positions.  There are two ways to do this:
+</p><ul><li><strong>Relative moves</strong> (G91):  every move is a distance from the last position.
+</li><li><strong>Reading the start position</strong> at the beginning of the program, and adding the pattern's moves to it.  (In LinuxCNC, the current position of each axis is in parameters #5420 to #5428.)
+</li></ul><p class='vspace'>Either way, the program does not need to know where the work's centre is - but <strong>the pattern's size and shape still depend on where the cutter starts</strong>.  A rosette's or geometric chuck's pattern is worked out for one radius:  started further out, a pattern cut by rocking comes out rounder;  further in, it comes out sharper, or even turns inside out (see <a class='wikilink' href='https://otbok.info/index.php?n=Main.Rosette#DeLaCondamine'>the de la Condamine effect</a>).
+</p>
+<p class='vspace'>So the cutter has to be started at the right distance from the axis the work turns on.  That distance is hard to measure:  the axis is inside the spindle, and on some machines the headstock itself moves.
+</p>
+<div class='vspace'></div><h3><span  style='color: navy;'> The check circle</span></h3>
+<p>A simple program finds it.  Turn the work one full turn with every slide standing still:  the cutter draws a circle round the work's axis, and its <strong>diameter is twice the cutter's distance from the axis</strong>.
+</p>
+<div class='vspace'></div>
+<table border='0' style='margin-left: 30px;' ><tr><td bgcolor='fff2cc' style='font-family: Courier; padding-left: 10px; padding-right: 10px;'  valign='top'>
+<pre class='escaped'>
+(Check circle: one turn of C, nothing else moving)
+G20            (inches - G21 for mm)
+G91            (relative moves)
+G94 G1 C360 F720   (one turn, at 720 degrees a minute = 2 rpm)
+G90            (back to absolute moves)
+M2
+</pre>
+</td></tr></table>
+<div class='vspace'></div><ol><li>Set the cutter lightly against the work where the pattern will start, and run the check circle.
+</li><li>Measure the circle's diameter.
+</li><li>If it is smaller than it should be, move the cross slide out by half the difference;  if larger, move it in.  For example, if a circle that should be 3" across comes out 2 1/8", move out by 7/16".
+</li><li>Run it again, until the circle is the right size.
+</li><li>Without moving the cross slide, run the pattern.
+</li></ol><p class='vspace'>On a <a class='wikilink' href='https://otbok.info/index.php?n=Main.PaperChuck'>paper chuck</a> the circle does no harm;  on finished work, set the radius on a scrap piece first.
+</p>
+<div class='vspace'></div>
+<table border='0' width='100%' ><tr><td width='40%'  valign='top'>
+<hr />
+</td><td  valign='top'>
+<p>&nbsp;
+</p></td></tr></table>
+<p><a id='Curves'></a>
+</p><h2><span  style='color: navy;'> Cutting Curves:  Many Short Straight Moves</span></h2>
+<p>A controller moves in straight lines (G1) and arcs of circles (G2, G3).  A rosette or geometric chuck pattern is neither, so it is cut as many short straight moves, each turning the work a little while the slides move a little.
+</p>
+<p class='vspace'>Each straight move cuts slightly inside the true curve.  The gap in the middle of a move is about
+</p>
+<div class='vspace'></div><div class='indent'>gap = (length of move)<sup>2</sup> &divide; (8 &times; radius of the curve)
+</div><p class='vspace'>So, to stay within 0.0005" on a curve of 1" radius, each move can be about 0.063" long - about 3.6&deg; of a turn, or 100 moves a turn.  Tight curves and sharp points need shorter moves;  gentle curves can take longer ones.  Too few moves leaves flats;  too many makes a long program, and can make the machine slow down between moves.
+</p>
+<div class='vspace'></div>
+<table border='0' width='100%' ><tr><td width='40%'  valign='top'>
+<hr />
+</td><td  valign='top'>
+<p>&nbsp;
+</p></td></tr></table>
+<p><a id='InverseTime'></a>
+</p><h2><span  style='color: navy;'> Setting the Speed:  Inverse Time Feed (G93)</span></h2>
+<p>In ordinary G-code (G94), the feed rate F is a speed:  inches or mm a minute along the slides, or degrees a minute when only a rotary axis moves.  When a move turns the work <strong>and</strong> moves a slide, controllers differ in how they read F, and none of them gives the speed at which the cutter actually crosses the work's surface - which depends on how far from the centre the cutter is.
+</p>
+<p class='vspace'><strong>Inverse time feed</strong> (G93) solves this.  In G93, F on each line says how long that move takes:  <strong>F = 1 &divide; the move's time in minutes</strong>.  So F 1200 means the move takes 1/1200 of a minute (0.05 seconds), whatever the axes involved.  The program can then work out each move's time from the speed it wants along the pattern:
+</p>
+<div class='vspace'></div><div class='indent'>time = length of the move along the pattern &divide; cutting speed
+</div><div class='vspace'></div>
+<table border='0' style='margin-left: 30px;' ><tr><td bgcolor='fff2cc' style='font-family: Courier; padding-left: 10px; padding-right: 10px;'  valign='top'>
+<pre class='escaped'>
+G91 G93        (relative moves, inverse time feed)
+G1 X-0.0042 C3.0 F1500   (this move takes 1/1500 minute = 0.04 s)
+G1 X-0.0039 C3.0 F1600
+G1 X-0.0035 C3.0 F1700
+G94 G90        (back to units per minute, absolute moves)
+</pre>
+</td></tr></table>
+<p class='vspace'>Things to know:
+</p><ul><li>In G93, <strong>every</strong> move line must have its own F - LinuxCNC, for one, stops with an error if it is missing.
+</li><li>Put the controller back to G94 at the end, or the next program's moves may be read wrongly.
+</li><li>Near the work's centre, the work has to turn fast to keep the same cutting speed:  at 0.05" from the centre, 0.5" a second needs nearly 100 rpm.  Where the machine can't turn that fast, the controller slows the move down, so the program takes longer.
+</li></ul><div class='vspace'></div>
+<table border='0' width='100%' ><tr><td width='40%'  valign='top'>
+<hr />
+</td><td  valign='top'>
+<p>&nbsp;
+</p></td></tr></table>
+<h2><span  style='color: navy;'> Other Things to Watch</span></h2>
+<ul><li><strong>Diameter mode.</strong>  A controller set up as a lathe may read X as a diameter (in LinuxCNC, G7), so every X move is halved.  A program cutting a pattern on the face usually wants radius mode (G8).
+</li><li><strong>Test first.</strong>  Run a new program in the air, or on a <a class='wikilink' href='https://otbok.info/index.php?n=Main.PaperChuck'>paper chuck</a>, before cutting work.  Start with a small amplitude or size and check the moves are the size you expect.
+</li><li><strong>Keep the settings in the program.</strong>  A comment line at the top with the pattern's settings (rosette, lobes, amplitude, stages, start radius...) means the program can be understood, and cut again, later.
+</li></ul><p class='vspace'><span  style='display: none;'> ########################################################################</span>
+<span  style='display: none;'> ### More Information</span>
+<span  style='display: none;'> ########################################################################</span>
+</p>
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> More Information</span></h1>
+<div  style='display: none;' > 
+<h3><ins>Published Articles</ins></h3>
+</div>
+<div class='vspace'></div><div  style='display: none;' > 
+<h3><ins>Books and Papers</ins></h3>
+</div>
+<div class='vspace'></div><h3><ins>Web Sites</ins></h3>
+<ul><li>LinuxCNC's <a class='urllink' href='https://linuxcnc.org/docs/html/gcode.html' rel='nofollow'>G-code quick reference</a>, and its <a class='urllink' href='https://linuxcnc.org/docs/html/gcode/g-code.html#gcode:g93-g94-g95' rel='nofollow'>G93 / G94 / G95 feed rate modes</a>
+</li><li>More information is available on Wikipedia at <a class='urllink' href='https://en.wikipedia.org/wiki/G-code' rel='nofollow'>G-code</a>.
+</li><li>The <a class='urllink' href='https://rosetta.colvintools.com/Gcode/' rel='nofollow'>Rosetta G-code library</a> - G-code programs shared by ornamental turners
+</li></ul><div class='vspace'></div><div  style='display: none;' > 
+<h3><ins>Presentations</ins></h3>
+</div>
+<div class='vspace'></div><div  style='display: none;' > 
+<h3><ins>Other</ins></h3>
+</div>
+<div class='vspace'></div><div  style='display: none;' >  ##########  Standard Footer for all pages ########## 
+</div>
+<table border='1' width='100%' bgcolor='LightGray' ><tr><td width='100%'  valign='top'>
+<p  style='text-align: center;'> <a class='wikilink' href='https://otbok.info/index.php?n=Main.AboutThisSite'>About this Site</a>
+</p>
+<p class='vspace'><span style='font-size: 83%;'><strong>Disclaimer</strong>: eMail comments to me at <a class='urllink' href='mailto:OTBookOfKnowledge@Gmail.com' rel='nofollow'>OTBookOfKnowledge @ Gmail.com</a>. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.</span>
+</p></td></tr></table>
+</div>
+
+        </main>
+
+      </div><!--wikibody-->
+
+    </div><!--wikimid-->
+
+
+<!--PageFooterFmt-->
+    <footer id='wikifoot'>
+      <div id="wikifoot-links" class="footnav">
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.G-codeForOrnamentalTurning?action=edit">Edit</a> -
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.G-codeForOrnamentalTurning?action=diff">History</a> -
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.G-codeForOrnamentalTurning?action=print" target="_blank">Print</a> -
+        <a href="https://otbok.info/index.php?n=Main.RecentChanges">Recent Changes</a> -
+        <a href="https://otbok.info/index.php?n=Site.Search">Search</a>
+      </div>
+      <div id="wikifoot-lastmod" class="lastmod">Page last modified on November 18, 2026, at 03:12 pm</div>
+    </footer>
+<!--/PageFooterFmt-->
+    <div id="wikioverlay"></div>
+  </div><!--bodywrap-->
+
+  <script type='text/javascript' src='https://otbok.info/pub/skins/pmwiki-responsive/skin.js' async></script>
+
+<!--HTMLFooter-->
+
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl506289'},{'dcenter':'p3'},{'cp_id':'2513361'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+

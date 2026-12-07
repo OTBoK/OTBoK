@@ -1,0 +1,189 @@
+(:title Drill Spindle :)
+
+----
+! %navy% Overview
+(:table border=0 width=300px align="right" :)
+(:cellnr width=100%:)
+%cframe width=300px% https://OrnamentalTurners.com/wiki/images/DrillSpindle.jpg | '''Drill Spindle'''
+%cframe width=300px% https://OrnamentalTurners.com/wiki/images/DirectDriveDrillSpindle.jpg | '''Drill Spindle with an Integrated drive motor'''
+(:tableend:)
+The Drill Spindle (also called a drilling frame by many) is similar to a drill in the way it works. For use, it is held in a quick change tool post (QCTP), and the QCTP is bolted to a cross slide.
+
+%lframe width=100px% https://OrnamentalTurners.com/wiki/images/Collet.png | '''Collet'''
+
+Drilling bits take various shapes, and some examples from Holtzapffel's Turning and Mechanical Manipulation, vol. 5 are shown to the left.  New drilling bits, made with carbide cutting surfaces, are available from Chris Ploof at Ornamental Tools and a few other places.
+
+The newer style drilling bits are typically held in a collet (one is shown in the picture to the left), but Jacobs drill chucks have also been used.  This collet is held in a collet holder.  The drill spindle shown to the right has such a collet holder which spins freely in bearings in the tool.
+
+It is also common to use milling bits in a drill spindle. When using such milling bits, 2-flute bits are recommended as they are better for evacuating chips when milling wood.
+
+(:table border=0 width=300px align="left" :)
+(:cellnr width=100%:)
+>>comment<<
+%cframe width=300px% https://OrnamentalTurners.com/wiki/images/DrillingBits.png | '''Vintage drilling bits'''
+>><<
+%cframe width=300px% https://OrnamentalTurners.com/wiki/images/DrillingBitsChrisPloof.png | '''Newer drilling bits'''\\
+Image courtesy [[https://www.ornamentaltools.com | Ornamental Tools]]
+(:tableend:)
+Whether a drilling bit or a milling bit is used, that bit (AKA, a cutter) is traditionally rotated in the drilling spindle using an overhead drive. Direct drive approaches can also used but they are more rare. (An example of a direct drive approach is shown above on the right.)
+
+As with cutting frames, drill spindles can be purchased from a number of vendors, or you can make your own.
+
+
+%comment% ########################################################################
+%comment% ### Additional pictures of this device
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+
+https://OrnamentalTurners.com/wiki/images/BeltWelder.jpg
+>><<
+
+%comment% ########################################################################
+%comment% ### Examples of work produced with this device
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+%comment% ########################################################################
+%comment% ### Examples of this device in use
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+>><<
+
+%comment% ########################################################################
+%comment% ### Usage Notes
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+>><<
+
+%comment% ########################################################################
+%comment% ### How it works
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+>><<
+
+%comment% ########################################################################
+%comment% ### Notes on making one
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+
+Cutting Frames are not hard to make if you have a metal lathe (or access to one). A milling machine is also useful, but not required.
+
+If you wish to make your own Drill Spindle, [[http://billooms.com/resourceOT.html | Bill Ooms]] has provided great directions.  This design uses an ER style collet holder.  This design works quite well, and an ER-16 can be used to hold up to a bit with a '^3^'/'_8_'" shank.
+
+'''{+Key Note+}:''' Drill Spindles are like cutting frames in that they are where the quality of ornamental cutting comes to life. If there is vibration in the drill spindle it will be transmitted to the cuts, and the quality of the work will be poor.
+
+When you are using the ornamental lathe, listen for noise in the drill spindle. The drill spindle should have a whir like a finely tuned machine, and the noise level should be low. If there is vibration, the noise level will be higher. Sometimes much higher. And the tone of the noise will be higher:L It won't sound or run like a finely tuned machine.
+
+!! %navy% 3D-Printable Drill Spindle
+Ed French developed a drill spindle which can be mostly 3D-printed.  The files needed are on his \
+%newwin% [[https://github.com/elfren/RoseEngine_CuttingFrames/tree/master/3d_Printed_Frames | GitHub]] page.
+
+%comment% ########################################################################
+%comment% ### Sources for buying one
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Sources for buying one
+
+* [[https://lindowmachineworks.com/lindow-rose-engine-menu/lindow-rose-engine-accessories/ | Lindow Machine Works]]
+
+
+%comment% ########################################################################
+%comment% ### Sources for buying cutters for one
+%comment% ########################################################################
+[[#cutters]]
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Sources for buying cutters for one
+
+* [[https://www.ornamentaltools.com/ | Ornamental Tools]] from [[https://chrisploof.com/ | Chris Ploof Designs]]
+* [[https://www.facebook.com/cuttingtools | Jon Spencer]].  You can contact him at [[mailto:jspencer.co@gmail.com | jspencer.co@gmail.com]].
+
+
+%comment% ########################################################################
+%comment% ### Specifications and Replacement Parts for Commonly Available Drill Spindles
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Specifications and Replacement Parts for Commonly Available Drill Spindles
+
+(:table border=0 width=100%:)
+>>comment<<    
+                     ******** Jack Zimmel's Drill Spindle ********
+>><<
+(:cellnr colspan=999:)
+!!! %navy% '''Jack Zimmel's Drill Spindle'''
+(:cellnr width=40px :)
+&nbsp;
+(:cell width=200px :)
+'''Bearings'''
+(:cell :)
+6001-RZ - Sealed ball bearing: 12mm ID, 28mm OD, 8mm thick
+(:tableend:)
+
+%comment% ########################################################################
+%comment% ### More Information
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+!!! {+Published Articles+}
+
+* '''Precision Drill Frame Construction''' by Bill Ooms. [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 22, No. 2 - November, 2015, pg. 18
+
+* '''Spencer Drills and Cutters''' by (unknown).
+** [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 24, No. 1 - Spring, 2017, pg. 25 
+** [[https://lindowmachineworksdotcom.files.wordpress.com/2016/07/lindow-white-rose-engine-news-v7n1.pdf | Rose Engine News]], Volume 7, No. 1, Spring-Summer, 2017, pg, 12.
+
+!!! {+Books and Papers+}
+
+* [[https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false  | Eccentric Turning]], by an Amateur (actually, Nathaniel Brown Engleheart)
+
+!!! {+Web Sites+}
+* [[https://www.billooms.com/resourceOT.html | Bill Ooms&rsquo; Resources -- Ornamental Turning Chucks & Cutting Frames]].  This web page has many resources for making your own drill spindle.
+
+>>comment<<
+!!! {+Presentations+}
+>><<
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

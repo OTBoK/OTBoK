@@ -1,0 +1,35 @@
+---
+title: Page not found
+permalink: /404.html
+---
+{% comment %}
+  Old wiki addresses looked like  index.php?n=Main.CuttingFrame  (or pmwiki.php?n=...).
+  GitHub Pages cannot redirect those itself, so they land here and this script sends
+  the visitor to the page's new address.
+{% endcomment %}
+<p id="notfound">Sorry, that page could not be found. Try the <a href="{{ '/' | relative_url }}">A–Z index</a>.</p>
+
+<script>
+(function () {
+  var pages = {
+    {%- for p in site.pages -%}{%- if p.pmwiki -%}
+    {{ p.pmwiki | downcase | jsonify }}: {{ p.url | relative_url | jsonify }},
+    {%- endif -%}{%- endfor -%}
+  };
+  var params = new URLSearchParams(window.location.search);
+  var n = params.get("n") || params.get("pagename");
+  if (!n) {
+    // Also handle index.php/Main/CuttingFrame style addresses.
+    var m = window.location.pathname.match(/(?:index|pmwiki)\.php\/(.+)$/i);
+    if (m) n = m[1];
+  }
+  if (!n) return;
+  n = n.replace(/\//g, ".").toLowerCase();
+  if (n.indexOf(".") === -1) n = "main." + n;
+  var dest = pages[n];
+  if (dest) {
+    document.getElementById("notfound").textContent = "This page has moved. Taking you there…";
+    window.location.replace(dest + window.location.hash);
+  }
+})();
+</script>

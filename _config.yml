@@ -1,0 +1,29 @@
+title: Ornamental Turning Book of Knowledge
+short_title: OTBoK
+description: >-
+  A shared body of knowledge about ornamental turning: rose engines,
+  ornamental turning lathes, cutting frames, chucks, techniques and history.
+url: "https://otbok.info"
+baseurl: ""
+lang: en
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+
+permalink: pretty
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - tools/
+  - source/

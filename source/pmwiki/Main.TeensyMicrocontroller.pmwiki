@@ -1,0 +1,95 @@
+(:title Teensy Microcontroller :)
+
+----
+! %navy% Overview
+
+%rframe width=500px% [[https://OrnamentalTurners.com/wiki/images/teensy35_pins.png | https://OrnamentalTurners.com/wiki/images/teensy35_pins.png]] | '''Teensy 3.5 Microcontroller'''
+
+
+As more automation gets integrated into ornamental turning, it is being delivered by microcontrollers like the Teensy from [[https://www.pjrc.com/teensy/ | PJRC]].
+
+The Teensy grew from the work done by Italian professors to help students get better at developing control systems. They called this prototyping system the [[https://en.wikipedia.org/wiki/Arduino | Arduino]], and it has been greatly adopted by the maker community.
+
+{+'''Fear not though+}:''' the programming efforts for this are being led by an awesome set of programmers who are posting their efforts on [[https://github.com/ | GitHub]] in the [[https://github.com/elfren/RoseEngine_SpindleAndAxis | RoseEngine_SpindleAndAxis]] project.
+
+'''Fun Fact:''' The name ''''Arduino'''' comes from a bar in Ivrea, Italy, where some of the founders of the project used to meet.
+
+>>comment<<
+(:table border=0 width=100% bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+
+https://OrnamentalTurners.com/wiki/images/BeltWelder.jpg
+>><<
+
+>>comment<<
+(:table border=0 width=100% bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+>>comment<<
+(:table border=0 width=100% bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+>><<
+
+>>comment<<
+(:table border=0 width=100% bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+>><<
+
+>>comment<<
+(:table border=0 width=100% bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+>><<
+
+>>comment<<
+(:table border=0 width=100% bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+>><<
+
+>>comment<<
+(:table border=0 width=100% bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+!!! {+Published Articles+}
+
+* '''Amplitude Adjuster for an MDF Rose Engine''' by Rich Colvin. [[<<]] [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 23
+
+>>comment<<
+!!! {+Books+}
+>><<
+
+>>comment<<
+!!! {+Web Sites+}
+>><<
+
+>>comment<<
+!!! {+Presentations+}
+>><<
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

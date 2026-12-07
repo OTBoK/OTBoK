@@ -1,0 +1,424 @@
+(:title Rosettes :)
+
+----
+! %navy% Overview
+(:table border=0 width=400px align="right":)
+(:cellnr width=100%:)
+%cframe width=400px% https://OrnamentalTurners.com/wiki/images/Rocking.png
+%cframe width=400px% https://OrnamentalTurners.com/wiki/images/Pumping.png
+(:tableend:)
+Rosettes are cams, and they are used to produce the rocking or pumping actions needed on rose engine lathes. The rosette is truly what makes the magic happen.
+
+Typically, rosettes with the patterns on the edge (like those shown below on the left) are used to produce rocking action, and rosettes with the patterns on the face (side) are used for pumping action.
+
+It is now common to see rosettes which have phasing holes pre-drilled in them, removing the need for a [[crossing wheel]]. The advantage noted for using the phrasing holes in the rosette is that it takes a lot of the math out of the process as you don't have to calculate how much to move the crossing wheel to achieve the phasing you want.
+
+Additionally, you are provided phasing outcomes which would be difficult to do otherwise (i.e., phasing a 7-lobed rosetted by half a lobe is difficult when 25.7° of rotation is needed.
+
+Lastly, each rosette can be phased relative to another rosette, not just the object.
+
+%lframe width=250px% https://OrnamentalTurners.com/wiki/images/Rosette.jpeg | '''Rosette with Phasing Holes'''\\
+''Image courtesy\\
+[[http://ornamentalroseengine.com | OrnamentalRoseEngine.com]]''
+
+This opens up a whole new set of artistic options for the ornamental turner, AND will give more abilities to stay out of your spouse's way when you retire!
+
+This is the approach that Jon Magill has purposefully taken with the design of the MDF Rose Engine.
+
+Note: an [[indexing wheel]] could also be used to phase the rosettes, and that is how I made my first rose engine lathe. But an indexing wheel this small usually only has 5° increments, and that is cumbersome for rosettes with lobes that are not increments of 5°. And even when the increments are divisible by 5, the actual use of this approach is tedious and mistakes are easy to make ("Did I advance it 4 holes or 5?"). This is why machinists typically use an indexing wheel with stops so that each advance is equal.
+
+%comment% ########################################################################
+%comment% ### Additional pictures of this device
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+
+%cframe width=600px% https://OrnamentalTurners.com/wiki/images/Rosettes.jpg | '''Set of 12 Rosettes'''\\
+''Image courtesy [[http://www.mandalaroseworks.com | Mandala Rose Works]]''
+
+%comment% ########################################################################
+%comment% ### Examples of work produced with this device
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+%comment% ########################################################################
+%comment% ### Examples of this device in use
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+
+* In this [[https://youtu.be/yozUFYYzd98 | YouTube Video]], Wes Pilley describes how he turns the petals on a Tudor rose on his Lindow rose engine lathe.
+
+* This [[https://youtu.be/JqcqKniUQCw | YouTube Video]] shows the beauty of rosettes in motion.
+
+* This [[https://youtu.be/M6mte7EpRo8 | YouTube Video]] shows a horizontal cutting frame cutting on the far side of the rosette (around 5:33 into the video).  At the end, you can see the clover leaf design produced.
+
+* Al Collins is one of the current day masters on the rose engine lathe, and this [[https://youtu.be/VrFlEp6qyZM | YouTube Video]] of his machine, showing rose engine turning with a ridiculously complicated, 3D rosette!  I am pretty sure there are less than 10 people in the world who can make something like this, and only a handful more who know how to use it.
+
+%comment% ########################################################################
+%comment% ### Usage Notes
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+
+One of the really cool things about rosettes is that the piece can be made very differently using the various options with the given rosette on the rose engine lathe. For example:
+
+# %item value=1% Positioning the cutting frame so that it cuts on the near side of the piece makes the typically expected design.
+
+# %item value=2% Positioning the cutting frame so that it cuts on the far side of the piece makes an inverse of the rosette.
+
+# %item value=3% The shape of the rubber can change the shape of the piece made. Eddie Bell gave a presentation about this the 2018 Ornamental Turners International Symposium, and you can watch that video on the rubbers page in this dictionary.
+
+%rframe width=250px% https://OrnamentalTurners.com/wiki/images/Rosette%20Paper%20Chuck%20-%20Lotus-8%20Near%20Side.png | '''Lotus 8 Rosette'''
+
+# %item value=4% Moving the cutter towards the center, or away from it, certainly changes what happens with the resultant shape. A rosette is designed for a certain size diameter, and cutting at a different one will make the shape change.
+
+-> This is very evident with the plain-sided rosettes, which get rounded when the cut radius is larger than designed, and collapse in the middle when smaller. The picture to the right was produced using a [[paper chuck]] and shows a Lotus 8 rosette at various distances from center. It also shows how the design is "stretched out" as the distance increases from the center.
+
+-> If that is not what the artist wishes to do, an [[amplitude adjuster]] can be used to compensate for this.  (See [[#DeLaCondamine | The de la Condamine Effect]], below.)
+
+# %item value=5%  [[Fading]] can also be employed to produce shape changes. (That page in this site has a video outlining how it works.)
+
+# %item value=6% Using two rosettes (with separate rubbers for each) can produce some shapes which are really amazing. The pictures below show paper chuck drawings for two rosettes (a P-4 and an A-24) and a piece which was made using these together. The A24 rosette paper chuck drawing is from Holtzapffel's booklet, The Rose Cutting Frame, where the colors are reversed from what I've produced.
+
+(:table border=0 width=100%:)
+(:cellnr width=250px valign="middle":)
+%cframe width=250px% https://OrnamentalTurners.com/wiki/images/Rosette%20Paper%20Chuck%20-%20Plain-4%20Near%20Side.png | '''Plain 4 Rosette'''
+(:cell width=5px valign="middle":)
+[++'''+'''++]
+(:cell width=250px valign="middle":)
+%cframe width=250px% https://OrnamentalTurners.com/wiki/images/Rosette%20Paper%20Chuck%20-%20Holtzapffel%20Rosette%20A24.png | '''A-24 Rosette'''
+(:cell width=5px valign="middle":)
+[++'''='''++]
+(:cell width=250px valign="middle":)
+%cframe width=250px% https://OrnamentalTurners.com/wiki/images/DoubleRubber.jpg
+(:tableend:)
+
+%comment% ##########################
+%comment% ### The de la Condamine Effect
+%comment% ##########################
+(:table border=0 width=100%:)
+(:cellnr width=40%:)
+----
+(:cell:)
+&nbsp;
+(:tableend:)
+[[#DeLaCondamine]]
+!! %navy% The de la Condamine Effect
+The cutter does not copy the rosette's shape.  It copies the rosette's '''amplitude''' - how far the rubber moves in and out - at whatever radius it is cutting.  The same in-and-out movement is a larger part of a small circle than of a large one, so '''the same rosette cuts a different shape at a different radius'''.  Charles Marie de la Condamine described this in his papers to the French Royal Academy of Sciences in the 1700s (see Books and Papers, below), and Holtzapffel's guide to the rosette cutting frame discusses it (pages 20-21).
+
+* '''Closer to the centre''', the pattern is exaggerated:  points get sharper, hollows get deeper, and straight sides fall inwards.
+* '''Further out''', the pattern softens:  points get rounder, sides bulge, and the cut comes closer to a circle.
+
+'''Straight sides happen at only one radius.'''  A rosette with ''n'' sides cuts straight sides only where its amplitude is
+
+-> amplitude = outside radius &times; (1 - cos(180&deg; &divide; ''n''))
+
+which is about 0.29 &times; the radius for 4 sides, 0.13 &times; for 6, and 0.08 &times; for 8.  For example, a 6-sided rosette with 0.15" amplitude cuts straight sides at about 1.1" radius;  closer in, the sides are hollow, and further out they bulge.  The Lotus 8 picture above shows the same thing.
+
+Two examples, drawn on a [[paper chuck]] at about 1.1" radius:
+* A Holtzapffel K-6 (a six-sided polygon with waves along each side) came out as a flat hexagon at 0.25" amplitude, and with its sides bulged until it was nearly round at 0.1".  The guide's drawing looks like something between the two.
+* A heart (F-1) cut further in comes out fatter, and further out slimmer - from the same rosette.
+
+To keep a shape the same at a different radius, change the amplitude with the radius - which is what an [[amplitude adjuster]] does.  Or choose the radius to suit the rosette:  a rosette is designed for a certain radius, and cuts its intended shape there.
+
+%comment% ##########################
+%comment% ### Rosettes to Start With
+%comment% ##########################
+(:table border=0 width=100%:)
+(:cellnr width=40%:)
+----
+(:cell:)
+&nbsp;
+(:tableend:)
+!! %navy% Rosettes to Start With
+Not all rosette manufacturers follow the Holtzapffel scheme in labelling what they make, but they follow a similar scheme. And, there have been rosette shapes made since that time that follow their own naming convention.
+
+My recommendation is to start with one of each of these rosettes,
+
+* Holtzapffel A series : sine wave, maybe a A-24
+* Plain polygon rosettes, maybe a 4-sided one (often sold as a P-4 - not the same as the Holtzapffel P, which is groups of waves; see below)
+
+and then move on to more complicated ones as you grow your skills and your understanding of where you want to go with the craft.
+
+%comment% ##########################
+%comment% ### Holtzapffel Rosette Letters
+%comment% ##########################
+(:table border=0 width=100%:)
+(:cellnr width=40%:)
+----
+(:cell:)
+&nbsp;
+(:tableend:)
+[[#Holtzapffel]]
+!! %navy% Holtzapffel Rosette Letters
+Holtzapffel & Co. named each rosette with a letter for its pattern and a number.  Their guide, ''Patterns of Rosettes for the Holtzapffel Rosette Cutting Frame'' (late 1800s), shows the pattern each one cuts.
+
+'''What the number counts:'''  for most letters, the number is the count of the '''small waves around the edge''' - not the larger groups they are arranged in.  So J-24 is 24 small waves on 4 arcs of 6, and N-15 is 15 scallops on 3 lobes of 5.  Patterns made of groups therefore only come in whole groups:  J-24, J-30, J-36.  F (numbered by its groups) and K (by its sides) are the exceptions.
+
+(:table border=1 cellpadding=5 style="border-collapse: collapse;":)
+(:cellnr bgcolor=Navy:) %white% '''Letter'''
+(:cell bgcolor=Navy:) %white% '''Pattern'''
+(:cell bgcolor=Navy:) %white% '''Sizes in the guide'''
+(:cellnr align=center:) '''A'''
+(:cell:) Smooth waves - a sine wave
+(:cell:) A-12, A-24 (pictured on this page)
+(:cellnr align=center:) '''C'''
+(:cell:) Sharp points with hollow sides - D turned over
+(:cell:) pages 6-7
+(:cellnr align=center:) '''D'''
+(:cell:) Round petals meeting in sharp inward points
+(:cell:) D-6 to D-36, pages 7-8
+(:cellnr align=center:) '''F'''
+(:cell:) Groups of three smooth waves, the middle one notched at its top, like a Cupid's bow.  Numbered by its groups:  F-3 is 3 groups.  F-1 is a single heart.
+(:cell:) F-3 to F-8, page 9
+(:cellnr align=center:) '''J'''
+(:cell:) Shallow round arcs, with 6 small waves on each
+(:cell:) J-24 (4 arcs) to J-36 (6 arcs), pages 11-12
+(:cellnr align=center:) '''K'''
+(:cell:) A polygon with round waves along each side (about 5 a side, a dip in the middle).  Numbered by its sides.
+(:cell:) K-3, K-4, K-6, page 11
+(:cellnr align=center:) '''M'''
+(:cell:) Three long, deep, round lobes, each carrying 8 small scallops
+(:cell:) M-24, page 12
+(:cellnr align=center:) '''N'''
+(:cell:) Broad round lobes of 5 scallops each
+(:cell:) N-15 (3 lobes), N-20 (4 lobes), page 12
+(:cellnr align=center:) '''O'''
+(:cell:) Broad arcs of 6 round scallops with sharp points between them, the scallops largest in the middle of each arc
+(:cell:) O-12 (2 arcs) to O-24, page 13
+(:cellnr align=center:) '''P'''
+(:cell:) Like O, but smooth waves
+(:cell:) P-12 to P-36, page 13
+(:cellnr align=center:) '''Q'''
+(:cell:) Shallow arcs, each carrying 4 round scallops
+(:cell:) Q-16 (4 arcs) to Q-32, page 14
+(:cellnr align=center:) '''S'''
+(:cell:) One heart round the whole turn, its edge made of small scallops
+(:cell:) S-32, page 14
+(:tableend:)
+
+The descriptions are read from the guide's drawings.  The guide also has B, E, G, H, I, L and R, not described here yet.  Other makers use their own names, and not all of them follow Holtzapffel's letters.
+
+%comment% ##########################
+%comment% ### Usage Hint
+%comment% ##########################
+(:table border=0 width=100%:)
+(:cellnr width=40%:)
+----
+(:cell:)
+&nbsp;
+(:tableend:)
+!! %navy% Usage Hint
+%rframe width=250px% https://OrnamentalTurners.com/wiki/images/PhasingIndicator.png
+John Calver sent an idea in to the [[https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n1.pdf | Rose Engine News]] (Volume 4, No. 1 - Spring-Summer, 2013, pg, 19):
+
+-> ''I have had a little trouble at times deciding if I should phase the crossing wheel to the left or right. When I guilloché pen barrels, I phase up 6 rotations and then down 6 positions, I have found that if my mind wanders for a moment in ticking off my position on my list, indexing and then phasing, I have made an error in phasing direction. My little arrow rotates in the lower dowel and "points the way" to phase. I find that I am more efficient and accurate with this little jig.''
+
+%comment% ########################################################################
+%comment% ### How it works
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+>><<
+
+%comment% ########################################################################
+%comment% ### Notes on making rosettes
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making rosettes
+
+Ornamental turners can make their own rosettes; however that requires :
+
+# Strong knowledge of how to make rosettes which achieve the desired result. Some recommendations for learning more are:
+** Charles Marie de la Condamine's papers presented to the Royal Academy of Sciences (in French, by the way)
+*** Paul L. Ferraglio's translations of M. de la Condamine's papers (1975)
+** Books by Louis-Eloi Bergeron (1796 -- also in French)
+***  Norman Tweedle's translation of Bergeron's book (1950)
+*** Martin Matthews' translation of Bergeron's book (1984)
+*** Jeremy Soulsby's translation of Bergeron's book (2010 - available from the Society of Ornamental Turners)
+** Society of Ornamental Turners' Bulletins #46 and #52
+
+# Software to design the rosette
+
+# CNC-driven milling machine to cut the rosette
+
+This [[https://youtu.be/TsBm2KsV0aI | YouTube video]] is about the history, design, and production of rosettes. It was given by Jon Magill at the 2018 Ornamental Turners International Symposium. As you will probably note, this is not for the faint of heart. He lost me when he discussed Rectangular Lissajous Curves.
+
+It is cheaper (and a whole lot faster) to buy pre-made rosettes than to learn how to design a rosette, and acquire a CNC milling machine. But, if you are seeking a reason to buy (and learn to use) a CNC milling machine, this is as good a reason as any. And, you can make rosettes that are very special-purpose in nature (Jon Magill designed a rosette which produces shamrocks -- very cool!).
+
+I purchased acrylic rosettes from Mandala Rose Works (for the rose engine lathe I made from a Delta Midi lathe).
+
+HDPE rosettes are commonly used on the MDF Rose Engine Lathe, thought various other plastics, including Corian, are also used. Of course, the ornamental turner could always go old school and buy brass rosettes.
+
+%comment% ##########################
+%comment% ### Rosettes from Other Rosetttes
+%comment% ##########################
+(:table border=0 width=100%:)
+(:cellnr width=40%:)
+----
+(:cell:)
+&nbsp;
+(:tableend:)
+!! %navy% Making Rosettes from Other Rosettes
+(:table border=0 align="right":)
+(:cellnr width=100px valign="middle":)
+%width=100px% https://OrnamentalTurners.com/wiki/images/Rosette-Blue.png
+(:cell width=5px valign="middle":)
+[++'''+'''++]
+(:cell width=100px valign="middle":)
+%width=100px% https://OrnamentalTurners.com/wiki/images/Rosette-Yellow.png
+(:cell width=5px valign="middle":)
+[++'''='''++]
+(:cell width=100px valign="middle":)
+%width=100px% https://OrnamentalTurners.com/wiki/images/Rosette-Green.png
+(:tableend:)
+It is common for a rose engine user to make a new rosette on their rose engine lathe, using two other rosettes as the basis for that design. This new rosette then becomes the combination of the other two. An example is to the right.
+
+%comment% ##########################
+%comment% ### 3D Printing Rosettes
+%comment% ##########################
+(:table border=0 width=100%:)
+(:cellnr width=40%:)
+----
+(:cell:)
+&nbsp;
+(:tableend:)
+!! %navy% 3D Printing Rosettes
+
+Ian Lane published an article titled, "''Rosette Design and Fabrication''" in the [[https://the-sot.org | The Society of Ornamental Turners']] Bulletin #145, Spring 2022. That article outlines his use of [[https://openscad.org | OpenSCAD]] to design a rosette for 3D printing.
+
+Colin Spencer published an update to Ian's article titled "''Rosette Design and Fabrication Part 2''", in the [[https://the-sot.org | The Society of Ornamental Turners']] Bulletin #147, Autumn 2022. Colin used [[https://www.freecad.org | FreeCAD]] to design rosettes, gears, and rubbers. These were then printed on his Ender 3 V2 printer.
+
+The web site,
+%newwin% [[https://www.TurnLincs.com | TurnLincs.com]], outlines the Colin Spencer's "Home-made Rose Engine Lathe". The author also provides the designs for the rosettes he has crafted. This is the link for the STL files. As he notes, "''each of the rosettes is 150mm in diameter with a 14mm central hole and the phasing holes are 50mm from the centre and 3mm in diameter. These can be printed in PLA on a 3D printer.''"
+
+%comment% ########################################################################
+%comment% ### Sources for buying rosettes
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Sources for buying rosettes
+
+* Lindow Rose Engine - \
+%newwin% [[https://lindowmachineworks.com/lindow-rose-engine-menu/lindow-rose-engine-accessories/ | Lindow Machine Works]]
+
+* MDF Rose Engine - \
+%newwin% [[https://www.colvintools.com/MDF-RE%20-%20Rosettes.html | Colvin Tools]]
+
+* Other - Colin Spencer will work with you to develop rosettes for your need, and also to 3D print them.  You will need to contact him via the "Contact Me" link on his web page, \
+%newwin% [[https://turnlincs.com/rosettes/ | turnlincs.com/rosettes]]
+
+
+%comment% ########################################################################
+%comment% ### More Information
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+!!! {+Published Articles+}
+
+* '''A Caddy to Safely Hold Rosettes''' by Charles Waggoner. [[https://OrnamentalTurners.org | OTI]] Newsletter, Volume 21, No. 2 - Summer, 2014, pg. 19
+        
+* '''Changing Rosettes on a L-W Rose Engine''' by Brian Clarry [[https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v2n2.pdf | LW Rose Engine News, Volume 2, No. 2]] - Autumn-Winter, 2011, pg. 6
+        
+* '''A Geometric Cam Generator''' by Al Collins. [[https://OrnamentalTurners.org | OTI]] Newsletter, Volume 15, No. 3 - Winter, 2008, pg. 8
+        
+* '''Cam (Rosette) Fundamentals''', with Emphasis on Ornamental Lathe and Rose Engine Applications, by Vern West. [[https://OrnamentalTurners.org | OTI]] Newsletter, Volume 21, No. 1 - Spring, 2014, pg. 21
+        
+* [[https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf | '''Lindow Rose Engine Alignment Procedures''']], Section 1, pg. 7
+        
+* '''Lindow Rosettes''' by (unknown). [[https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v6n1.pdf | Rose Engine News]], Volume 6, No. 1, Spring-Summer, 2015, pg, 6.
+        
+* '''Of Rubbers and Rosettes''' by David Lindow [[https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v3n1.pdf | Rose Engine News]], Volume 3, No. 1 - Spring-Summer, 2012, pg, 10.
+        
+* '''Patterns and Phasing''' by John Tarpley. [[https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v5n1.pdf | Rose Engine News]], Volume 5, No. 1, Spring-Summer, 2014, pg, 12.
+
+* '''Patterns On Side Grain Produced From Sine Waves''' by John Tarpley. [[https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n1.pdf | Rose Engine News]], Volume 4, No. 1 - Spring-Summer, 2013, pg, 20.
+        
+* '''Rosette-Cutting Jig''' by Doug Ryan. [[https://OrnamentalTurners.org | OTI]] Newsletter, Volume 15, No. 3 - Winter, 2008, pg. 4
+        
+* '''Rosette Design and Fabrication''' by Ian Lane.  [[https://the-sot.org | The Society of Ornamental Turners]] Bulletin #145, Spring 2022, pg. 14.
+
+* '''Rosette Design and Fabrication Part 2''' by Ian Lane.  [[https://the-sot.org | The Society of Ornamental Turners]] Bulletin #147, Autumn 2022, pg. 22.
+
+* '''Rosette Iterations: Going Round and Round''' by Michael J. Ezzo. [[https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v5n2.pdf | Rose Engine News]], Volume 5, No. 2, Fall-Winter, 2014-15, pg, 25.
+        
+* '''Rosettes''' by John Tarpley. [[https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-rose-engine-news-v3n1.pdf | Rose Engine News]], Volume 3, No. 1 - Spring-Summer, 2012, pg, 3.
+        
+* '''Rosettes''' by (unknown). [[https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n2.pdf | Rose Engine News]], Volume 4, No. 2, Tool Bonus Issue, 2014, pg, 3.
+        
+* '''Rosette Storage''' by John Tarpley. [[https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v4n1.pdf | Rose Engine News]], Volume 4, No. 1 - Spring-Summer, 2013, pg, 4.
+
+
+!!! {+Books and Papers+}
+
+* Charles Marie de la Condamine's papers presented to the Royal Academy of Sciences
+** Paul L. Ferraglio's translations of M. de la Condamine's papers (1975)
+
+* Jeremy Soulsby's 2010 translation of Louis-Eloi Bergeron's book, {+Manuel du Tourneur+} (available from the Society of Ornamental Turners)
+
+* Society of Ornamental Turners' Bulletin #46
+
+* Society of Ornamental Turners' Bulletin #52
+
+(:table border=0 width=200px align="right":)
+(:cellnr:)
+'''Holtzapffel Rosettes'''
+%cframe width=200px% https://OrnamentalTurners.com/wiki/images/Rosette%20Paper%20Chuck%20-%20Holtzapffel%20Rosette%20F4.png | F-4
+%cframe width=200px% https://OrnamentalTurners.com/wiki/images/Rosette%20Paper%20Chuck%20-%20Holtzapffel%20Rosette%20A12.png | A-12
+%cframe width=200px% https://OrnamentalTurners.com/wiki/images/Rosette%20Paper%20Chuck%20-%20Holtzapffel%20Rosette%20D12.png | D-12
+(:tableend:)
+
+!!! {+Web Sites+}
+
+* [[https://en.wikipedia.org/wiki/Holtzapffel | Holtzapffel]] was probably the first to put a structure in place for how rosettes are named, and the Holtzapffel company made a machine for making them (today, most manufacturers use CNC-driven milling machines).
+
+-> There is a good web site, \
+%newwin% [[http://scalaire00.free.fr/Tournage-Ornemental/Docs%20COrnLathe/patterns/patterns-about_Fr.html | Traduction de l'Aide du logiciel CornLathe3]], which has this convention outlined well, so I won't repeat it here.  The page is partly in French, and partly in English, but you should be able to get the general idea.  (By the way, a number of the earliest books on ornamental turning are in French, and there is a [[https://escoulen.com/ | great school]] which teaches OT in southern France.  So learning French could be a useful skill for OT, and for impressing your spouse!)
+
+-> The overarching idea in the rosette numbering scheme is that the number represents a multiple of a base shape.  Sometimes, the multiple doesn't really work well to produce a pleasing outcome.  Using the F-1 as an example,
+
+** F-1 is used to produce a heart shape
+** F-2 would probably not work well as it would be hard to lay the shapes out around the perimeter in a way that would make a pleasing shape, and the amplitude change might be too large.
+** F-4 is where it begins to work again, and you end up with a shape like in the picture to the right.
+
+* Colin Spencer has published the 3D CAD files (STL format) for the rosettes he created.  They are at \
+%newwin% [[https://TurnLincs.com/rosettes | TurnLincs.com/rosettes]].
+
+
+>>comment<<
+!!! {+Presentations+}
+>><<
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

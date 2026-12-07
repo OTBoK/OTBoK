@@ -1,0 +1,239 @@
+(:title Making a Rose Engine Lathe :)
+
+----
+The lathes below are shown in order of popularity based on commentary from users with whom I have spoken. These are some very good options to give you some ideas.  In a related note, I've catalogued some lessons learnt from [[making a cutting frame]].
+
+%block id=MDF%
+%comment% ########################################################################
+%comment% ### MDF Rose Engine
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+%rframe width=250px% [[https://OrnamentalTurners.com/wiki/images/MDF-RE-2.png | https://OrnamentalTurners.com/wiki/images/MDF-RE-2.png]] | '''MDF Rose Engine Lathe 2.0'''
+
+! %navy% MDF Rose Engine Lathe
+
+The [[ MDF Rose Engine Lathe ]] is oftentimes how people get started in this craft / hobby. This machine may look pretty basic, but don't be fooled.  There are some very awesome aspects to this machine.
+            
+(:table width="100%" border=0:)
+(:cellnr width=50% bgcolor=#addfad:)
+'''Advantages'''
+(:cell width=50% bgcolor=#f4c2c2:)
+'''Disadvantages'''
+(:cellnr:)
+# Watching Jon Magill demonstrate the MDF rose engine is awesome.  This is what pushed me from ''"what is this all about?"'' to ''"Wow, I'm gonna pursue that hobby !"''
+
+# The MDF rose engine is widely used.  There are loads of people who can help a new person get started.
+
+# The community of users is continuously evolving the machine's abilities and developing add-on devices which allow for innovative approaches to the artwork. (This is a really big advantage!)
+
+# This machine enables artistic endeavors with very little requirements for calculations.  When I make pieces, I think about what I want to achieve, and I can easily figure out how to get the machine do that for me.
+
+# The MDF rose engine is designed for experimentation.  I've made a number of add-ons for mine, and it is very easy to try ideas.  If they work, great.  If they don't, well not much was spent in terms of time nor money.
+
+# Having the rosettes on the outboard end of the spindle accommodates easily changing them for whatever you are making.  You can affix two, and it is doubtful you would need more than two at any one time.
+
+# With the MDF Rose Engine lathe 2.0 design, there is a rear column to hold the rubber.  This allows for the same effect as cutting from the far side of the spindle, but with the added ability to see what is happening.
+
+# If you are considering whether you want to pursue this hobby, this can be a great way to get started.  The design is well documented, and easy to follow.  also, the investment is not high, and the parts can be resold if the artist choses to abandon this craft.
+(:cell:)
+# Depending on what the artist wants to do, the design may have to be started on a traditional lathe and moved to an ornamental lathe (or vice versa).
+** These movements allow for the introduction of error, though the amount of error could be small enough that it won't matter.
+** '''{+Note+}:''' This was resolved in the MDF Rose Engine Lathe 2.0 design as it uses a spindle with a Morse taper.
+
+# If you are wanting to pursue [[Fixed Tool Turning | fixed tool work]] or [[guilloché]], the MDF Rose Engine lathe is probably not the right tool.
+(:tableend:)
+
+
+>>comment<<. #######################################################
+>><<
+
+%block id=CORN% 
+%comment% ########################################################################
+%comment% ### COrnLathe
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+%rframe width=500px% [[https://OrnamentalTurners.com/wiki/images/COrnLatheGOverall.jpg | https://OrnamentalTurners.com/wiki/images/COrnLatheGOverall.jpg]] | '''COrnLathe&trade;'''\\
+[-''Image courtesy Bill Ooms''-]
+
+! %navy% Computer-Assisted Ornamental Lathe
+
+There are two ornamental turning artists who are at the leading edge of driving the craft forward with the use of computer assistance :  [[https://www.billooms.com/gallery.html | Bill Ooms]] and [[http://deweygarrett.com | Dewey Garrett]].  Both live in the Prescott, Arizona area.
+
+(:table border=0 width=200px align="left":)
+(:cellnr :)
+%lframe width=200px% [[https://OrnamentalTurners.com/wiki/images/OomsBill-Egg19.jpg | https://OrnamentalTurners.com/wiki/images/OomsBill-Egg19.jpg]]
+%lframe width=200px% [[https://OrnamentalTurners.com/wiki/images/AAW-29-4.png | https://OrnamentalTurners.com/wiki/images/AAW-29-4.png]]
+(:tableend:)
+
+Bill Ooms is an accomplished artist who has created [[https://www.billooms.com/gallery.html | great works]].  The piece that I consider to be his most beautiful is shown to the left (he was very kind to share it).
+
+The August 2014 edition of "American Woodturner", Vol 29, #4, has a great article about Dewey Garrett and his art.
+
+In my correspondence with Bill and Dewey, both have stated that they prefer the term "computer-assisted" over "CNC".  Their reasoning is that the use of a computer to help the artist achieve his goal is quite different from the typical use of [[https://en.wikipedia.org/wiki/Numerical_control | computer numerical control (CNC)]], especially as CNC is identified with the repeated production of given object, not one-off artistic work.
+
+-> ''{+Interesting side note+} :  The drives now commonly used in MDF Rose Engine Lathes are the same stepper motor functionality used by Bill's COrnLathe&trade;.  Certainly brings into question the definition of "traditional".'''
+
+Dewey Garrett published these videos showing the use of his custom-built LinuxCNC-driven lathe in use.  Dewey does masterful work, and these are great examples of his lathe in action.
+
+(:table border=0 width=100%:)
+(:cellnr width=50% valign="top":)
+* [[https://youtu.be/n2BBjQopArE | Ornamental Turning -- Box Decorated, LinuxCNC]]
+* [[https://youtu.be/9A_YlKrPDuc | Ornamental Turning -- Profile Probing]]
+* [[https://youtu.be/xpG183qcMyc | Ornamental Turning A Spindle With LinuxCNC]]
+(:cell width=50% valign="top":)
+* [[https://youtu.be/BPGsMDM_UPU | Ornamental Turning Emulator Using LinuxCNC]]
+* [[https://youtu.be/3AmL36gEhSk | Pi Box Ornamental Turning]]
+* [[https://youtu.be/kJRV0IT0tro | Thread Milling With LinuxCNC On Ornamental Turning Emulator]]
+(:tableend:)
+
+Bill Ooms documented the building of his Computerized ORNamental Lathe (COrnLathe&trade;) on his web site.  That site has a load of great information, and I won't take the time to repeat it here as Bill has done such a great job.  Bill is to be greatly commended for freely sharing three things :
+
+# the [[https://www.billooms.com/cornlathe/index.html | COrnLathe]] "hardware" designs he has created,
+# the [[https://www.billooms.com/cornlathe/cornlathe.html | software]] he has created, and
+# the designs he has created for [[https://www.billooms.com/resourceOT.html | ornamental cutting frames]].
+
+Some additional information is available about this machine on the [[Approaches for implementing the rose engine lathe's movement | Rose Engine Approaches]] page.
+
+>>comment<<. #######################################################
+>><<
+
+%block id=Jacobs% 
+%comment% ########################################################################
+%comment% ### Jacobs' lathe
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+%rframe width=400px% [[https://OrnamentalTurners.com/wiki/images/BedsteadRoseEngine.jpg | https://OrnamentalTurners.com/wiki/images/BedsteadRoseEngine.jpg]] | '''Very economic Rose Engine using parts\\
+taken from an old bedstead'''\\
+[-''Image courtesy Adrian Jacobs''-]
+
+! %navy% A "very economic rose engine using parts taken from an old bedstead"
+
+Adrian Jacobs built his own rose engine lathe using parts from "an old bedstead".  His notes about doing that process are below.  Whist these instructions are not detailed enough to be followed, they show how much fun you can have just building a machine (if that is something you like).  And, it shows a really cool use of the rose engine lathe with a laser for engraving.
+
+-> Having got thoroughly immersed in building the Rose Engine, I thought that I would share some further thoughts about building and using it.
+
+# The process of building the machine was long and protracted because I was forever redesigning it.  Each time I though that I had finished, I thought of a new idea to improve it - clear evidence to support Darwin's theory of evolution!
+
+# The machine started out as a manually driven machine with a complex pulley system but when I came across Gary Liming's work on YouTube it was clear that stepper motors were a better option especially as they can be used to any indexing work to a high degree of accuracy using electronics.
+
+# I had to build in a clutch mechanism between the rosettes and the main drive shaft so that I could do phased work.  This also required a simple friction brake on the main shaft.  When this was installed, phasing became very simple and extremely flexible.
+
+# Fine tuning the machine remains a bit of a problem.  Rubbers seem to work best when presented at the midline of the rosette but I still have some problems with too rapid fall off from step angles on rosettes.  It is also clear that milling bits have to be correctly aligned at dead centre of the chuck if the finished result to be central on the workpiece.
+
+# Building a Universal Cutting Frame was a bit of a challenge.  In the end I machined it out of a brass bar and used a small motor to drive it from a single pulley.  The cutting bit is HSS drill bit ground to a rounded profile and mounted in a brass pulley.
+
+%rframe width=300px% [[https://OrnamentalTurners.com/wiki/images/BedsteadRoseEngine1.png | https://OrnamentalTurners.com/wiki/images/BedsteadRoseEngine1.png]]
+
+# %item value=6% The electronics were easy for me because I have always enjoyed messing about with electrical gadgets and computers.  Others may find it more challenging but there is lots of help available on YouTube, especially [[http://www.liming.org/TOC/ | Gary Liming's website]].
+
+# Bill Ooms and Jon Magill were very helpful in pointing me in the right direction on many issues. 
+
+# Pat Miller's YouTube Video on the Spirograph attachment was very influential in the final design.
+
+# I cannot remember what gave me the idea to try a laser engraver instead of a milling cutter but now I use it a lot, especially for Spirograph designs.  I have messed about with 3 laser heads:
+** 500 milliwatts (mW) is not powerful enough
+** 2,500 mW is too aggressive
+** 1,000 mW seems fine
+
+** This [[https://youtu.be/hCdMBl9bq-o | YouTube Video]] show his engraver in action.
+
+# The electronics are not difficult but soldering in some large press switches makes using them easier and you can hide the laser electronics in a small box.
+
+# I had so much fun building the first RE that when we changed our bed and threw out the old one, I decided that the box section steel frame would make an ideal bed for a lighter, more portable machine that I can use for demonstrations.  At the same time I acquired a 3D printer and used that to print out quite a few parts including:
+** Rosettes
+** Clutch plates
+** Bearing housing
+** Tool rest rubber mounts
+
+# Building and tuning the RE is only the start!  After 3  months with a finished machine that I am only just beginning to get to grips with what it can do.
+
+>>comment<<. #######################################################
+>><<
+
+%block id=RamblingRose% 
+%comment% ########################################################################
+%comment% ### Rambling Rose
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+%rframe width=400px% [[https://OrnamentalTurners.com/wiki/images/RamblingRose.jpg | https://OrnamentalTurners.com/wiki/images/RamblingRose.jpg]] | '''Rambling Rose Portable Rose Engine Lathe'''\\
+[-''Image courtesy Fred Connell\\
+(and the late Roland Hege)''-]
+
+! %navy% The Rambling Rose
+
+Roland Hege and Fred Connell designed and built the '''Rambling Rose''' specifically to use in demonstrations.  They had a list of 10 or so specific, design criteria that constrained their design; things such as it needed to weigh less than 50 pounds in its wooden shipping container.
+	
+Roland and Fred published their story and engineering plans for anyone to use to build their own non-commercial rose engine at [[http://OrnamentalRoseEngine.com | OrnamentalRoseEngine.com]].  Fred noted to me that a fair level of metal working skills are required to build a "Rambling Rose" design.
+	
+Please do note that this is meant to be a portable machine for demos.  So, if you are seeking something more permanent, you should look at a different, more robust design.
+
+Fred also noted that, in his quest to learn about rose engines, many people helped him.  As a give back, he created the OrnamentalRoseEngine.com website as a reference.  He have never wanted to commercialize it and he tries to answer the questions it generates.
+
+>>comment<<. #######################################################
+>><<
+
+%block id=Chartiel% 
+%comment% ########################################################################
+%comment% ### Jean-Michel Chartiel's Rose Engine
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+%rframe width=400px% [[https://OrnamentalTurners.com/wiki/images/Jean-Michel%20Chartiel%20-%20Image0.jpeg | https://OrnamentalTurners.com/wiki/images/Jean-Michel%20Chartiel%20-%20Image0.jpeg]] | '''Jean-Michel Chartiel's Rose Engine Lathe'''
+
+! %navy% Jean-Michel Chartiel's Rose Engine Lathe
+
+Jean-Michel contacted me in August 2020.  I've paraphrased his note below:
+	
+(:table border=0 width=500px align="center":)
+(:cellnr bgcolor="Cornsilk":)
+Dear Rich,
+
+I am new to ornamental turning.  
+            
+I am an architect living in Portugal and most of the time I build some kind of machines (you can check my Instagram: [[https://www.instagram.com/p/B1O0expBWDb/ | atelier.pli]]).
+
+I found your website amazingly inspirational and it helped me a lot building my simple rose engine lathe. So I was wondering if you think that my machine could be of any help to anyone. If so I can share the cad and 3d files for the machine with pleasure. Here are a couple of pictures.
+            
+I thought that maybe the cheap XY table or the fly cutter could be of interest?
+(:tableend:)
+
+I really hoped that this site would help those new to OT to get started.  And I believe Jean-Michel has been able to truly absorb the ideas of a rose engine lathe.  Jean-Michel's machine has some really neat features of note:
+
+# His cross slide seems to be made using standard, off-the-shelf parts used for 3D printers.  These can be obtained from Amazon or other sources at a very good cost.
+
+# His cross slide is made using plywood.  This can really keep the cost down over buying one.
+
+# The headstock pivot points are pillow blocks that can also be obtained from Amazon or other sources at a very good cost.
+
+# He drives the spindle with a stepper motor.  This is a great way to run it at slow speeds without losing torque.  I'd be interested in knowing how he controls it.  He is possibly using a controller/driver like the [[https://www.pololu.com/product/3140 | Tic 36v4]] from Pololu.
+
+(:table border=0 width=80% align="center":)
+(:cellnr bgcolor="Cornsilk":)
+'''Update from Jean-Michel'''
+
+For the stepper motor, I used the amazing article by snailwork at [[http://www.liming.org/ | www.liming.org]].  He built an [[https://www.liming.org/millindex/ | electronic indexing head]].
+
+Works really nicely and is quite simple to make.
+(:tableend:)
+
+If you are interested, please contact me and I will let Jean-Michel know you are interested.	
+
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

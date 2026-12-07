@@ -1,0 +1,181 @@
+(:title Quick Change Tool Post (QCTP) :)
+
+----
+! %navy% Overview
+%rframe width=200px% [[https://OrnamentalTurners.com/wiki/images/AlorisToolPost.png | https://OrnamentalTurners.com/wiki/images/AlorisToolPost.png]] | '''Aloris Style Quick\\
+Change Tool Post'''
+To get the cutting frame or Drill Spindle in the right position for cutting, it is held in a quick change tool post (QCTP) bolted to a [[Cross Slide]].
+
+The reason it is called a quick change tool post is because the ornamental turner can easily change the tooling. To do so, the lever (the ball-ended rod projecting off to the right in the picture) is rotated anti-clockwise and the tool removed. Then a new tool is added, and the lever rotated clockwise to tighten it down.
+
+The most common type of quick change tool post is an Aloris style (shown on the right).They come in a number of sizes; and most manufacturers have tried to map to the Aloris sizes.
+
+* '''0XA''' is the most common size for small metal lathes, and works for smaller ornamental lathes.
+
+* '''AXA''' is the next size larger. It is commonly used, especially on larger ornamental lathes. This is recommended as:
+** Commonly available cutting frames and drilling spindles are easily held by the AXA tool holders (250-101 or 250-102), and
+** The AXA boring bar holder (250-104) works well to hold a 3/4" diameter shaft, and many universal cutting frames are this size.
+
+* '''BXA''' would be rare to find.
+
+These can be purchased as either piston style and wedge style. 
+
+(:table border=0 width=100%:)
+(:cellnr width=50%:)
+%cframe width=200px% [[https://OrnamentalTurners.com/wiki/images/QCTP-Piston.png | https://OrnamentalTurners.com/wiki/images/QCTP-Piston.png]] | '''Piston Style'''
+(:cell width=50%:)
+%cframe width=300px% [[https://OrnamentalTurners.com/wiki/images/QCTP-Wedge.png | https://OrnamentalTurners.com/wiki/images/QCTP-Wedge.png]] | '''Wedge Style'''
+(:tableend:)
+
+{+Fun fact+}: "Aloris" comes from the creator's family name, Sirola, spelled backward.
+
+(:table border=0 width=100%:)
+(:cellnr width=40%:)
+----
+(:cell:)
+&nbsp;
+(:tableend:)
+!! %navy% Recommendations
+
+# Unless you need to use the 0XA size, the AXA is recommended.
+
+# The wedge style is recommended as it is less likely to let the tool holder vibrate loose.  This can arise with the use of an overhead drive as there is a tension in the cable which is pulling the tool holder up.
+
+%comment% ########################################################################
+%comment% ### Additional pictures of this device
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+
+https://OrnamentalTurners.com/wiki/images/BeltWelder.jpg
+>><<
+
+%comment% ########################################################################
+%comment% ### Examples of work produced with this device
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+%comment% ########################################################################
+%comment% ### Examples of this device in use
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+>><<
+
+%comment% ########################################################################
+%comment% ### Usage Notes
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+>><<
+
+%comment% ########################################################################
+%comment% ### How it works
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+>><<
+
+%comment% ########################################################################
+%comment% ### Notes on making one
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+>><<
+
+%comment% ########################################################################
+%comment% ### Sources for buying one
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Sources for buying one
+
+(:table border=1 width=100%:)
+(:cellnr align=center valign=bottom width=75px bgcolor=darkblue:)
+%white% '''Size'''
+(:cell align=center valign=bottom bgcolor=darkblue:)
+%white% '''Options'''
+(:cellnr align=center :)
+[+'''0XA'''+]
+(:cell:)
+A good source for the 0XA size (QCTP) is 
+
+* '''LittleMachineShop.com''', look at part number 3113.
+
+(:cellnr align=center :)
+[+'''AXA'''+]
+(:cell:)
+Three good sources for an AXA size QCTP are:
+
+* '''Bostar''' on eBay.  This company sells a set consisting of the QCTP and tool holders.  
+
+-> You can reach out to them and ask them to swap out tool holders you don't need for those you do need.  For example, it is doubtful you will need the cutoff tool holder (250-107) nor the knurling tool (250-110).  Ask for more of the tool holders (250-101) and/or boring bar holders (250-104).
+
+* '''LittleMachineShop.com''', look at part number 4701.
+
+* '''Phase II''' makes a very good QCTP.  It is available from a number of sources. 
+
+-> Ken Newton wrote an article about the Phase II QCTP, and it was published in the OTI newsletter (see below)
+
+(:tableend:)
+
+%comment% ########################################################################
+%comment% ### More Information
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+!!! {+Published Articles+}
+
+* '''Comparing Phase II Quick Change Tool Posts''' by Ken Newton. [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 20, No. 3 - Fall-Winter, 2013, pg. 34
+
+
+>>comment<<
+!!! {+Books and Papers+}
+>><<
+
+>>comment<<
+!!! {+Web Sites+}
+>><<
+
+>>comment<<
+!!! {+Presentations+}
+>><<
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

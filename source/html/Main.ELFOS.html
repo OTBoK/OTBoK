@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <title>OTI BoK | Main / ELFOS - a Control System for Multiple Stepper Motors  </title>
+  <!-- Skin Copyright 2017-2024 Petko Yotov www.pmwiki.org/petko ; Skin License GNU GPLv2+ -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel='stylesheet' href='https://otbok.info/pub/skins/pmwiki-responsive/skin.css' type='text/css' />
+  <!--HTMLHeader--><script src='https://otbok.info/pub/pmwiki-darktoggle.js' 
+      data-config='{"enable":3,"label":"Color theme: ","modes":["Light","Dark","Auto"]}'></script><meta http-equiv='Content-Type' content='text/html; charset=utf-8' /><style type='text/css'><!--
+--></style>  <meta name='robots' content='index,follow' />
+<script type='text/javascript' src='https://otbok.info/pub/pmwiki-utils.js?st=1723542805'
+          data-config='{&quot;sortable&quot;:1,&quot;highlight&quot;:0,&quot;copycode&quot;:&quot;&quot;,&quot;toggle&quot;:0,&quot;localtimes&quot;:0,&quot;rediquiet&quot;:0,&quot;updrop&quot;:false,&quot;pmtoc&quot;:{&quot;Enable&quot;:1,&quot;MaxLevel&quot;:6,&quot;MinNumber&quot;:3,&quot;ParentElement&quot;:&quot;&quot;,&quot;NumberedHeadings&quot;:&quot;&quot;,&quot;EnableBacklinks&quot;:0,&quot;EnableQMarkup&quot;:0,&quot;contents&quot;:&quot;Contents&quot;,&quot;hide&quot;:&quot;hide&quot;,&quot;show&quot;:&quot;show&quot;}}' data-fullname='Main.ELFOS'></script>
+</head>
+<body data-group="Main" data-fullname="Main.ELFOS">
+  <div id="bodywrap">
+    <input id="wikileft-toggle" type="checkbox"/>
+    <label for="wikileft-toggle" id="wikileft-toggle-label"></label>
+
+    <input id="wikihead-search-toggle" type="checkbox"/>
+    <label for="wikihead-search-toggle" id="wikihead-search-toggle-label"></label>
+    <input id="wikicmds-toggle" type="checkbox"/>
+
+
+<!--PageHeaderFmt-->
+    <header id="wikihead">
+      <div id="wikihead-content">
+        <span id="wikilogo"><a href="https://otbok.info/index.php"><img src="https://ornamentalturners.com/wiki/images/OTI_Logo_Sm.png" alt="OTI BoK"/></a></span>
+        <form id="wikihead-searchform" action="https://otbok.info/index.php" method="get">
+          <span class="pmToggleDarkTheme" title="Toggle dark theme"></span>
+          <span class="headnav" id="wikihead-recent-changes-link">
+            <a href="https://otbok.info/index.php?n=Main.RecentChanges" accesskey="c">Recent Changes</a> -
+          </span>
+          <span id="wikihead-searchlink"><a href="https://otbok.info/index.php?n=Site.Search">Search</a>:</span>
+          <input type="hidden" name="n" value="Main.ELFOS" />
+          <input type="hidden" name="action" value="search" />
+          <input id="wikihead-searchquery" type="search" name="q" value="" class="inputbox searchbox" placeholder="Search" />
+          <input id="wikihead-searchsubmitbtn" type="submit" class="inputbutton searchbutton" value="Go" />
+        </form>
+      </div><!--wikiheadcontent-->
+    </header><!--wikihead-->
+<!--/PageHeaderFmt-->
+
+    <div id="wikimid">
+<!--PageLeftFmt-->
+      <nav id="wikisidebar">
+        <div id="wikileft">
+          <div class='PmTOCdiv'></div>
+<div class='vspace'></div><h3><a class='wikilink' href='https://otbok.info/index.php?n=Main.HomePage'>Index</a></h3>
+<p class='vspace'><a class='wikilink' href='https://otbok.info/index.php?n=Main.Template'>Template</a>  
+</p>
+<p class='vspace'  style='text-align: right;'> <span style='font-size: 83%;'><a class='wikilink' href='https://otbok.info/index.php?n=Site.SideBar?action=edit'>edit SideBar</a></span>
+</p>
+
+        </div>
+      </nav>
+<!--/PageLeftFmt-->
+
+      <div id="wikibody">
+        <main>
+<!--PageActionFmt-->
+        <label for="wikicmds-toggle" id="wikicmds-toggle-label"></label>
+        <div id='wikicmds'><ul><li class='browse'>      <a accesskey=''  rel='nofollow'  class='selflink' href='https://otbok.info/index.php?n=Main.ELFOS'>View</a> 
+</li><li class='edit'>      <a accesskey='e'  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.ELFOS?action=edit'>Edit</a>
+</li><li class='diff'>   <a accesskey='h'  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.ELFOS?action=diff'>History</a>
+</li><li class='print'>     <a accesskey=''  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.ELFOS?action=print'>Print</a>
+</li></ul>
+</div>
+<!--/PageActionFmt-->
+<!--PageTitleFmt-->
+          <div id='wikititle'>
+            <div class='pagegroup'><a href='https://otbok.info/index.php?n=Main'>Main</a> /</div>
+            <h1 class='pagetitle'>ELFOS - a Control System for Multiple Stepper Motors </h1>
+          </div>
+<!--/PageTitleFmt-->
+
+<!--PageText-->
+<div id='wikitext'>
+<div class='vspace'></div><hr />
+<h1><span  style='color: navy;'> Overview</span></h1>
+<div class='img imgcaption'><span class='frame rfloat'> <img width='500px' src='https://OrnamentalTurners.info/images/MDFRE-MSMCSv3/Splash_RE2.jpg' alt='' /><br /><span class='caption'><strong>ELFOS v3 Splash Screen</strong></span></span></div>
+<p class='vspace'>Ed L. French (ELF) created an operating system to make use of stepper motors on the rose engine lathe significantly easier.  This system is based on the <a class='wikilink' href='https://otbok.info/index.php?n=Main.TeensyMicrocontroller'>Teensy Microcontroller</a> and uses a <a class='wikilink' href='https://otbok.info/index.php?n=Main.Nextion'>Nextion Human Machine Interface</a> touch screen.
+</p>
+<p class='vspace'>This system was developed to
+</p>
+<div class='vspace'></div><ol><li>Automate the mundane tasks
+<div class='vspace'></div></li><li>Provide for the use of stepper motors
+<div class='vspace'></div></li><li>Provide for electronically synchronizing multiple activities (much like other OT equipment is synchronized using mechanical linkages)
+<div class='vspace'></div></li><li>Provide a way to do this for users who are not strongly computer-literate by using an intuitive, touch-screen interface
+</li></ol><p class='vspace'>ELFOS versions are outlined below.
+</p>
+<div class='vspace'></div>
+<table border='1' ><tr><td width='75px' align='center' valign='bottom' bgcolor='Navy' >
+<p><span  style='color: white;'> <strong>Version</strong></span>
+</p></td><td width='75px' align='center' valign='bottom' bgcolor='Navy' >
+<p><span  style='color: white;'> <strong>Spindle</strong></span>
+</p></td><td width='75px' align='center' valign='bottom' bgcolor='Navy' >
+<p><span  style='color: white;'> <strong>X Axis</strong></span>
+</p></td><td width='75px' align='center' valign='bottom' bgcolor='Navy' >
+<p><span  style='color: white;'> <strong>Y Axis</strong></span>
+</p></td><td width='75px' align='center' valign='bottom' bgcolor='Navy' >
+<p><span  style='color: white;'> <strong>B Axis</strong></span>
+</p></td><td width='75px' align='center' valign='bottom' bgcolor='Navy' >
+<p><span  style='color: white;'> <strong>M3 Axis</strong><sup><span style='font-size: 83%;'>1</span></sup></span>
+</p></td><td width='75px' align='center' valign='bottom' bgcolor='Navy' >
+<p><span  style='color: white;'> <strong>M4 Axis</strong><sup><span style='font-size: 83%;'>2</span></sup></span>
+</p></td><td align='center' valign='bottom' bgcolor='Navy' >
+<p><span  style='color: white;'> <strong>Comments</strong></span>
+</p></td></tr><tr><td align='center' bgcolor='LightGray'  valign='top'>
+<p><strong><span style='font-size: 120%;'>2</span></strong>
+</p></td><td align='center' bgcolor='LightGray'  valign='top'>
+<p><strong><span style='font-size: 144%;'>&#10003;</span></strong>
+</p></td><td align='center' bgcolor='LightGray'  valign='top'>
+<p><strong><span style='font-size: 144%;'>&#10003;</span></strong>
+</p></td><td align='center' bgcolor='LightGray'  valign='top'>
+<p><strong><span style='font-size: 144%;'>&#10003;</span></strong>
+</p></td><td align='center' bgcolor='LightGray'  valign='top'>
+<p><strong><span style='font-size: 144%;'>&#10003;</span></strong>
+</p></td><td align='center' bgcolor='LightGray'  valign='top'>
+</td><td align='center' bgcolor='LightGray'  valign='top'>
+</td><td align='left' bgcolor='LightGray'  valign='top'>
+<p>Version 2 has been deprecated.  Upgrading to version 3 is recommended.
+</p></td></tr><tr><td align='center'  valign='top'>
+<p><strong><span style='font-size: 120%;'>3</span></strong>
+</p></td><td align='center'  valign='top'>
+<p><strong><span style='font-size: 144%;'>&#10003;</span></strong>
+</p></td><td align='center'  valign='top'>
+<p><strong><span style='font-size: 144%;'>&#10003;</span></strong>
+</p></td><td align='center'  valign='top'>
+<p><strong><span style='font-size: 144%;'>&#10003;</span></strong>
+</p></td><td align='center'  valign='top'>
+</td><td align='center'  valign='top'>
+<p><strong><span style='font-size: 144%;'>&#10003;</span></strong>
+</p></td><td align='center'  valign='top'>
+<p><strong><span style='font-size: 144%;'>&#10003;</span></strong>
+</p></td><td align='left'  valign='top'>
+<p>&nbsp;
+</p></td></tr></table>
+<p class='vspace'><strong><ins>Notes</ins>:</strong>
+</p><ol><li>M3 (motor 3) is a configurable axis, and is often used for controlling the <a class='wikilink' href='https://otbok.info/index.php?n=Main.RosettePhaserMultiplier'>rosette phaser / multiplier</a>
+</li><li>M4 (motor 4) is a configurable axis, and is easily used for spherical slide
+</li></ol><div  style='display: none;' > 
+<table border='0' width='100%' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<hr />
+<h1><span  style='color: navy;'> Additional pictures of this device</span></h1>
+<div class='img imgonly'><img src='https://OrnamentalTurners.com/wiki/images/BeltWelder.jpg' alt='' /></div>
+</div>
+<div class='vspace'></div><div  style='display: none;' > 
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> Examples of work produced with this device</span></h1>
+</div>
+<div class='vspace'></div><div  style='display: none;' > 
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> Examples of this device in use</span></h1>
+</div>
+<div class='vspace'></div>
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> Usage Notes</span></h1>
+<p>The 
+ <a target='_blank'  class='urllink' href='https://mdfre2.colvintools.com/MSMCSv3/MSMCS.html' rel='nofollow'>ELFOS V3 User Manual</a> 
+contains a number of calculators which make some operations easier. Examples of this include:
+</p>
+<div class='vspace'></div><ul><li>Dynamic rosette phasing with lobe multiplication
+</li><li>Using the Recip function to make a basket weave pattern 
+</li></ul><p class='vspace'>The on-line manual also includes instructions for topics like
+</p>
+<div class='vspace'></div><ul><li>Adding threads to an object
+</li></ul><div class='vspace'></div>
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> How it works</span></h1>
+<p>The system is comprised of these key components:
+</p>
+<div class='vspace'></div>
+<table border='0' width='100%' align='center' ><tr><td colspan='3'  valign='top'>
+<p><span class='frame lfloat' style='width: 25px;'> <span style='font-size: 173%;'><strong>1</strong></span></span>
+</p><div class='img imgcaption'><span class='frame rfloat'> <img width='300px' src='https://OrnamentalTurners.com/wiki/images/NextionInCase.png' alt='' /><br /><span class='caption'><strong>Nextion Human Machine Interface<br class='clearboth' />in 3D-Printed Case</strong></span></span></div>
+<p>A <a class='wikilink' href='https://otbok.info/index.php?n=Main.Nextion'>Nextion Human Machine Interface</a> touch screen which is the manner by which the artist interacts with the system.  Ed's software includes the screen configurations for the Nextion display.
+</p>
+<p class='vspace'>This display is often-times many feet away from the rest of the system, tethered by a single cable.  Ed has developed a 3D-printed case for both the 4.3" and the 7" displays, and the 3D printing designs are on his GitHub page.
+</p></td></tr><tr><td width='30%'  valign='top'>
+<hr />
+</td><td  valign='top'>
+<p>&nbsp;
+</p></td></tr><tr><td colspan='3'  valign='top'>
+<p><span class='frame lfloat' style='width: 25px;'> <span style='font-size: 173%;'><strong>2</strong></span></span>
+</p><div class='img imgcaption'><span class='frame rfloat'> <img width='200px' src='https://OrnamentalTurners.com/wiki/images/MDFRE-MSMCSv3/TeensyOnPCBv3.png' alt='' /><br /><span class='caption'><strong>Teensy Microcontroller <br class='clearboth' />on 5-axis PCB</strong></span></span></div>
+<p>A <a class='wikilink' href='https://otbok.info/index.php?n=Main.TeensyMicrocontroller'>Teensy Microcontroller</a> is used to perform the actions selected by the user on the Nextion display.  It performed the real-time computation to synchronize all the movement on the selected axes (AKA, stepper motors).  Ed's software includes all the programming necessary for this.  
+</p>
+<div class='vspace'></div><div class='img imgcaption'><span class='frame lfloat'> <img width='200px' src='https://OrnamentalTurners.com/wiki/images/Teensy35.png' alt='' /><br /><span class='caption'><strong>Teensy Microcontroller</strong></span></span></div>
+<p class='vspace'>Ed has also developed a <a class='urllink' href='https://en.wikipedia.org/wiki/Printed_circuit_board' rel='nofollow'>printed circuit board</a> (PCB) for more easily connecting all the electronics needed for the Teensy.  This 5-axis PCB is used by the Teensy to connect to the Nextion display and the stepper motors via drivers.
+</p>
+<p class='vspace'>There are 3 Teensy microcontrollers supported by ELFOS at this time:
+</p>
+<div class='vspace'></div>
+<table border='1' width='100%' ><tr ><td  class='left'><strong>Microcontroller</strong></td><td  class='left'><strong>Comments</strong></td><td  class='left'><strong>Supports</strong></td><td  class='left'><strong>Limitations</strong></td></tr>
+<tr ><td  class='left'><strong>Teensy 3.2</strong></td><td  class='left'>This microcontroller is fundamentally the same as a 3.5</td><td  class='left'>5 axes</td><td  class='left'>This microcontroller does not have enough pins to support use of limit switches, a cutoff switch, nor an <a class='urllink' href='https://mdfre2.colvintools.com/MSMCSv3/MSMCS-Config-More-Auxillary-Pin.html' rel='nofollow'>auxiliary pin</a>.  Also, it is no longer being made, so it is relatively hard to find.</td></tr>
+<tr ><td  class='left'><strong>Teensy 3.5</strong></td><td  class='left'>This is the standard microcontroller which was used by most</td><td  class='left'>5 axes</td><td  class='left'>It is no longer being made, so it is hard to find.</td></tr>
+<tr ><td  class='left'><strong>Teensy 3.6</strong></td><td  class='left'>This microcontroller is faster than the 3.5</td><td  class='left'>5 axes</td><td  class='left'>This microcontroller is more sensitive to voltage spikes than the 3.5.  Also, it is no longer being made, so it is hard to find.</td></tr>
+<tr ><td  class='left'><strong>Teensy 4.1</strong></td><td >&nbsp;</td><td >&nbsp;</td><td  class='left'>This is not supported by the ELFOS software.  Some key libraries have not been ported to the new computing platform.</td></tr>
+</table>
+<div class='vspace'></div></td></tr><tr><td width='30%'  valign='top'>
+<hr />
+</td><td  valign='top'>
+<p>&nbsp;
+</p></td></tr><tr><td colspan='3'  valign='top'>
+<p><span class='frame lfloat' style='width: 25px;'> <span style='font-size: 173%;'><strong>3</strong></span></span>
+</p><div class='img imgcaption'><span class='frame rfloat'> <img width='150px' src='https://OrnamentalTurners.com/wiki/images/MDFRE-MSMCSv3/DM542T.png' alt='' /><br /><span class='caption'><strong>DM542T Stepper Driver</strong></span></span></div>
+<p>Each stepper motor is connected to a stepper driver.  The one typically used is the StepperOnline DM542T, though there are other options.  
+</p>
+<p class='vspace'>The Pololu DRV8825 is used by some and has the advantage that it mounts onto the PCB.  However, it does require more work to ensure it is correctly setup or the chip can be overloaded, necessitating replacement.
+</p>
+<p class='vspace'>A separate driver is needed for the spindle and for each axis.
+</p></td></tr></table>
+<div class='vspace'></div>
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> Notes on making one</span></h1>
+<p>Ed has maintains the complete code base for the system on <a class='urllink' href='https://github.com/elfren/RoseEngine_SpindleAndAxis' rel='nofollow'>GitHub</a>.
+</p>
+<p class='vspace'>The documentation for building the system, along with the components required is on the <a class='urllink' href='https://mdfre2.colvintools.com/' rel='nofollow'>MDF Rose Engine Library</a>.  The key documents are on the 2nd shelf.  The manuals of note in the <ins>Instructions for Building the Control System for Multiple Stepper Motors</ins> include:
+</p>
+<div class='vspace'></div><ol><li>ELFOS Hardware:  General Instructions &amp; BOM (Volume 1, Part 1), which outlines the bill of materials for the system,
+<div class='vspace'></div></li><li>ELFOS Hardware:  Electronics (Volume 1, Part 3), which outlines how to build the system, and
+<div class='vspace'></div></li><li>ELFOS Software:  Installing &amp; Upgrading the System (Volume 2)
+</li></ol><div class='vspace'></div><div  style='display: none;' >  
+<dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><ul><li>Microcontroller Options
+</li></ul></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></div>
+<h2><span  style='color: navy;'> Microcontrollers Supported</span></h2>
+<table border='1' ><tr><td width='75px' align='center' valign='bottom' bgcolor='Navy' rowspan='2' >
+<p><span  style='color: white;'> <strong>ELFOS</strong><br /><strong>Ver</strong></span>
+</p></td><td align='center' valign='bottom' bgcolor='Navy' colspan='4' >
+<p><span  style='color: white;'> <strong>Microcontroller</strong></span>
+</p></td><td align='center' valign='bottom' bgcolor='Navy' rowspan='2' >
+<p><span  style='color: white;'> <strong>Comments</strong></span>
+</p></td></tr><tr><td align='center' valign='bottom' bgcolor='Navy' >
+<p><span  style='color: white;'> <strong>Teensy 3.2</strong></span>
+</p></td><td align='center' valign='bottom' bgcolor='Navy' >
+<p><span  style='color: white;'> <strong>Teensy 3.5</strong></span>
+</p></td><td align='center' valign='bottom' bgcolor='Navy' >
+<p><span  style='color: white;'> <strong>Teensy 3.6<sup><span style='font-size: 83%;'>3</span></sup></strong></span>
+</p></td><td align='center' valign='bottom' bgcolor='Navy' >
+<p><span  style='color: white;'> <strong>Teensy 4.1<sup><span style='font-size: 83%;'>4</span></sup></strong></span>
+</p></td></tr><tr><td align='center' valign='middle' bgcolor='LightGray' >
+<p><strong><span style='font-size: 120%;'>2</span></strong>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: red;'> <span style='font-size: 120%;'>&#10799;</span></span>
+</p></td><td align='left' bgcolor='LightGray'  valign='top'>
+<p>Version 2 has been deprecated.  Upgrading to version 3 is recommended.
+When using a Teensy 3.2, a microSD card reader is needed for loading the INI file.  This connects via the SPI connections. 
+</p></td></tr><tr><td align='center' valign='middle' >
+<p><strong><span style='font-size: 120%;'>3.0.5</span></strong>
+</p></td><td align='center' valign='middle' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='center' valign='middle' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='center' valign='middle' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='center' valign='middle' >
+<p><span  style='color: red;'> <span style='font-size: 120%;'>&#10799;</span></span>
+</p></td><td align='left'  valign='top'>
+<p>When using a Teensy 3.2, a microSD card reader is needed for loading the INI file.  This connects via the SPI connections. The Teensy 4.1 is not supported.
+</p></td></tr><tr><td align='center' valign='middle' rowspan='2' bgcolor='LightGray' >
+<p><strong><span style='font-size: 120%;'>3.0.8+</span></strong>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: red;'> <span style='font-size: 120%;'>&#10799;</span></span>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: red;'> <span style='font-size: 120%;'>&#10799;</span></span>
+</p></td><td align='left' rowspan='2' bgcolor='LightGray'  valign='top'>
+<p>The Teensy 3.2 and Teensy 4.1 are not supported.
+</p></td></tr></table>
+<div class='vspace'></div><div  style='display: none;' >  
+<dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><ul><li>Display Options
+</li></ul></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></div>
+<h2><span  style='color: navy;'> Displays Supported</span></h2>
+<table border='1' ><tr><td width='75px' align='center' valign='bottom' bgcolor='Navy' rowspan='2' >
+<p><span  style='color: white;'> <strong>ELFOS</strong><br /><strong>Ver</strong></span>
+</p></td><td width='100px' align='center' valign='bottom' bgcolor='Navy' rowspan='2' >
+<p><span  style='color: white;'> <strong>Printed</strong><br /><strong>Circuit</strong><br /><strong>Board</strong></span>
+</p></td><td align='center' valign='bottom' bgcolor='Navy' colspan='3' >
+<p><span  style='color: white;'> <strong>Nextion Display Options</strong></span>
+</p></td><td align='center' valign='bottom' bgcolor='Navy' rowspan='2' >
+<p><span  style='color: white;'> <strong>Comments</strong></span>
+</p></td></tr><tr><td width='125px' align='center' valign='bottom' bgcolor='Navy' >
+<p><span  style='color: white;'> <strong>4.3&rdquo;</strong><br /><strong>Enhanced</strong></span>
+</p></td><td width='125px' align='center' valign='bottom' bgcolor='Navy' >
+<p><span  style='color: white;'> <strong>5&rdquo;</strong><br /><strong>Intelligent</strong></span>
+</p></td><td width='125px' align='center' valign='bottom' bgcolor='Navy' >
+<p><span  style='color: white;'> <strong>7&rdquo;</strong><br /><strong>Intelligent</strong></span>
+</p></td></tr><tr><td align='center' valign='middle' bgcolor='LightGray' rowspan='2' >
+<p><strong><span style='font-size: 120%;'>2</span></strong>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p>4-axis
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: red;'> <span style='font-size: 120%;'>&#10799;</span></span>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: red;'> <span style='font-size: 120%;'>&#10799;</span></span>
+</p></td><td align='left' bgcolor='LightGray' rowspan='2'  valign='top'>
+<p>Version 2 has been deprecated.  Upgrading to version 3 is recommended.
+</p></td></tr><tr><td align='center' valign='middle' bgcolor='LightGray' >
+<p>5-axis
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: red;'> <span style='font-size: 120%;'>&#10799;</span></span>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: red;'> <span style='font-size: 120%;'>&#10799;</span></span>
+</p></td></tr><tr><td align='center' valign='middle' rowspan='2' >
+<p><strong><span style='font-size: 120%;'>3.0.5</span></strong>
+</p></td><td align='center' valign='middle' >
+<p>4-axis
+</p></td><td align='center' valign='middle' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='center' valign='middle' >
+<p>not<br />recommended
+</p></td><td align='center' valign='middle' >
+<p>not<br />recommended
+</p></td><td align='left' rowspan='2'  valign='top'>
+<p>When using any of the Nextion Intelligent displays, a 5-axis PCB is recommended.  That board has circuitry to handle the higher voltages used on these displays.  This can particularly be an issue if you are using a Teensy 3.6.
+</p></td></tr><tr><td align='center' valign='middle' >
+<p>5-axis
+</p></td><td align='center' valign='middle' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='center' valign='middle' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='center' valign='middle' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td></tr><tr><td align='center' valign='middle' rowspan='2' bgcolor='LightGray' >
+<p><strong><span style='font-size: 120%;'>3.0.8+</span></strong>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p>4-axis
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: red;'> <span style='font-size: 120%;'>&#10799;</span></span>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p>not<br />recommended
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p>not<br />recommended
+</p></td><td align='left' rowspan='2' bgcolor='LightGray'  valign='top'>
+<p>Use of the 5-axis PCB is highly recommended for the reasons mentioned above.
+</p></td></tr><tr><td align='center' valign='middle' bgcolor='LightGray' >
+<p>5-axis
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: red;'> <span style='font-size: 120%;'>&#10799;</span></span>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td></tr></table>
+<div class='vspace'></div><div  style='display: none;' >  
+<dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><ul><li>Driver Options
+</li></ul></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></div>
+<h2><span  style='color: navy;'> Stepper Motor Drivers Supported</span></h2>
+<table border='1' ><tr><td width='75px' align='center' valign='bottom' bgcolor='Navy' rowspan='2' >
+<p><span  style='color: white;'> <strong>ELFOS</strong><br /><strong>Ver</strong></span>
+</p></td><td align='center' valign='bottom' bgcolor='Navy' colspan='2' >
+<p><span  style='color: white;'> <strong>Driver Options</strong></span>
+</p></td><td align='center' valign='bottom' bgcolor='Navy' rowspan='2' >
+<p><span  style='color: white;'> <strong>Comments</strong></span>
+</p></td></tr><tr><td width='125px' align='center' valign='bottom' bgcolor='Navy' >
+<p><span  style='color: white;'> <strong>StepperOnline</strong><br /><strong>DM542T</strong><sup><span style='font-size: 83%;'>1</span></sup></span>
+</p></td><td width='125px' align='center' valign='bottom' bgcolor='Navy' >
+<p><span  style='color: white;'> <strong>Pololu</strong><br /><strong>DRV8825<sup><span style='font-size: 83%;'>2</span></sup></strong></span>
+</p></td></tr><tr><td align='center' valign='middle' bgcolor='LightGray' >
+<p><strong><span style='font-size: 120%;'>2</span></strong>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='left' bgcolor='LightGray'  valign='top'>
+<p>Version 2 has been deprecated.  Upgrading to version 3 is recommended.
+</p></td></tr><tr><td align='center' valign='middle' >
+<p><strong><span style='font-size: 120%;'>3.0.5</span></strong>
+</p></td><td align='center' valign='middle' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='center' valign='middle' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='left'  valign='top'>
+<p>Other drivers can also be used, but these have been extensively tested.
+</p></td></tr><tr><td align='center' valign='middle' rowspan='2' bgcolor='LightGray' >
+<p><strong><span style='font-size: 120%;'>3.0.8+</span></strong>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='center' valign='middle' bgcolor='LightGray' >
+<p><span  style='color: green;'> <span style='font-size: 144%;'>&#10004;</span></span>
+</p></td><td align='left' rowspan='2' bgcolor='LightGray'  valign='top'>
+<p>Other drivers can also be used, but these have been extensively tested.
+</p></td></tr></table>
+<p class='vspace'><strong><ins>Notes</ins>:</strong>
+</p><ol><li>The <a class='urllink' href='https://www.omc-stepperonline.com/digital-stepper-driver-1-0-4-2a-20-50vdc-for-nema-17-23-24-stepper-motor-dm542t' rel='nofollow'>StepperOnline DM542T</a> requires less re-configuration as options or connections change.  However, it also requires more space than the on-board Pololu DRV8825s.
+</li><li>The <a class='urllink' href='https://www.pololu.com/product/2133' rel='nofollow'>Pololu DRV8825</a> mounts onto the printed circuit board (PCB).  However, it does require more work to ensure it is correctly setup or the chip can be overloaded, necessitating replacement.
+</li><li>The Teensy 3.6 is faster than the 3.5; however that extra speed is really not needed.  Additionally, the pins on the Teensy 3.6 are more sensitive to over voltages than the Teensy 3.5.  This voltage sensitivity can be more problematic when using a Nextion Intelligent display as these use higher voltages for communications than the Nextion Enhanced displays (5V vs 3.3V).
+</li><li>The Teensy 4.1 is not supported at this time by the code library used with ELFOS.
+</li></ol><p class='vspace'>If you pursue making one of these, consider the 7" display options.  The larger screen is much nicer to use than the 4.3" display, though it does take up more space.
+</p>
+<div class='vspace'></div>
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> More Information</span></h1>
+<div  style='display: none;' > 
+<h3><ins>Published Articles</ins></h3>
+<ul><li><strong>Amplitude Adjuster for an MDF Rose Engine</strong> by Rich Colvin. <a class='urllink' href='https://ornamentalturners.org' rel='nofollow'>Ornamental Turners International</a> Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 23
+</li></ul></div>
+<div class='vspace'></div><div  style='display: none;' > 
+<h3><ins>Books and Papers</ins></h3>
+</div>
+<div class='vspace'></div><h3><ins>Web Sites</ins></h3>
+<ul><li> <a target='_blank'  class='urllink' href='https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_43' rel='nofollow'>3D-printable Enclosure for 4.3" Nextion Display</a>
+<div class='vspace'></div></li><li> <a target='_blank'  class='urllink' href='https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_7i' rel='nofollow'>3D-printable Enclosure for 7" Nextion Display</a> - The 7" display is recommended
+<div class='vspace'></div></li><li> <a target='_blank'  class='urllink' href='https://github.com/elfren/RoseEngine_SpindleAndAxis' rel='nofollow'>ELFOS Code</a> on GitHub
+<div class='vspace'></div></li><li> <a target='_blank'  class='urllink' href='https://mdfre2.colvintools.com/MSMCSv3/MSMCS.html' rel='nofollow'>ELFOS V3 User Manual</a>
+<div class='vspace'></div></li><li> <a target='_blank'  class='urllink' href='https://mdfre2.colvintools.com/' rel='nofollow'>MDF Rose Engine Library</a>
+</li></ul><div class='vspace'></div><div  style='display: none;' > 
+<h3><ins>Presentations</ins></h3>
+</div>
+<div class='vspace'></div><div  style='display: none;' > 
+<h3><ins>Other</ins></h3>
+</div>
+<div class='vspace'></div><div  style='display: none;' >  ##########  Standard Footer for all pages ########## 
+</div>
+<table border='1' width='100%' bgcolor='LightGray' ><tr><td width='100%'  valign='top'>
+<p  style='text-align: center;'> <a class='wikilink' href='https://otbok.info/index.php?n=Main.AboutThisSite'>About this Site</a>
+</p>
+<p class='vspace'><span style='font-size: 83%;'><strong>Disclaimer</strong>: eMail comments to me at <a class='urllink' href='mailto:OTBookOfKnowledge@Gmail.com' rel='nofollow'>OTBookOfKnowledge @ Gmail.com</a>. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.</span>
+</p></td></tr></table>
+</div>
+
+        </main>
+
+      </div><!--wikibody-->
+
+    </div><!--wikimid-->
+
+
+<!--PageFooterFmt-->
+    <footer id='wikifoot'>
+      <div id="wikifoot-links" class="footnav">
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.ELFOS?action=edit">Edit</a> -
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.ELFOS?action=diff">History</a> -
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.ELFOS?action=print" target="_blank">Print</a> -
+        <a href="https://otbok.info/index.php?n=Main.RecentChanges">Recent Changes</a> -
+        <a href="https://otbok.info/index.php?n=Site.Search">Search</a>
+      </div>
+      <div id="wikifoot-lastmod" class="lastmod">Page last modified on May 15, 2024, at 01:39 am</div>
+    </footer>
+<!--/PageFooterFmt-->
+    <div id="wikioverlay"></div>
+  </div><!--bodywrap-->
+
+  <script type='text/javascript' src='https://otbok.info/pub/skins/pmwiki-responsive/skin.js' async></script>
+
+<!--HTMLFooter-->
+
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl506289'},{'dcenter':'p3'},{'cp_id':'2513361'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+

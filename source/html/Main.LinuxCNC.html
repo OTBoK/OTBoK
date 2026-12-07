@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <title>OTI BoK | Main / LinuxCNC  </title>
+  <!-- Skin Copyright 2017-2024 Petko Yotov www.pmwiki.org/petko ; Skin License GNU GPLv2+ -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel='stylesheet' href='https://otbok.info/pub/skins/pmwiki-responsive/skin.css' type='text/css' />
+  <!--HTMLHeader--><script src='https://otbok.info/pub/pmwiki-darktoggle.js' 
+      data-config='{"enable":3,"label":"Color theme: ","modes":["Light","Dark","Auto"]}'></script><meta http-equiv='Content-Type' content='text/html; charset=utf-8' /><style type='text/css'><!--
+--></style>  <meta name='robots' content='index,follow' />
+<script type='text/javascript' src='https://otbok.info/pub/pmwiki-utils.js?st=1723542805'
+          data-config='{&quot;sortable&quot;:1,&quot;highlight&quot;:0,&quot;copycode&quot;:&quot;&quot;,&quot;toggle&quot;:0,&quot;localtimes&quot;:0,&quot;rediquiet&quot;:0,&quot;updrop&quot;:false,&quot;pmtoc&quot;:{&quot;Enable&quot;:1,&quot;MaxLevel&quot;:6,&quot;MinNumber&quot;:3,&quot;ParentElement&quot;:&quot;&quot;,&quot;NumberedHeadings&quot;:&quot;&quot;,&quot;EnableBacklinks&quot;:0,&quot;EnableQMarkup&quot;:0,&quot;contents&quot;:&quot;Contents&quot;,&quot;hide&quot;:&quot;hide&quot;,&quot;show&quot;:&quot;show&quot;}}' data-fullname='Main.LinuxCNC'></script>
+</head>
+<body data-group="Main" data-fullname="Main.LinuxCNC">
+  <div id="bodywrap">
+    <input id="wikileft-toggle" type="checkbox"/>
+    <label for="wikileft-toggle" id="wikileft-toggle-label"></label>
+
+    <input id="wikihead-search-toggle" type="checkbox"/>
+    <label for="wikihead-search-toggle" id="wikihead-search-toggle-label"></label>
+    <input id="wikicmds-toggle" type="checkbox"/>
+
+
+<!--PageHeaderFmt-->
+    <header id="wikihead">
+      <div id="wikihead-content">
+        <span id="wikilogo"><a href="https://otbok.info/index.php"><img src="https://ornamentalturners.com/wiki/images/OTI_Logo_Sm.png" alt="OTI BoK"/></a></span>
+        <form id="wikihead-searchform" action="https://otbok.info/index.php" method="get">
+          <span class="pmToggleDarkTheme" title="Toggle dark theme"></span>
+          <span class="headnav" id="wikihead-recent-changes-link">
+            <a href="https://otbok.info/index.php?n=Main.RecentChanges" accesskey="c">Recent Changes</a> -
+          </span>
+          <span id="wikihead-searchlink"><a href="https://otbok.info/index.php?n=Site.Search">Search</a>:</span>
+          <input type="hidden" name="n" value="Main.LinuxCNC" />
+          <input type="hidden" name="action" value="search" />
+          <input id="wikihead-searchquery" type="search" name="q" value="" class="inputbox searchbox" placeholder="Search" />
+          <input id="wikihead-searchsubmitbtn" type="submit" class="inputbutton searchbutton" value="Go" />
+        </form>
+      </div><!--wikiheadcontent-->
+    </header><!--wikihead-->
+<!--/PageHeaderFmt-->
+
+    <div id="wikimid">
+<!--PageLeftFmt-->
+      <nav id="wikisidebar">
+        <div id="wikileft">
+          <div class='PmTOCdiv'></div>
+<div class='vspace'></div><h3><a class='wikilink' href='https://otbok.info/index.php?n=Main.HomePage'>Index</a></h3>
+<p class='vspace'><a class='wikilink' href='https://otbok.info/index.php?n=Main.Template'>Template</a>  
+</p>
+<p class='vspace'  style='text-align: right;'> <span style='font-size: 83%;'><a class='wikilink' href='https://otbok.info/index.php?n=Site.SideBar?action=edit'>edit SideBar</a></span>
+</p>
+
+        </div>
+      </nav>
+<!--/PageLeftFmt-->
+
+      <div id="wikibody">
+        <main>
+<!--PageActionFmt-->
+        <label for="wikicmds-toggle" id="wikicmds-toggle-label"></label>
+        <div id='wikicmds'><ul><li class='browse'>      <a accesskey=''  rel='nofollow'  class='selflink' href='https://otbok.info/index.php?n=Main.LinuxCNC'>View</a> 
+</li><li class='edit'>      <a accesskey='e'  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.LinuxCNC?action=edit'>Edit</a>
+</li><li class='diff'>   <a accesskey='h'  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.LinuxCNC?action=diff'>History</a>
+</li><li class='print'>     <a accesskey=''  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.LinuxCNC?action=print'>Print</a>
+</li></ul>
+</div>
+<!--/PageActionFmt-->
+<!--PageTitleFmt-->
+          <div id='wikititle'>
+            <div class='pagegroup'><a href='https://otbok.info/index.php?n=Main'>Main</a> /</div>
+            <h1 class='pagetitle'>LinuxCNC </h1>
+          </div>
+<!--/PageTitleFmt-->
+
+<!--PageText-->
+<div id='wikitext'>
+<div class='vspace'></div><hr />
+<h1><span  style='color: navy;'> Overview</span></h1>
+<div class='img imgonly'><span class='frame rfloat'> <a class='urllink' href='https://OrnamentalTurners.com/wiki/images/linuxcnc_logo.png' rel='nofollow'><img width='200px' src='https://OrnamentalTurners.com/wiki/images/linuxcnc_logo.png' alt='' /></a></span></div>
+<p><a class='urllink' href='http://linuxcnc.org' rel='nofollow'>LinuxCNC</a> is a cost-effective system for controlling and coordinating complex movement of devices on an ornamental turner's machine. For example, it can easily coordinate the simultaneous movements of:
+</p>
+<div class='vspace'></div><ol><li>rotation of the spindle,
+</li><li>rotation of the rosettes (separately from the spindle),
+</li><li>movement of the cutter attached to a curvilinear slide (along the Z axis), and
+</li><li>change to the amplitude adjuster's amplitude percentage.
+</li></ol><p class='vspace'>Whilst it runs on off-the-shelf computer hardware, it must use a <a class='urllink' href='https://en.wikipedia.org/wiki/Real-time_operating_system' rel='nofollow'>real-time operating system</a> (RTOS), and Linux is the chosen option due to its stability and cost.  The computer running LinuxCNC on a RTOS is dedicated to the task of running the machine operations (and cannot also be used for web browsing, reading email, etc.).
+</p>
+<p class='vspace'>The pre-built and pre-configured downloads of LinuxCNC run on <a class='urllink' href='https://en.wikipedia.org/wiki/Debian' rel='nofollow'>Debian</a> Linux.  It runs well on the <a class='urllink' href='https://en.wikipedia.org/wiki/Raspberry_Pi' rel='nofollow'>Raspberry Pi</a> 5 single-board computer.
+</p>
+<div class='vspace'></div><h2><span  style='color: navy;'> How LinuxCNC Came About</span></h2>
+<p>LinuxCNC was developed by the U.S. <a class='urllink' href='https://www.nist.gov/' rel='nofollow'>National Institute of Standards and Technology</a> as a product then called the Enhanced Machine Controller (EMC) at the time.  Their idea was documented in the 01 November 2000 paper, "<a class='urllink' href='https://www.nist.gov/publications/use-open-source-distribution-machine-tool-controller' rel='nofollow'>Use of Open Source Distribution for a Machine Tool Controller</a>". It was designed to
+</p>
+<div class='vspace'></div><div class='indent'><em>... develop an open architecture controller for machine tools, shifting the focus of controller competition from proprietary hardware to software that runs on widely accepted platforms.</em>
+</div><p class='vspace'>The work products of US federal government employees are required to be in the public domain, so the resulting software and the report about it were duly published, including on the Internet.  
+</p>
+<p class='vspace'>At some point, the product was transferred to "industry", and is now overseen by a board of directors who coordinate changes to the <a class='urllink' href='https://en.wikipedia.org/wiki/Open-source_software' rel='nofollow'>open-source software</a> project.
+</p>
+<p class='vspace'>There is a more detailed history of LinuxCNC on Wikipedia (including how the name was changed from EMC to LinuxCNC), and at the LinuxCNC.org website.
+</p>
+<div class='vspace'></div>
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> How LinuxCNC Came Into Ornamental Turning</span></h1>
+<div class='img imgcaption'><span class='frame rfloat'> <a class='urllink' href='https://OrnamentalTurners.com/wiki/images/XZStage.png' rel='nofollow'><img width='200px' src='https://OrnamentalTurners.com/wiki/images/XZStage.png' alt='' /></a><br /><span class='caption'><strong>XY Stage</strong></span></span></div>
+<p>Both <a class='urllink' href='https://www.billooms.com/gallery.html' rel='nofollow'>Bill Ooms</a> and <a class='urllink' href='http://deweygarrett.com' rel='nofollow'>Dewey Garrett</a> used LinuxCNC in their ornamental turning machines, though they have taken different approaches.
+</p>
+<div class='vspace'></div><ul><li>Bill mounted a <a class='wikilink' href='https://otbok.info/index.php?n=Main.QuickChangeToolPost'>Quick Change Tool Post</a> (QCTP) to his X-Y stage, and that is used to hold the cutting frame which is moved along the X or Z axes (or both). The object is held on a midi-lathe.
+<div class='vspace'></div></li><li>Dewey used his X-Y stage as the headstock, moving the object around whist the cutting frame remains fixed. (Dewey has stated that he would take Bill's approach if he did it over).
+</li></ul><p class='vspace'>Bill provided his designs for his Computerized Ornamental Lathe (COrnLathe&trade;) at <a class='urllink' href='https://www.billooms.com/cornlathe/index.html' rel='nofollow'>his web site</a>.  
+</p>
+<p class='vspace'>Bill's design visualization software is not a part of the LinuxCNC system, but can be used to produce the gCode needed to produce systems on LinuxCNC.  The visualization software runs on an Apple Mac is available on GitHub (<a class='urllink' href='https://github.com/billooms/COrnLathe' rel='nofollow'>billooms / COrnLathe</a>), and has been ported to run on Windows by Jeff Hank (<a class='urllink' href='https://github.com/JeffHank1/COrnLathe-for-Windows' rel='nofollow'>JeffHank1 / COrnLathe-for-Windows</a>).
+</p>
+<div class='vspace'></div><div  style='display: none;' > 
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> Additional pictures of this device</span></h1>
+<div class='img imgonly'><img src='https://OrnamentalTurners.com/wiki/images/BeltWelder.jpg' alt='' /></div>
+</div>
+<div class='vspace'></div><div  style='display: none;' > 
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> Examples of work produced with this device</span></h1>
+</div>
+<div class='vspace'></div><div  style='display: none;' > 
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> Examples of this device in use</span></h1>
+</div>
+<div class='vspace'></div><div  style='display: none;' > 
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> Usage Notes</span></h1>
+</div>
+<div class='vspace'></div><div  style='display: none;' > 
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> How it works</span></h1>
+</div>
+<div class='vspace'></div>
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> Notes on building a LinuxCNC system</span></h1>
+<p>the <a class='urllink' href='https://linuxcnc.org/' rel='nofollow'>LinuxCNC web site</a> provides some great resources for anyone to use:
+</p>
+<div class='vspace'></div><ul><li>User and technical <a class='urllink' href='https://linuxcnc.org/docs/' rel='nofollow'>manuals</a> (the PDF versions are recommended)
+</li><li>Pre-built and pre-configured <a class='urllink' href='https://linuxcnc.org/downloads/' rel='nofollow'>downloads</a>
+</li></ul><p class='vspace'>This is really not for the faint of heart, and a good IT or electrical engineering background is very helpful (necessary?).
+</p>
+<div class='vspace'></div><h2><span  style='color: navy;'> The Hardware Stuff</span></h2>
+<p>To connect the stepper motor drivers (e.g., StepperOnline DM542T) to the computer, a <a class='urllink' href='https://en.wikipedia.org/wiki/Field-programmable_gate_array' rel='nofollow'>field-programmable gate array</a> (FPGA) board is needed.  <a class='urllink' href='https://mesanet.com/' rel='nofollow'>Mesa Electronics</a> is the primary company providing the interface cards which most people use. There are a number of types:
+</p>
+<div class='vspace'></div><ul><li>those which attach to personal computers (PCs)
+<ul><li>FPGA board installed into a PC, 
+</li><li>FPGA board attached to the PC's parallel port (if you can find an old PC with a 25-pin parallel printer port),
+</li></ul><div class='vspace'></div></li><li>those which attach to Raspberry Pis
+<ul><li>FPGA board attached directly to the Raspberry Pi (AKA, a "top hat"), or
+</li></ul><div class='vspace'></div></li><li>FPGA boards which connect to the computer (either a PC or a Raspberry Pi) via an Ethernet connection.
+</li></ul><p class='vspace'>If you choose the Ethernet-connected FPGA board, the computer and the FPGA board cannot be connected directly using an off-the-shelf Ethernet cable.  You will need to connect it to the computer via:
+</p><ul><li>a network switch, or
+</li><li>a <a class='urllink' href='https://en.wikipedia.org/wiki/Ethernet_crossover_cable' rel='nofollow'>Ethernet crossover cable</a>
+</li></ul><p class='vspace'>Generally, the Mesa board needs a break-out board (or two), and the drivers are connected to the break-out boards.  A typical configuration is shown below.
+</p>
+<div class='vspace'></div><div class='img imgcaption'><span class='frame lfloat'> <img width='100%' src='https://OrnamentalTurners.com/wiki/images/LinuxCNC_BasicSystem.png' alt='' /><br /><span class='caption'><strong>Typical LinuxCNC components</strong></span></span></div>
+<p class='vspace'>&nbsp;
+</p><h2><span  style='color: navy;'> The Software Stuff</span></h2>
+<p>Once the pieces are connected and the LinuxCNC image is installed, the FPGA card needs to be configured. This maps logical channels to the I/O pins on the card.  For Mesa's FPGA cards, the <strong>mesaflash</strong> application is used to do this.
+</p>
+<p class='vspace'>Once the channels are setup, they need to be mapped to axes.  The LinuxCNC <strong>PNCConfig</strong> program can get you started with that, but you will need to modify the .ini file afterwards.  Pay particular attention the timings (e.g., the pulses / movement as configured on the drivers).
+</p>
+<p class='vspace'>Programs for LinuxCNC are written in G-code - see <a class='wikilink' href='https://otbok.info/index.php?n=Main.GcodeForOrnamentalTurning'>G-code for Ornamental Turning</a> for the ideas that matter most for ornamental work (working from where the cutter starts, cutting curves, and inverse time feed).
+</p>
+<div class='vspace'></div><h2><span  style='color: navy;'> Customization</span></h2>
+<p>At this point, your system will work, but you may want to customize it.  That is certainly doable and the programming documentation is provided with the LinuxCNC documentation set.
+</p>
+<div class='vspace'></div><div  style='display: none;' > 
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> More Information</span></h1>
+<h3><ins>Published Articles</ins></h3>
+<ul><li><strong>Amplitude Adjusters</strong> by Al Collins. Al explains the history of amplitude adjusters and how they work, then surveys the current crop of these very useful rose engine accessories. <br class='clearboth' /> <a class='urllink' href='https://ornamentalturners.org' rel='nofollow'>Ornamental Turners International</a> Newsletter, Volume 27, No. 1 - May, 2020, pg. 16
+<div class='vspace'></div></li><li><strong>Amplitude Adjuster for an MDF Rose Engine</strong> by Rich Colvin. <br class='clearboth' /> <a class='urllink' href='https://ornamentalturners.org' rel='nofollow'>Ornamental Turners International</a> Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 23
+</li></ul><div class='vspace'></div></div><div  style='display: none;' > 
+<h3><ins>Books</ins></h3>
+</div>
+<div class='vspace'></div><div  style='display: none;' > 
+<h3><ins>Web Sites</ins></h3>
+</div>
+<div class='vspace'></div><div  style='display: none;' > 
+<h3><ins>Presentations</ins></h3>
+</div>
+<div class='vspace'></div><div  style='display: none;' > 
+<h3><ins>Other</ins></h3>
+</div>
+<div class='vspace'></div><div  style='display: none;' >  ##########  Standard Footer for all pages ########## 
+</div>
+<table border='1' width='100%' bgcolor='LightGray' ><tr><td width='100%'  valign='top'>
+<p  style='text-align: center;'> <a class='wikilink' href='https://otbok.info/index.php?n=Main.AboutThisSite'>About this Site</a>
+</p>
+<p class='vspace'><span style='font-size: 83%;'><strong>Disclaimer</strong>: eMail comments to me at <a class='urllink' href='mailto:OTBookOfKnowledge@Gmail.com' rel='nofollow'>OTBookOfKnowledge @ Gmail.com</a>. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.</span>
+</p></td></tr></table>
+</div>
+
+        </main>
+
+      </div><!--wikibody-->
+
+    </div><!--wikimid-->
+
+
+<!--PageFooterFmt-->
+    <footer id='wikifoot'>
+      <div id="wikifoot-links" class="footnav">
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.LinuxCNC?action=edit">Edit</a> -
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.LinuxCNC?action=diff">History</a> -
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.LinuxCNC?action=print" target="_blank">Print</a> -
+        <a href="https://otbok.info/index.php?n=Main.RecentChanges">Recent Changes</a> -
+        <a href="https://otbok.info/index.php?n=Site.Search">Search</a>
+      </div>
+      <div id="wikifoot-lastmod" class="lastmod">Page last modified on November 18, 2026, at 03:44 pm</div>
+    </footer>
+<!--/PageFooterFmt-->
+    <div id="wikioverlay"></div>
+  </div><!--bodywrap-->
+
+  <script type='text/javascript' src='https://otbok.info/pub/skins/pmwiki-responsive/skin.js' async></script>
+
+<!--HTMLFooter-->
+
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl506289'},{'dcenter':'p3'},{'cp_id':'2513361'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+

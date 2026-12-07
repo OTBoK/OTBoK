@@ -1,0 +1,121 @@
+(:title Curvilinear Slide / Curvilinear Apparatus :)
+
+----
+! %navy% Overview
+
+%rframe width=600px% https://OrnamentalTurners.com/wiki/images/Curvilinear2.jpg | '''Curvilinear Slide'''
+
+A Curvilinear Slide is used to make shapes that follow a template. For example, the ornamental turner could make a template that looked like a section of a gourd, and then use that template to make a gourd-shaped object on the rose engine lathe.
+
+Lindow Machine Works makes one which replaces the top slide of a Hardinge cross slide.
+
+If you go the route of an MDF rose engine, there are some really inventive people in the community who have made some that work quite well.
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+
+https://OrnamentalTurners.com/wiki/images/BeltWelder.jpg
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+
+* This YouTube video [[https://youtu.be/qQaDI-n-ndQ | Spiral Fluting an Ornament on a Rose Engine]] shows a number of things, including the use of a curvilinear slide (around 3:50 into the video).
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+----
+! %navy% Usage Notes
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+
+If you want to make your own curvilinear slide, you will need to incorporate these parts.
+
+# A lateral movement device (e.g., a screw mechanism) which can be engaged with the spindle for coordinated movement. This is similar to the leadscrew on a metal lathe.
+** You should also incorporate a way to automatically disengage this movement when a defined limit is reached. This will help ensure you do not damage your machine.
+
+# A sliding mechanism which allows for movement at a right angle to the lateral movement. This will have some form of rubber which follows the shape of a template.
+** This is attached to the top of the lateral movement screw.
+** There will also need to be a way to keep the rubber engaged with the template. Generally this is a weight attached to a cable.
+
+# A template with the designed shape.
+
+# A mechanism which can be used to advance the cutter into the object being cut. This is used to increase the depth of cut using multiple passes until the desired depth is reached.
+** This is attached to the top of the sliding mechanism.
+
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Sources for buying one
+
+* [[https://lindowmachineworks.com/lindow-rose-engine-menu/lindow-rose-engine-accessories/ | Lindow Machine Works]]
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+!!! {+Published Articles+}
+
+* '''Adding Power to the Lindow Curvilinear Slide''' by Tres Lennep. [[https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v5n2.pdf | Rose Engine News]], Volume 5, No. 2, Fall-Winter, 2014-15, pg, 17.
+
+* '''Curvilinear Follower''' by Peter Williams.  [[https://the-sot.org | The Society of Ornamental Turners]] Bulletin 142, Spring, 2020, pg. 22
+
+>>comment<<
+!!! {+Books and Papers+}
+>><<
+
+>>comment<<
+!!! {+Web Sites+}
+>><<
+
+
+!!! {+Presentations+}
+
+* In August 2026, Spencer Hamann gave a presentation for the Society of Ornamental Turners.  This is an excellent presentation covering a large number of aspects of these devices, and also shows the various approaches taken for making them. That presentation can be accessed from the SOT site, [[https://www.the-sot.org/extras/presentations.php]].
+
+* This [[https://youtu.be/p8maOdD6DYY | YouTube video]] is about curvilinear designs. It was given by Martin Strand at the 2018 Ornamental Turners International Symposium.
+
+* This [[https://youtu.be/-X4Q6N24Aag | YouTube video]] is about a rotary curvilinear design, which is a whole new level of wierd. It was given by Kenneth Newton at the 2018 Ornamental Turners International Symposium..
+
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

@@ -1,0 +1,226 @@
+(:title Making a Cutting Frame :)
+
+%rframe width=600px% https://OrnamentalTurners.com/wiki/images/CuttingFrame-Parts.png | '''Universal Cutting Frame - with Parts Labelled'''\\
+''Image courtesy [[http://billooms.com/resourceOT.html | Bill Ooms]]''
+
+Directions for making a [[OT%20-%20LanguageAndTerms.html#CuttingFrame">cutting frame]] are nicely described by [[http://billooms.com/resourceOT.html | Bill Ooms]].  Bill has done a great job outlining how to make a number of different cutting (and drilling) frames.
+
+I'm not a machinist and I don't have a milling machine, none-the-less I followed Bill's directions as best I could.  This page outlines some notes and lessons learnt from building and using my first cutting frame (a UCF) and second cutting frame (an HCF).  It also outlines changes I am making in my next one.
+
+The various parts in the picture to the right are labelled for helping to outline what is discussed.
+
+If this is your first cutting frame you are making, I recommend making a horizontal cutting frame (HCF).  Horizontal cutting is what I have done for all the pieces I've made to date, and there is a great need to ensure the cutter cuts exactly in a horizontal plane for a number of cuts (e.g., ribs along a shaft like on a shaving brush).
+
+>>comment<< ################################################
+>><<
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+-----
+!! %navy% Attachment Shank
+
+I used a bar of aluminum for this, and that worked acceptably; but I used steel in my 2d generation version to further minimize vibration at the cutter head.
+
+Interestingly, I've noted that Bill Ooms also made his 3d and 4th generation ones from steel.
+
+'''Notes for Next Generation:'''  I am considering making a single piece on a milling machine which functionally includes these parts.
+
+* Attachment Shank
+* Belt Guide Pulley Attachment Block
+* Cutter Head Extension Arm (Upper)
+
+I am also looking to make this piece from steel.
+
+>>comment<< ################################################
+>><<
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+-----
+!! %navy% Belt Guide Side & Top Pulleys
+
+I made mine using aluminum, and used skate board ball bearings.
+
+'''Lessons Learnt from the First Generation'''
+
+# Boring the '''Belt Guide Pulley''' so that it had a press fit onto the bearing was incredibly difficult.
+** If it was too tight, the bearing was constricted and did not spin easily.
+** If it was not tight enough, no amount of Loctite would keep the two joined together (and I tried both red and blue).  The pulley slid off the bearing too often.
+
+# %item value=2% The ¼" bolt used as the '''Retaining Screw''' and shaft for the bearings was not sufficiently big enough in diameter.  The pulleys would rub against the attachment shank, belt guide pulley attachment block, and the upper cutter head extension arm.
+
+# %item value=3% Using aluminum for the '''Belt Guide Pulley Attachment Block''' did not provide a sufficient base for reasonable wear-and-tear.  The screws worked loose, and had to be retightened often.  This could easily have been from all the vibration incurred by the parts which weren't well secured.
+
+# %item value=4% Skate board ball bearings worked acceptably, and are very cost effective (30 for about $12).
+
+>>comment<< ################################################
+>><<
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+-----
+%rframe width=500px% https://OrnamentalTurners.com/wiki/images/CuttingFrame-BeltGuidePulley.png | '''Cutting Frame Belt Guide Pulley'''
+!!! %navy% Changes Being Incorporated into the 2d Generation
+
+# A '''Bearing Grommet''' was turned to fit tightly into the bearing.  This is to minimize side-to-side movement of the belt guide pulley.
+** The bearing grommet has a flange which abuts against the bearing's center.
+** The flange's thickness is around '^1^'/'_16_'&quot; to hold the belt guide pulley out from the belt guide pulley attachment block.
+** The grommet fits tightly into the bearing's center, and extends just short of the complete width of the bearing.
+** The grommet has a hole thru it which accommodates the retaining screw.  I am using a #10-24 screw.
+ 
+# A '''Bearing Retaining Washer''' was turned to secure the bearing.
+** It abuts against the bearing's center.
+** Its thickness is around '^1^'/'_16_'&quot;.
+** It has a hole thru it which accommodates the retaining screw.  I am using a #10-24 screw.
+
+# A '''Bearing Retaining Set Screw''' was added to to secure the bearing to the belt guide pulley.  This is to accommodate the difficult of boring the belt guide pulley for a press fit onto the bearing. A #8-32 set screw was used, and works well.
+            
+->An alternate option recommended by Ed French is to affix the pulley to the bearing using [[https://www.loctiteproducts.com/en/products/specialty-products/specialty/loctite_threadlockerred271.html | Red Lockite'^&reg;^']].
+  
+>>comment<< ################################################
+>><<
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+-----
+%rframe width=360px% https://OrnamentalTurners.com/wiki/images/CuttingFrame-TopPulleyBearings.png | '''Bearings for Belt Guide Top Pulley'''\\
+(Sectional view)
+!!! %navy% Notes regarding the Belt Guide {+Top+} Pulley
+
+# '''{+Note+} :'''  A Belt Guide Top Pulley is not needed when making a Horizontal Cutting Frame.  The cable from the [[OT%20-%20LanguageAndTerms.html#OverheadDrive">overhead drive]] is routed through the Belt Guide Side Pulleys and around the Cutter Head.
+
+# Two bearings are used (gray parts in the picture to the right).
+
+# The '''Bearing Grommet''' has to be longer (blue part in the picture to the right).
+ 
+# A '''Spacer''' was turned to separate the bearings so that the bearings are flush with both sides of the pulley (green part in the picture to the right).
+** The spacer abuts against both bearings' centers.
+** Its thickness is around '^3^'/'_32_'&quot; to '^1^'/'_8_'&quot;.
+** It has a hole thru it which accommodates the bearing grommet.
+
+# A second '''Bearing Retaining Set Screw''' was added.  This one was put in at 180&deg; from the first one.
+
+->Again, [[https://www.loctiteproducts.com/en/products/specialty-products/specialty/loctite_threadlockerred271.html | Red Lockite'^&reg;^']] is a great alternate way to affix the pulley to the bearings.
+
+>>comment<< ################################################
+>><<
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+-----
+!! %navy% Belt Guide Side Pulley Attachment Block
+
+I used a block of aluminum for this, and that worked acceptably, but I did find that the screws used as axles for the belt guide pulleys worked loose and had to be retightened often.  When I build a replacement UCF, I will be using a block of steel to enable better screw holding.
+
+'''Notes for Next Generation:'''  I am considering making a single piece on a milling machine which includes these parts.
+
+* Attachment Shank
+* Belt Guide Pulley Attachment Block
+* Cutter Head Extension Arm (Upper)
+
+I am also looking to make this piece from steel.
+
+>>comment<< ################################################
+>><<
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+-----
+%rframe width=185px% https://OrnamentalTurners.com/wiki/images/Cutter%20Head.png | '''Cutter Head'''\\
+with ⅛" thru hole on the axis
+
+!! %navy% Cutter Head
+
+Bill made his from brass, but I used cold rolled steel.  Mine doesn't look as nice as I don't have the contrasting color of the brass against the aluminum.  But it works fine.
+
+'''Lessons Learnt from the First Generation'''
+
+# The shaft on the cutter head was increased from ⅛" to ¼". This was to give it more resilience as the first on wore out too fast.
+
+'''Lessons Learnt from the Second Generation'''
+
+# A ⅛" thru hole was drilled thru the axle for the cutter head.  This allows for using the cutting frame as an internal cutting frame.
+
+>>comment<< ################################################
+>><<
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+-----
+!! %navy% Cutter Notes
+
+(:table border=1 width=100%:)
+(:cellnr width=10% bgcolor="Moccasin" align="center" valign="bottom":)
+'''Cutter\\
+Rod\\
+Diameter'''
+(:cell width=90% bgcolor="Moccasin"align="center" valign="bottom":)
+'''Comments'''
+(:cellnr valign="middle" align="center":)
+'^1^'/'_8_'"
+(:cell valign="top":)
+* Some turners prefer a ⅛" rod for the cutters.  This is the size cutters Wade Wendorf puts into his cutting frames.
+
+* Drill a #30 (0.1285&quot;) thru hole to make changing the cutter easier.
+* Use #6-32 set screws to retain the cutter.
+** Drill the hole for tapping using a #36 drill, giving 75% coverage.
+(:cellnr valign="middle" align="center":)
+'^3^'/'_16_'"
+(:cell valign="top":)
+* I have always preferred to use '^3^'/'_16_'" rod for the cutters.
+
+* Drill a #12 (0.1890&quot;) thru hole to make changing the cutter easier.
+* Use #8-32 set screws to retain the cutter.
+** Drill the hole for tapping using a #29 drill, giving 75% coverage.
+(:cellnr valign="middle" align="center":)
+6 mm
+(:cell valign="top":)
+* Ed French recommends using 6 mm rod for the cutters.
+** Collet reducers can be used to hold smaller cutters in the cutting frame.  Amana Tool makes [[https://www.amanatool.com/products/router-bits/router-bit-parts-accessories/high-precision-router-collet-reducers.html?rb_diameter=3968&rb_shank=2987 | this one]] for holding ⅛" bits.
+** Pre-sharpened cutters are available from sites like Amazon and Alibaba.  Look for bits with ends which have a 0.2mm diameter.
+
+* Drill a B sized (0.2380&quot; / 6.0432 mm) thru hole to make changing the cutter easier.
+* Use #8-32 set screws to retain the cutter.
+** Drill the hole for tapping using a #29 drill, giving 75% coverage.
+(:tableend:)
+
+>>comment<< ################################################
+>><<
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+-----
+!! %navy% Cutter Head Extension Arms
+
+I used a bar of aluminum for this, and that worked acceptably.   And this is what I'm using in my 2d generation version.  But I've noted that Bill Ooms made his 3d and 4th generation ones from steel to further minimize vibration at the cutter head.
+
+'''Notes for Next Generation:'''  I am considering making a single piece on a milling machine which functionally includes these parts.
+
+* Attachment Shank
+* Belt Guide Pulley Attachment Block
+* Cutter Head Extension Arm (Upper)
+
+I am also looking to make this piece from steel.
+
+
+>>comment<< ################################################
+>><<
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+-----
+!! %navy% Tool Holder
+
+There are basically two options here :
+
+(:table border=0 width=100%:)
+(:cellnr width=25% align="left" valign="middle":)
+For a horizontal cutting frame (HCF) or vertical cutting frame (VCF), use a quick change tool holder.
+(:cell width=25% align="left" valign="middle":)
+%rframe width=600px% https://OrnamentalTurners.com/wiki/images/QCToolHolder.png | ''Image courtesy [[https://littlemachineshop.com | LittleMachineShop.com]]''
+(:cell width=25% align="left" valign="middle":)
+For a universal cutting frame (UCF), use a boring tool holder.
+(:cell width=25% align="left" valign="middle":)
+%rframe width=600px% https://OrnamentalTurners.com/wiki/images/QCBoringBarHolder.png | ''Image courtesy [[https://littlemachineshop.com | LittleMachineShop.com]]''
+(:tableend:)
+

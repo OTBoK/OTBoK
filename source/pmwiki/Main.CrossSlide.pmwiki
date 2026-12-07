@@ -1,0 +1,189 @@
+(:title Cross Slide :)
+
+----
+! %navy% Overview
+%rframe width=250px% https://OrnamentalTurners.com/wiki/images/HardingeCrossSlide.jpeg | '''Hardinge Cross Slide'''
+To get the cutting frame or Drill Spindle in the right position for cutting, it is held in a quick change tool post bolted to a cross slide (sometimes called a "table" or an X-Z Table).
+
+All metal lathes have a cross slide built into the bed of the lathe (these usually have a compound slide added). Wood lathes don't have a cross slide; instead they have a fixed tool rest.
+
+Milling machines also have cross slides as an integral part. In both cases, the cross slide allows very precise alignment of the cutting tool with the object being formed.
+
+In some applications (e.g., milling), the cross slide would be called an X-Y table, but when used on a lathe, the directions are as diagrammed in the drawing on the lower right, "Lathe Axes". This is because the part being turned on the lathe would be on its side (so the cross slide is sometimes called an X-Z table).
+
+%rframe width=300px% https://OrnamentalTurners.com/wiki/images/Axes.png | '''Lathe Axes'''
+
+* '''X axis''' - used to denote movements perpendicular to the axis of turning, and on the horizontal plane.
+** These movements are made using the Cross Slide.
+
+* '''Y axis''' - used to denote movements perpendicular to the axis of turning, and on the vertical plane.
+** Movements in this direction are made using the [[quick change tool post]], but really these movements are only to change the way the tool engages with the object.
+** Generally, the tool is aligned so that the cutting edge is at the exact center of the object (especially when working on the end of the object).
+
+* '''Z axis''' - moving towards, or away from, the headstock of the lathe. These movements are along the axis of turning.
+** These movements are made using the Cross Slide.
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+----
+%rframe width=250px% https://OrnamentalTurners.com/wiki/images/CrossSlide.png | '''Cross Slide'''\\
+Image courtesy of\\
+[[https://littlemachineshop.com | LittleMachineShop.com]]
+
+The quality of a cross slide can vary greatly, and the better the quality, the higher the cost (we all know the old adage, "you get what you pay for"). The Hardinge cross slide is very well built and works greatly, but that comes at a high cost. You can find a used Hardinge cross slide, and the used ones are potentially a good value. In 2018, one that is in good shape was in the $2,500 range.
+
+With a typical cross slide, the top slide is locked at a right angle (90°) to the bottom slide. The top slide moves along the X axis, the bottom slide along the Z axis. The Hardinge slide allows the user to adjust this relationship. The top slide can be rotated relative to the bottom slide. (On a metal lathe, this is accomplished by a 3rd slide above the bottom two.)
+
+There are some operations where this rotation may be useful. One ornamental turner told me he used it for a cutting operation that was not achievable otherwise. But, you can start with the one shown at the right, and upgrade to the Hardinge later.
+
+A good source for buying a decent, beginner-level cross slide for the person getting started (and a quick change tool post) is LittleMachineShop.com. A starter-level cross slide is :
+
+* Part number 2008 - X-Y Table Assembly
+
+This is the one shown above on the right.
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+-----
+The tool being held in the cross slide receives downward force from the pressure the object's rotation places on the cutting tool. However, when using a cutting frame or a Drill Spindle in ornamental turning, the cross slide does not receive as much pressure as it would when using fixed tools or on metal lathes. Thusly, the cross slides on starter-level ornamental lathes do not have to be as rugged, and usually have a larger range of movement in the Z axis.
+
+%comment% ########################################################################
+%comment% ### Additional pictures of this device
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+
+https://OrnamentalTurners.com/wiki/images/BeltWelder.jpg
+>><<
+
+%comment% ########################################################################
+%comment% ### Examples of work produced with this device
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+%comment% ########################################################################
+%comment% ### Examples of this device in use
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+>><<
+
+%comment% ########################################################################
+%comment% ### Usage Notes
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+>><<
+
+%comment% ########################################################################
+%comment% ### How it works
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+>><<
+
+%comment% ########################################################################
+%comment% ### Notes on making one
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+>><<
+
+%comment% ########################################################################
+%comment% ### Notes on working on one
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on working on one
+
+%rframe width=400px% https://OrnamentalTurners.com/wiki/images/Spanner2.png | '''Adjustable Pin Spanner Tool Set'''
+%lframe width=400px% https://OrnamentalTurners.com/wiki/images/HardingeCrossSlide2.png | '''Hardinge Compound Cross Slide'''
+Some cross sides need a pin spanner to remove parts. For example, the parts noted with red arrows on the Hardinge compound cross slide shown to the left need such a tool to remove.
+
+[[https://stupidsimple.tools/ | Stupid Simple Tools]] makes the [[https://stupidsimple.tools/products/precision-spanner-wrench | set shown to the right]].  This allows for the correctly sized pin to be used (either metric or imperial sized), and makes the operation quite simpler.  The noted tool set is available from Amazon for a reasonable price.
+
+Snap ring pliers with replaceable tips may seem like a good option but the pin spanner is a far better solution as the snap ring pliers will probably damage the part.
+
+
+There are also some great articles and presentations noted below which are worth considering.
+
+%comment% ########################################################################
+%comment% ### Sources for buying one
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Sources for buying one
+
+* [[https://lindowmachineworks.com/lindow-rose-engine-menu/lindow-rose-engine-accessories/ | Lindow Machine Works]]
+
+* [[https://littlemachineshop.com | LittleMachineShop.com]]
+
+%comment% ########################################################################
+%comment% ### More information
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+!!! {+Published Articles+}
+
+* '''Aligning the Hardinge Slide Rest On A L-W Rose Engine''' by Brian Clarry. [[https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v2n1.pdf | LW Rose Engine News]], Volume 2, No. 1 - Spring-Summer, 2011, pg. 4
+
+* '''[[https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf | Lindow Rose Engine Alignment Procedures]]''', Section 4, pg. 1
+
+* '''Slide Rest Construction Project:  Engine Turning with a Cross Slide''', by Steve White.[[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 19, No. 1 - Spring, 2012, pg. 7
+
+
+
+>>comment<<
+!!! {+Books and Papers+}
+>><<
+
+>>comment<<
+!!! {+Web Sites+}
+>><<
+
+
+!!! {+Presentations+}
+
+* Fine tuning the cross slide is recommended, especially if you opt for a starter-level one. This video, [[https://youtu.be/_NBjSVNUw70 | Lathe Adjustments - Fine Tuning]], outlines how to do this on a hobbyist metal lathe, and the approach works well for this cross slide also. These instructions are worth following.
+
+* This video, [[https://youtu.be/bCjgqgjpOfY | Hardinge Cross Slide - Care & Adjustments]], is about refurbishing and fine tuning the Hardinge cross slide. It was given by David Lindow at the 2018 Ornamental Turners International Symposium.
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

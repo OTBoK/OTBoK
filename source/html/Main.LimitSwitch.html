@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <title>OTI BoK | Main / Limit Switch  </title>
+  <!-- Skin Copyright 2017-2024 Petko Yotov www.pmwiki.org/petko ; Skin License GNU GPLv2+ -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel='stylesheet' href='https://otbok.info/pub/skins/pmwiki-responsive/skin.css' type='text/css' />
+  <!--HTMLHeader--><script src='https://otbok.info/pub/pmwiki-darktoggle.js' 
+      data-config='{"enable":3,"label":"Color theme: ","modes":["Light","Dark","Auto"]}'></script><meta http-equiv='Content-Type' content='text/html; charset=utf-8' /><style type='text/css'><!--
+--></style>  <meta name='robots' content='index,follow' />
+<script type='text/javascript' src='https://otbok.info/pub/pmwiki-utils.js?st=1723542805'
+          data-config='{&quot;sortable&quot;:1,&quot;highlight&quot;:0,&quot;copycode&quot;:&quot;&quot;,&quot;toggle&quot;:0,&quot;localtimes&quot;:0,&quot;rediquiet&quot;:0,&quot;updrop&quot;:false,&quot;pmtoc&quot;:{&quot;Enable&quot;:1,&quot;MaxLevel&quot;:6,&quot;MinNumber&quot;:3,&quot;ParentElement&quot;:&quot;&quot;,&quot;NumberedHeadings&quot;:&quot;&quot;,&quot;EnableBacklinks&quot;:0,&quot;EnableQMarkup&quot;:0,&quot;contents&quot;:&quot;Contents&quot;,&quot;hide&quot;:&quot;hide&quot;,&quot;show&quot;:&quot;show&quot;}}' data-fullname='Main.LimitSwitch'></script>
+</head>
+<body data-group="Main" data-fullname="Main.LimitSwitch">
+  <div id="bodywrap">
+    <input id="wikileft-toggle" type="checkbox"/>
+    <label for="wikileft-toggle" id="wikileft-toggle-label"></label>
+
+    <input id="wikihead-search-toggle" type="checkbox"/>
+    <label for="wikihead-search-toggle" id="wikihead-search-toggle-label"></label>
+    <input id="wikicmds-toggle" type="checkbox"/>
+
+
+<!--PageHeaderFmt-->
+    <header id="wikihead">
+      <div id="wikihead-content">
+        <span id="wikilogo"><a href="https://otbok.info/index.php"><img src="https://ornamentalturners.com/wiki/images/OTI_Logo_Sm.png" alt="OTI BoK"/></a></span>
+        <form id="wikihead-searchform" action="https://otbok.info/index.php" method="get">
+          <span class="pmToggleDarkTheme" title="Toggle dark theme"></span>
+          <span class="headnav" id="wikihead-recent-changes-link">
+            <a href="https://otbok.info/index.php?n=Main.RecentChanges" accesskey="c">Recent Changes</a> -
+          </span>
+          <span id="wikihead-searchlink"><a href="https://otbok.info/index.php?n=Site.Search">Search</a>:</span>
+          <input type="hidden" name="n" value="Main.LimitSwitch" />
+          <input type="hidden" name="action" value="search" />
+          <input id="wikihead-searchquery" type="search" name="q" value="" class="inputbox searchbox" placeholder="Search" />
+          <input id="wikihead-searchsubmitbtn" type="submit" class="inputbutton searchbutton" value="Go" />
+        </form>
+      </div><!--wikiheadcontent-->
+    </header><!--wikihead-->
+<!--/PageHeaderFmt-->
+
+    <div id="wikimid">
+<!--PageLeftFmt-->
+      <nav id="wikisidebar">
+        <div id="wikileft">
+          <div class='PmTOCdiv'></div>
+<div class='vspace'></div><h3><a class='wikilink' href='https://otbok.info/index.php?n=Main.HomePage'>Index</a></h3>
+<p class='vspace'><a class='wikilink' href='https://otbok.info/index.php?n=Main.Template'>Template</a>  
+</p>
+<p class='vspace'  style='text-align: right;'> <span style='font-size: 83%;'><a class='wikilink' href='https://otbok.info/index.php?n=Site.SideBar?action=edit'>edit SideBar</a></span>
+</p>
+
+        </div>
+      </nav>
+<!--/PageLeftFmt-->
+
+      <div id="wikibody">
+        <main>
+<!--PageActionFmt-->
+        <label for="wikicmds-toggle" id="wikicmds-toggle-label"></label>
+        <div id='wikicmds'><ul><li class='browse'>      <a accesskey=''  rel='nofollow'  class='selflink' href='https://otbok.info/index.php?n=Main.LimitSwitch'>View</a> 
+</li><li class='edit'>      <a accesskey='e'  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.LimitSwitch?action=edit'>Edit</a>
+</li><li class='diff'>   <a accesskey='h'  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.LimitSwitch?action=diff'>History</a>
+</li><li class='print'>     <a accesskey=''  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.LimitSwitch?action=print'>Print</a>
+</li></ul>
+</div>
+<!--/PageActionFmt-->
+<!--PageTitleFmt-->
+          <div id='wikititle'>
+            <div class='pagegroup'><a href='https://otbok.info/index.php?n=Main'>Main</a> /</div>
+            <h1 class='pagetitle'>Limit Switch </h1>
+          </div>
+<!--/PageTitleFmt-->
+
+<!--PageText-->
+<div id='wikitext'>
+<div class='vspace'></div><hr />
+<h1><span  style='color: navy;'> Overview</span></h1>
+<p>A <strong>limit switch</strong> sits near the end of a slide's travel, and is pressed by the slide (or a stop fixed to it) when the slide gets there.  On a machine moved by motors, it tells the controller to stop before the slide runs into the end of its travel, the chuck, or the work.
+</p>
+<p class='vspace'>This matters because a <a class='wikilink' href='https://otbok.info/index.php?n=Main.StepperMotor'>stepper motor</a> does not know where the slide is.  If it is told to go too far, it keeps pushing:  it may bend or break something, and once it slips, the controller no longer knows where the slide is.
+</p>
+<p class='vspace'>The usual kind for ornamental turning is a small mechanical microswitch, often with a roller on its lever.  Magnetic (reed), inductive proximity and optical switches are also used.
+</p>
+<div class='vspace'></div>
+<table border='0' width='100%' ><tr><td width='40%'  valign='top'>
+<hr />
+</td><td  valign='top'>
+<p>&nbsp;
+</p></td></tr></table>
+<p><a id='NCvsNO'></a>
+</p><h2><span  style='color: navy;'> Normally Closed or Normally Open</span></h2>
+<p>A switch's contacts are either:
+</p><ul><li><strong>Normally closed (NC)</strong> - closed until the switch is pressed;  pressing it opens the circuit.
+</li><li><strong>Normally open (NO)</strong> - open until the switch is pressed;  pressing it closes the circuit.
+</li></ul><p class='vspace'><strong>Normally closed is the safer choice.</strong>  With NC, a broken wire, a loose plug or a switch that has been unplugged looks just like a pressed switch, so the machine stops and the fault is found at once.  With NO, a broken wire looks like a switch that has not been pressed:  the machine runs on as if all is well, and the switch silently does nothing - until the slide runs into the end.
+</p>
+<div class='vspace'></div><ul><li><span  style='color: red;'>Test each limit switch after fitting it, and after any change to its wiring.</span>  Press it by hand, or move the slide slowly onto it, and check the controller stops.
+</li></ul><div class='vspace'></div>
+<table border='0' width='100%' ><tr><td width='40%'  valign='top'>
+<hr />
+</td><td  valign='top'>
+<p>&nbsp;
+</p></td></tr></table>
+<p><a id='SeveralSwitches'></a>
+</p><h2><span  style='color: navy;'> More Than One Switch on an Axis</span></h2>
+<p>A slide usually needs a switch at each end.  There are two ways to connect them:
+</p><ul><li><strong>Both on one input.</strong>  NC switches are wired in series (any one opening the circuit trips it);  NO switches in parallel (any one closing it trips it).  This uses only one input, but the controller cannot tell which end was reached, so it cannot tell which way is safe to move.  Usually there is a way to override the limits so the slide can be moved off the switch by hand - in the right direction.
+</li><li><strong>One input for each end</strong> (a <em>minimum</em> and a <em>maximum</em> switch).  The controller knows which end was reached, so it can let the slide move away from that end only.
+</li></ul><div class='vspace'></div>
+<table border='0' width='100%' ><tr><td width='40%'  valign='top'>
+<hr />
+</td><td  valign='top'>
+<p>&nbsp;
+</p></td></tr></table>
+<h2><span  style='color: navy;'> Placing Them</span></h2>
+<ul><li>Place each switch so it trips with some travel to spare:  the slide needs a little distance to stop, more at higher speeds.
+</li><li>Mount it so the slide cannot carry on past and break the switch - most switches allow only a little travel after they trip.
+</li><li>Keep limit switch wires away from stepper motor wires, or use shielded cable.  Long switch wires running beside motor wires can pick up electrical noise and trip the switch when nothing has touched it.
+</li></ul><p class='vspace'>A <strong>home switch</strong> looks the same, but is used to find a known starting position, not to stop the slide.  One switch can do both jobs on some controllers.
+</p>
+<p class='vspace'><span  style='display: none;'> ########################################################################</span>
+<span  style='display: none;'> ### Additional pictures of this device</span>
+<span  style='display: none;'> ########################################################################</span>
+</p><div  style='display: none;' > 
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> Additional pictures of this device</span></h1>
+</div>
+<p class='vspace'><span  style='display: none;'> ########################################################################</span>
+<span  style='display: none;'> ### Examples of this device in use</span>
+<span  style='display: none;'> ########################################################################</span>
+</p><div  style='display: none;' > 
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> Examples of this device in use</span></h1>
+</div>
+<p class='vspace'><span  style='display: none;'> ########################################################################</span>
+<span  style='display: none;'> ### More Information</span>
+<span  style='display: none;'> ########################################################################</span>
+</p>
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1><span  style='color: navy;'> More Information</span></h1>
+<div  style='display: none;' > 
+<h3><ins>Published Articles</ins></h3>
+</div>
+<div class='vspace'></div><div  style='display: none;' > 
+<h3><ins>Books and Papers</ins></h3>
+</div>
+<div class='vspace'></div><h3><ins>Web Sites</ins></h3>
+<ul><li>More information is available on Wikipedia at <a class='urllink' href='https://en.wikipedia.org/wiki/Limit_switch' rel='nofollow'>Limit Switch</a>.
+</li></ul><div class='vspace'></div><div  style='display: none;' > 
+<h3><ins>Presentations</ins></h3>
+</div>
+<div class='vspace'></div><div  style='display: none;' > 
+<h3><ins>Other</ins></h3>
+</div>
+<div class='vspace'></div><div  style='display: none;' >  ##########  Standard Footer for all pages ########## 
+</div>
+<table border='1' width='100%' bgcolor='LightGray' ><tr><td width='100%'  valign='top'>
+<p  style='text-align: center;'> <a class='wikilink' href='https://otbok.info/index.php?n=Main.AboutThisSite'>About this Site</a>
+</p>
+<p class='vspace'><span style='font-size: 83%;'><strong>Disclaimer</strong>: eMail comments to me at <a class='urllink' href='mailto:OTBookOfKnowledge@Gmail.com' rel='nofollow'>OTBookOfKnowledge @ Gmail.com</a>. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.</span>
+</p></td></tr></table>
+</div>
+
+        </main>
+
+      </div><!--wikibody-->
+
+    </div><!--wikimid-->
+
+
+<!--PageFooterFmt-->
+    <footer id='wikifoot'>
+      <div id="wikifoot-links" class="footnav">
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.LimitSwitch?action=edit">Edit</a> -
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.LimitSwitch?action=diff">History</a> -
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.LimitSwitch?action=print" target="_blank">Print</a> -
+        <a href="https://otbok.info/index.php?n=Main.RecentChanges">Recent Changes</a> -
+        <a href="https://otbok.info/index.php?n=Site.Search">Search</a>
+      </div>
+      <div id="wikifoot-lastmod" class="lastmod">Page last modified on November 17, 2026, at 09:06 pm</div>
+    </footer>
+<!--/PageFooterFmt-->
+    <div id="wikioverlay"></div>
+  </div><!--bodywrap-->
+
+  <script type='text/javascript' src='https://otbok.info/pub/skins/pmwiki-responsive/skin.js' async></script>
+
+<!--HTMLFooter-->
+
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl506289'},{'dcenter':'p3'},{'cp_id':'2513361'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+

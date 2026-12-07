@@ -1,0 +1,124 @@
+(:title Reciprocator :)
+
+----
+! %navy% Overview
+%rframe width=350px% [[https://OrnamentalTurners.com/wiki/images/Waveforms.png | https://OrnamentalTurners.com/wiki/images/Waveforms.png]] | [-Image courtesy Omegatron\\
+[[https://commons.wikimedia.org/w/index.php?curid=343520 | Own work CC BY-SA 3.0]]-]
+A reciprocator is used to produce a wave pattern along the object.
+
+>>comment<<
+%lframe width=150px% [[https://OrnamentalTurners.com/wiki/images/Radial%20Recip.png | https://OrnamentalTurners.com/wiki/images/Radial%20Recip.png]] | '''Radial Reciprocation\\
+of Square Wave on\\
+an Object's End'''
+>><<
+
+Typically, this is a mechanical device which causes the reciprocation to happen, and produces a sinusoidal pattern along the side of a cylinder or taper (i.e., the Z axis). Such a movement is expected based on the design of the mechanical devices involved.
+
+Some automation system (e.g., [[ELFOS]] &amp; [[Linux CNC | LinuxCNC]]) are used to produce this motion using stepper motors.  This approach opens up movement which can also produce square, triangle, and sawtooth waveforms.  These also allow for the reciprocation to be on the linear axis instead of the rotary axis.
+
+The basket weave pattern is typically done using such a device.
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+
+These pictures of completed pieces were provided by the Plumier Foundation, and are excellent examples of work by David & Christian Lindow. (Thanks due especially to Becky Lindow for the excellent photography.)
+
+(:table border=0 width=100%:)
+(:cellnr width=50% valign="bottom":)
+%cframe  width=350px% [[https://OrnamentalTurners.com/wiki/images/ReciprocatorExample-09.jpg | https://OrnamentalTurners.com/wiki/images/ReciprocatorExample-09.jpg]]
+(:cell width=50% valign="bottom":)
+%cframe  width=350px% [[https://OrnamentalTurners.com/wiki/images/ReciprocatorExample-23.jpg | https://OrnamentalTurners.com/wiki/images/ReciprocatorExample-23.jpg]]
+(:tableend:)
+
+[[Additional examples]] ...
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+
+* [[https://youtu.be/7VA-Y6qAlmo | Holtzapffel No. 2195 Ornamental Turning Lathe with Reciprocator]] - YouTube video from the Plumier Foundation
+
+* [[https://youtu.be/Q8rf_7DHaQI | Reciprocator Making a Basket Weave Pattern on Holtzapffel No. 2195 Ornamental Turning Lathe]] - YouTube video from the Plumier Foundation
+
+* [[https://youtu.be/g466Yo4-04A | Holtzapffel Ornamental Turning Lathe with Rear Mounted Reciprocator]] - YouTube video from the Plumier Foundation
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+
+The headstock is locked in place and does not rock or pump. Instead, the movement consists of these two activities:
+
+# the spindle is rotated clockwise and counter-clockwise in a back-and-forth, reciprocal motion whilst
+# the cutter is moved along an axis (i.e., propelled along by a linear slide) and
+
+'''{+Key note+}:''' the movement of the spindle is driven by the rotation of the leadscrew used for linear movement of the cutter. This is the opposite of other activities like threading where the spindle drives the leadscrew.
+
+David Lindow gave a great presentation on how this device works for The Society of Ornamental Turners in February, 2022. The video of that presentation is available at that group's web site. You will probably need to be a member to get access to the video, but joining the SOT is great idea anyway.
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+!!! {+Published Articles+}
+
+* '''Basket Weave Pattern on a Reciprocator''' by Frank Dorion and Christian Lindow.
+** [[http://ornamentalturners.org/ | Ornamental Turners International]] Newsletter, Volume 28, No. 2 - December, 2021
+** [[https://the-sot.org/ | The Society of Ornamental Turners]] Bulletin 147, Autumn, 2022, pg. 10
+
+* [[Sine Wave Rosette and Reciprocation Patterns on the End of a Piece]], by Roy Lindley.  Published in the OTI Newsletter, 2025 Vol 31 No 2, and re-posted to the OTBoK.
+
+
+!!! {+Books and Papers+}
+
+* [[http://www.ornamentalturning.co.uk/book_list.htm | John Edwards]] compiled a great amount of information about this device in {+Hotzapffel, Volume VI+}.
+
+
+!!! {+Web Sites+}
+
+* Tim Krause created one for his [[https://lwmcnc.com/cnc-systems/past-models/ornamental-mills/ | Legacy Ornamental Mill]], and has documented the results on [[http://www.artscopes.com/legacyornamentalmill/tools/waveattachment/waveattachment.html | his web site]].
+
+
+!!! {+Presentations+}
+
+* '''Len Schrock on Wave Work using a reciprocating chuck''' by Len Schrock.  2000 OTI Symposium (Kennebunkport, ME)
+* Scott Barrett gave a demonstration to the club about his reciprocator.  The recording for this video is in the member meeting videos, August 2023.
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

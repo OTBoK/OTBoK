@@ -1,0 +1,106 @@
+(:title Medallion Engine :)
+
+----
+! %navy% Overview
+A Medallion Engine is used to carve a pre-defined image into a different piece. At the U.S. Mint, this process is used to take an artist's design, and make a master die. That master die is then used for coin making.
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+Al Collins developed a Medallion Engine for the MADE Ornamental Rose Engine Lathe which can be used to take a design, and copy it onto wood. Two very fine examples of the work are below.
+
+(:table border=0 width=100%:)
+(:cellnr width=50%:)
+%cframe width=350px% [[https://OrnamentalTurners.com/wiki/images/MedallionIndianHeadCent.png | https://OrnamentalTurners.com/wiki/images/MedallionIndianHeadCent.png]] | '''Indian Head Cent\\
+African Blackwood'''
+(:cell width=50%:)
+%cframe width=350px% [[https://OrnamentalTurners.com/wiki/images/MedallionIndianHeadNickel.png | https://OrnamentalTurners.com/wiki/images/MedallionIndianHeadNickel.png]] | '''Indian Head Nickel\\
+African Blackwood'''
+(:tableend:)
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+These are beautiful pieces in and of themselves, but the machine Al made to make these is equally amazing. It is a beautiful addition to a machine that is already amazing! Al described how it works below:
+
+The upper left arm has an adjustable spring to activate the arms. There are 2 separate screws with a gear on each to activate the slides. There are 2 chucks, for the stylus and cutter, that are adjustable for amplitude. The gears are changeable to reduce or increase the speed of travel of the slide plates.This change in ratio typically reduces the size of the work in relation to the pattern. There are gears for 1:1 (same size), 1/3 reduction, and 1/2 reduction. If the gears are reversed, it increases the size of the work with the same ratios.
+
+%cframe width=100pct% [[https://OrnamentalTurners.com/wiki/images/MedallionEngine1.jpg | https://OrnamentalTurners.com/wiki/images/MedallionEngine1.jpg]]
+
+The gears on the headstock plate are arranged so that the 2 spindles rotate counter-clockwise at the same rate of speed. The drive shaft goes thru the sliderest and receives a worm (lower right).
+
+%cframe width=100pct% [[https://OrnamentalTurners.com/wiki/images/MedallionEngine2.jpg | https://OrnamentalTurners.com/wiki/images/MedallionEngine2.jpg]]
+
+The drive shaft and worm engages the worm wheel which in turn activates the bevel gears on the back shaft. The bevel gear on the back shaft is disengaged for set up. Once the set up is completed and depth of cut achieved, the bevel gear is engaged with the other bevel gear which sets the slides in motion. With the worm gear on the left of the worm, the slides travel left to right (my preference). If I put the worm gear on the right, the slides travel right to left.
+
+%cframe width=100pct% [[https://OrnamentalTurners.com/wiki/images/MedallionEngine3.jpg | https://OrnamentalTurners.com/wiki/images/MedallionEngine3.jpg]]
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+>>comment<<
+!!! {+Published Articles+}
+
+* '''Amplitude Adjuster for an MDF Rose Engine''' by Rich Colvin. [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 23
+>><<
+
+>>comment<<
+!!! {+Books and Papers+}
+>><<
+
+>>comment<<
+!!! {+Web Sites+}
+>><<
+
+!!! {+Presentations+}
+
+* '''Fred Armbruster discusses a medallion chuck and creating medallions''' by Fred Armbruster. 2000 OTI Symposium (Kennebunkport, ME)
+
+* '''Michael Brooks from Great Britain and the SOT, on a medallion lathe he restored''' by Michael Brooks. 1997 OTI Symposium (Portsmouth, NY)
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

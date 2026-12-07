@@ -1,0 +1,168 @@
+(:title Cable Welding Jig :)
+
+>>comment<<  **********************************
+*** Overview 
+**************************************************
+>><<
+----
+! %navy% Overview
+
+%rframe width=200px% [[https://OrnamentalTurners.com/wiki/images/BeltWelder-2.jpg | https://OrnamentalTurners.com/wiki/images/BeltWelder-2.jpg]] | '''Cable Welding Jig'''
+
+A forum user (who goes by "Sherweld") posted directions on the [[ http://ornamentalturners.com/forums/index.php | Ornamental Turners International forum ]] for a jig that makes it much easier to weld the cable into a continuous loop.  The picture to the right shows the ends being held in this jig, and are shown just before they were melted and joined. Melting the ends to join them is done using a soldering iron.
+
+I made one of these jigs from a scrap piece of walnut and parts I bought at the local hardware store.  The metal parts cost less than $10.
+
+I've used this a number of times, and it has never failed me.
+
+A 3D-printed option is also shown below.
+
+>>comment<<  **********************************
+** Additional pictures of this device
+**************************************************
+>><<
+>>comment<< 
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+
+%center% %height=300px% [[https://OrnamentalTurners.com/wiki/images/BeltWelder-2.jpg | https://OrnamentalTurners.com/wiki/images/BeltWelder-2.jpg]]
+>><<
+
+>>comment<<  **********************************
+*** Examples of work produced with this device 
+**************************************************
+>><<
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+>>comment<<  **********************************
+*** Examples of this device in use 
+**************************************************
+>><<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+(:table border=0 width=100%:)
+(:cellnr width=50% style="text-align: center;" :) %height=300px% [[https://OrnamentalTurners.com/wiki/images/BeltWelder-4.jpg | https://OrnamentalTurners.com/wiki/images/BeltWelder-4.jpg]]
+(:cell style="text-align: center;" :) %height=300px% [[https://OrnamentalTurners.com/wiki/images/BeltWelder-3.jpg | https://OrnamentalTurners.com/wiki/images/BeltWelder-3.jpg]]
+(:tableend:)
+
+>>comment<<  **********************************
+*** Usage Notes 
+**************************************************
+>><<
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+>><<
+
+>>comment<<  **********************************
+*** How it works 
+**************************************************
+>><<
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+>><<
+
+>>comment<<  **********************************
+*** Notes on making one 
+**************************************************
+>><<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+
+!! %navy% Original, Made Using Wood
+(:table border=0 width=100%:)
+(:cellnr width=50% style="text-align: center;" :) 
+%center% %height=300px% [[https://OrnamentalTurners.com/wiki/images/BeltWelder-1.jpg | https://OrnamentalTurners.com/wiki/images/BeltWelder-1.jpg]]
+(:cell style="text-align: center;" :) 
+%center% [[https://OrnamentalTurners.com/wiki/images/BeltWelder.jpg | https://OrnamentalTurners.com/wiki/images/BeltWelder.jpg]]
+(:tableend:)
+
+!! %navy% 3D-printed Version
+With this version, you need to swap out the cable holders, based on the cable you are wanting to splice.  The ones shown below in the picture in 
+* %blue% blue for cables with metric diameters, %black% and 
+* %red% red for cable with imperial diameters.%black%
+
+%center% %height=300px% [[https://OrnamentalTurners.com/wiki/3DPrint/CableWeldingJig-3DPrinted.png | https://OrnamentalTurners.com/wiki/3DPrint/CableWeldingJig-3DPrinted.png]]
+
+(:table border=0 width=100%:)
+(:cellnr width=50% style="text-align: left; vertical-align: top;" :) 
+These are the 3D-printed parts shown in the picture above
+* [[https://OrnamentalTurners.com/wiki/3DPrint/BeltWeldingJig-Base.stl | Base.stl]] (shown in black)
+* [[https://OrnamentalTurners.com/wiki/3DPrint/BeltWeldingJig-Base-Slider.stl | Base-Slider.stl]] (shown in black)
+* [[https://OrnamentalTurners.com/wiki/3DPrint/BeltWeldingJig-Base-Spring%20Back.stl | Base-Spring Back.stl]] (shown in black)
+
+* For cables with metric sizes; 2 of each are needed
+** [[https://OrnamentalTurners.com/wiki/3DPrint/BeltWeldingJig-MetricCables-Bottom.stl | MetricCables-Bottom.stl]] (shown in %blue%blue%black%)
+** [[https://OrnamentalTurners.com/wiki/3DPrint/BeltWeldingJig-MetricCables-Cap.stl | MetricCables-Cap.stl]] (shown in %blue%blue%black%)
+
+* For cables with imperial sizes; 2 of each are needed
+** [[https://OrnamentalTurners.com/wiki/3DPrint/BeltWeldingJig-ImperialCables-Bottom.stl | ImperialCables-Bottom.stl]] (shown in %red%red%black%)
+** [[https://OrnamentalTurners.com/wiki/3DPrint/BeltWeldingJig-ImperialCables-Cap.stl | ImperialCables-Cap.stl]] (shown in %red%red%black%)
+
+* [[https://OrnamentalTurners.com/wiki/3DPrint/BeltWeldingJig-HoldOpenKey.stl | HoldOpenKey.stl]] (shown in black) - the hole in this can have a string attached to it and the other end of that string attached to the Base-Spring Back.
+(:cell  style="text-align: left; vertical-align: top;":) 
+You will also need these parts:
+* Carriage bolt, ¼&rdquo;-20 x 3 ½&rdquo; long - 1 needed:  This holds the cable holders to the base.
+* Carriage bolt, ¼&rdquo;-20 x 2 ¼&rdquo; long - 2 needed:  These hold the Base Spring Back to the base, and the cable holders to the Base Slider.
+* Wing nuts, ¼&rdquo;-20 - 2 needed
+* Nut, ¼&rdquo;-20 - 1 needed
+* Washers, ¼&rdquo; - 3 needed
+* Brass rod, ¼&rdquo; diameter, 4 ½&rdquo; long - 2 needed
+* Compression springs (McMaster-Carr p/n 9657K289) - 2 needed
+(:tableend:)
+
+>>comment<<  **********************************
+*** More Information 
+**************************************************
+>><<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+!!! {+Published Articles+}
+* '''A Welding Jig for Rose Engine Belting''' by Fred Holder. [[ https://lindowmachineworksdotcom.files.wordpress.com/2017/06/lindow-white-rose-engine-news-v7n21.pdf | Rose Engine News ]], Volume 7, No. 2, Fall-Winter, 2016-7, pg, 21.
+
+* '''Welding Round Belting''' by John Tarpley. [[ https://lindowmachineworksdotcom.files.wordpress.com/2017/06/lindow-white-rose-engine-news-v7n21.pdf | Rose Engine News ]], Volume 7, No. 2, Fall-Winter, 2016-7, pg, 21.
+
+>>comment<<
+!!! {+Books+}
+>><<
+
+>>comment<<
+!!! {+Web Sites+}
+>><<
+
+>>comment<<
+!!! {+Presentations+}
+>><<
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

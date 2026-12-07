@@ -1,0 +1,122 @@
+(:title Eccentric Chuck :)
+
+----
+! %navy% Overview
+(:table border=0 width= 405px align="right" :)
+(:cellnr:)
+%rframe width=400px% [[https://OrnamentalTurners.com/wiki/images/Chuck-Eccentric.png | https://OrnamentalTurners.com/wiki/images/Chuck-Eccentric.png]] | '''Historical Eccentric Chuck'''
+(:cellnr:)
+%rframe width=400px% [[https://OrnamentalTurners.com/wiki/images/Chuck-InclinedEccentric.png | https://OrnamentalTurners.com/wiki/images/Chuck-InclinedEccentric.png]] | '''Eccentric & Oblique Chuck'''\\
+Manuel du Tourneur, Volume of Plates\\
+plate XXXVII, figure 4'''
+(:tableend:)
+An Eccentric Chuck is used for holding an object off-center from the axis of rotation. On high speed lathes, great care must be taken to balance the work when running eccentrically, but, on a rose engine lathe, the rotation is significantly slower so this is less of an issue. That is why home made versions are so easily made.
+
+The eccentric chuck shown to the right could also be inclined as shown, making it also an [[oblique chuck]].
+
+Barbara Dill is an artist and woodturner who makes many great pieces using multi-axis turning. Whilst she does not use an ornamental lathe, her works can be great inspiration for the ornamental turner.
+
+(:table border=0 width= 305px align="left" :)
+(:cellnr:)
+%lframe width=300px% [[https://OrnamentalTurners.com/wiki/images/NilesOffCenterJig.jpeg | https://OrnamentalTurners.com/wiki/images/NilesOffCenterJig.jpeg]] | [-Image courtesy [[https://nilesbottlestoppers.com/product/joyner-off-set-complete-kit/ | Niles Bottle Stoppers]]-]
+(:cellnr:)
+%lframe width=300px%[[ https://OrnamentalTurners.com/wiki/images/EccentricChuck.jpg | https://OrnamentalTurners.com/wiki/images/EccentricChuck.jpg]] | [-Image courtesy [[https://www.axminstertools.com/us/axminster-eccentric-spiralling-chuck-900093?glCountry=US&glCurrency=USD |  Axminster Tools]]-]
+(:tableend:)
+
+Some modern eccentric chucks designed for higher speed lathes include the ones shown to the left, but they can certainly be used on a rose engine lathe.
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+
+Jon Magill demonstrated the eccentric chuck shown below at the 2016 AAW International Symposium in Atlanta.
+
+(:table border=0 width=100%:)
+(:cellnr width=50%:)
+%cframe width=400px% [[https://OrnamentalTurners.com/wiki/images/Chuck-Eccentric2.png | https://OrnamentalTurners.com/wiki/images/Chuck-Eccentric2.png]]
+(:cell width=50%:)
+%cframe width=400px% [[https://OrnamentalTurners.com/wiki/images/Chuck-Eccentric3.png | https://OrnamentalTurners.com/wiki/images/Chuck-Eccentric3.png]]
+(:cellnr colspan=2:)
+'''Home-made Eccentric Chuck'''
+[-Images courtesy Jon Magill-]
+(:tableend:)
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+When making very long pieces, an eccentric steady rest may be necessary.  Jean-Claude Charpignon's presentation to the SOT on 17 May 2025 covers this well.
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+
+* Bill Ooms made one using Corian. This YouTube video, [[https://youtu.be/Meld0eGem0U | Eccentric Chuck]], shows how he did it.
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+!!! {+Published Articles+}
+
+* '''Challenges with the Double Eccentric Slide Setup''' by Danny Wells. [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 27, No. 1 - May, 2020, pg. 27
+
+* [[https://rogueturner.com/ewExternalFiles/Ornamental%20Obsessions.pdf | '''Ornamental Obsessions - Slightly Eccentric''']] by Jon Magill.  This article has more pictures and details. [[https://www.woodturner.org/ | AAW]] magazine, "American Woodturner", Fall 2009, pg 60-62.
+
+* '''Sauercracker - Constructing an Eccentric Chuck and how to make a Shell Pattern''' by Jean-Claude Charpigon.  [[https://the-sot.org | The Society of Ornamental Turners]] Bulletin 144, Spring, 2021, pg. 2
+
+
+!!! {+Books and Papers+}
+
+* {+[[https://archive.org/embed/artofdoublecount00ashj | '''The Art of Double-Counting on the Lathe]]''' - Whereby a Variety of Patterns in the form of Ellipses, Triangles, Squares, Pentagons, Hexagons, and Octagons, 3, 4, 5, 6, and 8-Looped Figures, Besides Others of a More Complex Character may be produced by means of the Common Eccentric Chuck used in Combination with the Division Plate and the Eccentric and Elliptical Cutters.  With 60 Illustrations +} (1857), by Captain James Ash (inventor of the [[EllipticalCuttingFrame | Elliptical Cutting Frame]]).
+
+* [[https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false  | Eccentric Turning]] (1852), by an Amateur (actually, Nathaniel Brown Engleheart)
+
+* {+Turning and Mechanical Manipulation, vol. 5 - The Principles and Practice of Ornamental or Complex Turning+} (1884), by [[https://en.wikipedia.org/wiki/Holtzapffel | John Jacob Holtzapffel]]. This is a great source of information.
+
+
+>>comment<<
+!!! {+Web Sites+}
+>><<
+
+!!! {+Presentations+}
+* '''Exotic Slender Turning''', given to the [[https://the-sot.org/ | Society of Ornamental Turners]] by Jean-Claude Charpignon on 17 May 2025.  This is an excellent presentation where Jean-Claude also discusses the tooling he uses to make such amazing pieces, and also eccentric steady rests.
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

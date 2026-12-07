@@ -1,0 +1,216 @@
+(:title Leadscrew :)
+
+----
+! %navy% Overview
+
+A '''leadscrew''' turns rotation into straight-line movement:  turning the screw moves a nut along it, and the slide fixed to the nut moves with it.  Most cross slides, [[curvilinear slide]]s and other slides on ornamental turning machines are moved by a leadscrew, turned by a handwheel or a [[stepper motor]].
+
+(:table border=0 width=100%:)
+(:cellnr width=40%:)
+----
+(:cell:)
+&nbsp;
+(:tableend:)
+[[#PitchLeadStarts]]
+!! %navy% Pitch, Lead, and Starts
+
+* '''Pitch''' - the distance from one thread to the next.  Metric screws give it in mm;  imperial screws give threads per inch (TPI) instead, so a 10 TPI screw has a pitch of 0.100".
+* '''Starts''' - how many separate threads are wound side by side.  Look at the end of the screw and count where threads begin:  most screws have one, but two or four are common.
+* '''Lead''' - how far one turn moves the nut:
+
+-> '''lead = pitch &times; starts'''
+
+A 10 TPI single-start screw moves 0.100" a turn - one turn of a [[dial indicator]], which makes it easy to check.  A metric screw with a 2 mm pitch and 4 starts (sold as "T8 &times; 8", common on 3D printers) moves 8 mm a turn - four times as far as a single-start screw of the same pitch.
+
+* %red%Count the starts before working out any settings.%%  A multi-start screw moves several times as far as you might expect from its pitch.  When first trying a motor-driven slide, ask for a small move (0.010", or 0.25 mm) and measure it, before trusting a larger one.
+
+Screws with more starts move the slide faster for each turn, but need more force to turn, and are easier to push round from the slide's end (back-drive) - so the cutting force can move the slide more easily.
+
+(:table border=0 width=100%:)
+(:cellnr width=40%:)
+----
+(:cell:)
+&nbsp;
+(:tableend:)
+!! %navy% Kinds of Leadscrew
+
+* '''Acme''' (imperial) and '''trapezoidal''' (metric) screws have a sliding nut.  They are cheap and robust, but have some [[backlash]];  a split, spring-loaded "anti-backlash" nut takes up most of it.
+* '''Ball screws''' have balls rolling between the screw and the nut.  They have very little friction and backlash, but cost more, and are easily pushed round by the load.
+
+(:table border=0 width=100%:)
+(:cellnr width=40%:)
+----
+(:cell:)
+&nbsp;
+(:tableend:)
+[[#Motor]]
+!! %navy% Driving a Leadscrew with a Motor
+
+The controller needs to know how many pulses move the slide one unit - its '''scale''' (see [[Stepper Motor#Scale | Stepper Motor:  Scale]]):
+
+-> '''pulses per unit = pulses per motor turn &times; gear ratio &divide; lead'''
+
+For example, a motor with 20-tooth pulley driving a 120-tooth pulley on a 10 TPI single-start screw (lead 0.100"), with the stepper drive at 6,400 pulses per motor turn:  6,400 &times; 6 &divide; 0.100 = '''384,000 pulses per inch'''.
+
+The tables below give the pulses for common screws driven directly (no gearing) at 6,400 pulses per motor turn.  For gearing, multiply by the gear ratio;  for a different drive setting, multiply by (that setting &divide; 6,400).
+
+'''Metric leadscrews'''
+(:table border=1 cellpadding=5 style="border-collapse: collapse; margin-left: 30px;":)
+(:cellnr bgcolor=Navy:) %white% '''Pitch'''
+(:cell bgcolor=Navy:) %white% '''Starts'''
+(:cell bgcolor=Navy:) %white% '''Lead'''
+(:cell bgcolor=Navy:) %white% '''Pulses per mm'''
+(:cell bgcolor=Navy:) %white% '''Pulses per inch'''
+(:cellnr align=center:) 1 mm
+(:cell align=center:) 1
+(:cell align=center:) 1 mm
+(:cell align=right:) 6,400.0
+(:cell align=right:) 162,560
+(:cellnr align=center:) 1 mm
+(:cell align=center:) 2
+(:cell align=center:) 2 mm
+(:cell align=right:) 3,200.0
+(:cell align=right:) 81,280
+(:cellnr align=center:) 1 mm
+(:cell align=center:) 4
+(:cell align=center:) 4 mm
+(:cell align=right:) 1,600.0
+(:cell align=right:) 40,640
+(:cellnr align=center:) 2 mm
+(:cell align=center:) 1
+(:cell align=center:) 2 mm
+(:cell align=right:) 3,200.0
+(:cell align=right:) 81,280
+(:cellnr align=center:) 2 mm
+(:cell align=center:) 2
+(:cell align=center:) 4 mm
+(:cell align=right:) 1,600.0
+(:cell align=right:) 40,640
+(:cellnr align=center:) 2 mm
+(:cell align=center:) 4
+(:cell align=center:) 8 mm
+(:cell align=right:) 800.0
+(:cell align=right:) 20,320
+(:cellnr align=center:) 3 mm
+(:cell align=center:) 1
+(:cell align=center:) 3 mm
+(:cell align=right:) 2,133.3
+(:cell align=right:) 54,187
+(:cellnr align=center:) 3 mm
+(:cell align=center:) 2
+(:cell align=center:) 6 mm
+(:cell align=right:) 1,066.7
+(:cell align=right:) 27,093
+(:cellnr align=center:) 3 mm
+(:cell align=center:) 4
+(:cell align=center:) 12 mm
+(:cell align=right:) 533.3
+(:cell align=right:) 13,547
+(:cellnr align=center:) 4 mm
+(:cell align=center:) 1
+(:cell align=center:) 4 mm
+(:cell align=right:) 1,600.0
+(:cell align=right:) 40,640
+(:cellnr align=center:) 4 mm
+(:cell align=center:) 2
+(:cell align=center:) 8 mm
+(:cell align=right:) 800.0
+(:cell align=right:) 20,320
+(:cellnr align=center:) 4 mm
+(:cell align=center:) 4
+(:cell align=center:) 16 mm
+(:cell align=right:) 400.0
+(:cell align=right:) 10,160
+(:tableend:)
+
+'''Imperial leadscrews'''
+(:table border=1 cellpadding=5 style="border-collapse: collapse; margin-left: 30px;":)
+(:cellnr bgcolor=Navy:) %white% '''TPI'''
+(:cell bgcolor=Navy:) %white% '''Starts'''
+(:cell bgcolor=Navy:) %white% '''Lead'''
+(:cell bgcolor=Navy:) %white% '''Pulses per mm'''
+(:cell bgcolor=Navy:) %white% '''Pulses per inch'''
+(:cellnr align=center:) 5
+(:cell align=center:) 1
+(:cell align=center:) 0.2000"
+(:cell align=right:) 1,259.8
+(:cell align=right:) 32,000
+(:cellnr align=center:) 8
+(:cell align=center:) 1
+(:cell align=center:) 0.1250"
+(:cell align=right:) 2,015.7
+(:cell align=right:) 51,200
+(:cellnr align=center:) 10
+(:cell align=center:) 1
+(:cell align=center:) 0.1000"
+(:cell align=right:) 2,519.7
+(:cell align=right:) 64,000
+(:cellnr align=center:) 16
+(:cell align=center:) 1
+(:cell align=center:) 0.0625"
+(:cell align=right:) 4,031.5
+(:cell align=right:) 102,400
+(:cellnr align=center:) 20
+(:cell align=center:) 1
+(:cell align=center:) 0.0500"
+(:cell align=right:) 5,039.4
+(:cell align=right:) 128,000
+(:tableend:)
+
+The controller never sends part of a pulse, but these numbers are used to work out the pulses for every distance (e.g. 1.25" &times; pulses per inch), so keep the decimals.
+
+%comment% ########################################################################
+%comment% ### Additional pictures of this device
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+>><<
+
+%comment% ########################################################################
+%comment% ### Examples of this device in use
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+>><<
+
+%comment% ########################################################################
+%comment% ### More Information
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+>>comment<<
+!!! {+Published Articles+}
+>><<
+
+>>comment<<
+!!! {+Books and Papers+}
+>><<
+
+!!! {+Web Sites+}
+* More information is available on Wikipedia at [[https://en.wikipedia.org/wiki/Leadscrew | Leadscrew]].
+
+>>comment<<
+!!! {+Presentations+}
+>><<
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

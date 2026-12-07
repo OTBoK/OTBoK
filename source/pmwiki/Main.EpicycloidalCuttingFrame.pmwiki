@@ -1,0 +1,109 @@
+(:title Epicycloidal Cutting Frame :)
+
+----
+! %navy% Overview
+(:table border=1 align="right" width=305px :)
+(:cellnr:)
+||On the complexity scale, they fall into:||||
+||1. [[Eccentric Cutting Frame]] ||%lframe width=100px% [[https://OrnamentalTurners.com/wiki/images/EccentricCuttingFrame.png | https://OrnamentalTurners.com/wiki/images/EccentricCuttingFrame.png]]||
+||2. [[Elliptical Cutting Frame]] ||%lframe width=100px% [[https://OrnamentalTurners.com/wiki/images/EllipticalCuttingFrame.png | https://OrnamentalTurners.com/wiki/images/EllipticalCuttingFrame.png]]||
+||3. [[Rose  Cutting Frame]] ||%lframe width=100px% [[https://OrnamentalTurners.com/wiki/images/RoseCuttingFrame.png | https://OrnamentalTurners.com/wiki/images/RoseCuttingFrame.png]]||||
+||4. '''Epicycloidal  Cutting Frame''' ||%lframe width=100px% [[https://OrnamentalTurners.com/wiki/images/EpicycloidalCuttingFrame.png | https://OrnamentalTurners.com/wiki/images/EpicycloidalCuttingFrame.png]]||
+(:tableend:)
+Epicycloidal Cutting Frames (sometimes called a Geometric Cutting Frame) are ridiculously complex cutting frames that are basically the merger of an [[ Eccentric Cutting Frame ]] with a [[ Geometric Chuck ]], taking them to a new level.
+
+Epicycloidal cutting frames are typically used with for adding designs to the end of an object, especially with guilloché type of work.  Also, miniature cutting heads can be used in place of the fly cutter to allow for deeper cuts (Fred Armbruster developed one).
+            
+%lframe width=400px% [[https://OrnamentalTurners.com/wiki/images/EpicycloidalCuttingFrame.png | https://OrnamentalTurners.com/wiki/images/EpicycloidalCuttingFrame.png]] | '''Figure 285 ''' [[https://archive.org/details/HoltzapffelVol5_1884 | Turning and Mechanical Manipulation, vol. 5]]
+
+I have heard that these were developed (in the 1800s or early 1900s) for lathes which did not have rocking headstocks.  It apparently gave great functionality at a smaller scale (and smaller cost) for the hobbyist who could not afford the grander machines.
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+
+(:table border=0 align="left" :)
+(:cellnr valign="bottom" :)
+[[https://OrnamentalTurners.com/wiki/images/CuttingFrame-Epicycloidal2.png | https://OrnamentalTurners.com/wiki/images/CuttingFrame-Epicycloidal2.png]]
+
+[-Picture courtesy [[http://www.rogueturner.com | Jon Magill]]-]
+(:cell valign="bottom":)
+[[https://OrnamentalTurners.com/wiki/images/CuttingFrame-Epicycloidal3.png | https://OrnamentalTurners.com/wiki/images/CuttingFrame-Epicycloidal3.png]]
+
+[-Picture courtesy [[http://www.rogueturner.com | Jon Magill]]-]
+(:tableend:)
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+[[https://www.instagram.com/peterwgilroy/ | Peter W Gilroy]] has a great snippet of one of these in action on this [[https://www.instagram.com/p/BSg35gmBRiU/?utm_source=ig_web_button_share_sheet | Instagram posting]].
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+>>comment<<
+!!! {+Published Articles+}
+* '''Amplitude Adjuster for an MDF Rose Engine''' by Rich Colvin. [[<<]] [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 23
+>><<
+
+!!! {+Books+}
+
+* {+'''Hotzapffel, Volume VI'''+}, by [[http://www.ornamentalturning.co.uk/book_list.htm | John Edwards]]
+
+* %newwin% [[https://archive.org/details/notesonepicycloi00bazl/page/n8 | '''Notes on the Epicycloidal Cutting Frame''']] (1872), by Thomas Bazely.
+        
+* %newwin% [[https://archive.org/details/HoltzapffelVol5_1884 | '''Turning and Mechanical Manipulation, vol. 5''' - The Principles and Practice of Ornamental or Complex Turning]] (1884), by John Jacob Holtzapffel.
+
+>>comment<<
+!!! {+Web Sites+}
+>><<
+
+>>comment<<
+!!! {+Presentations+}
+>><<
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

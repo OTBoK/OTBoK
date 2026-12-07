@@ -1,0 +1,250 @@
+/* Sorts Mill Goudy (Barry Schwartz, SIL Open Font License 1.1, see assets/fonts/OFL.txt) */
+@font-face {
+  font-family: "Sorts Mill Goudy";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/sorts-mill-goudy-normal-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Sorts Mill Goudy";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/sorts-mill-goudy-normal-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Sorts Mill Goudy";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/sorts-mill-goudy-italic-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Sorts Mill Goudy";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/sorts-mill-goudy-italic-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  --oti-blue: #0075B5;
+  --bg: #ffffff;
+  --text: #1f2328;
+  --muted: #59636e;
+  --rule: #d8dee4;
+  --link: var(--oti-blue);
+  --header-bg: #ffffff;
+  --heading: #1c2f5e;        /* the wiki's navy headings */
+  --figure-bg: #f7f8fa;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14181c;
+    --text: #e6e8eb;
+    --muted: #9aa4ae;
+    --rule: #2c333a;
+    --link: #4fb0e8;
+    --header-bg: #1a1f24;
+    --heading: #9ec5f0;
+    --figure-bg: #1b2026;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  /* Goudy Old Style (1915) revival, for a turn-of-the-century book feel. */
+  font: 19px/1.6 "Sorts Mill Goudy", "Goudy Old Style", Garamond, Georgia, serif;
+}
+
+/* The font has no bold, so headings use size rather than weight. */
+h1, h2, h3, h4 {
+  font-weight: normal;
+  line-height: 1.25;
+}
+
+/* Browsers' made-up bold is too faint in Sorts Mill Goudy; a thin outline thickens it. */
+strong, b {
+  font-weight: bold;
+  -webkit-text-stroke: 0.03em currentColor;
+}
+
+a { color: var(--link); }
+
+.site-header {
+  background: var(--header-bg);
+  border-bottom: 3px solid var(--oti-blue);
+  padding: 12px 16px;
+}
+
+.site-brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.site-logo {
+  width: 76px;
+  height: 76px;
+  flex: none;
+}
+
+.site-title {
+  font-size: 1.75rem;
+  line-height: 1.15;
+  font-weight: normal;
+  color: var(--oti-blue);
+}
+
+.site-title-line { display: block; }
+
+@media (prefers-color-scheme: dark) {
+  .site-title { color: var(--link); }
+}
+
+.site-main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+@media (max-width: 600px) {
+  .site-logo { width: 56px; height: 56px; }
+  .site-title { font-size: 1.3rem; }
+  .site-brand { gap: 12px; }
+}
+
+/* ---- Header navigation ------------------------------------------------ */
+
+.site-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.site-header-inner .site-brand { margin: 0; }
+
+.site-nav { display: flex; gap: 20px; font-size: 1.05rem; }
+.site-nav a { text-decoration: none; }
+.site-nav a:hover { text-decoration: underline; }
+
+/* ---- Page text --------------------------------------------------------- */
+
+.page-title { font-size: 2.4rem; margin: 0 0 .4em; }
+
+.page-body h2 {
+  font-size: 1.7rem;
+  color: var(--heading);
+  border-top: 1px solid var(--rule);
+  padding-top: .6em;
+  margin-top: 1.6em;
+  clear: both;
+}
+.page-body h3 { font-size: 1.35rem; color: var(--heading); margin-top: 1.4em; }
+.page-body h4 { font-size: 1.15rem; color: var(--heading); }
+.page-body h2:first-child { border-top: 0; padding-top: 0; margin-top: 0; }
+
+.page-body img { max-width: 100%; height: auto; }
+.page-body cite { font-style: italic; }
+.page-body .center { text-align: center; }
+.page-body .indent { margin-left: 2em; }
+.page-body hr { border: 0; border-top: 1px solid var(--rule); clear: both; }
+
+/* Colours carried over from the wiki. */
+.c-red { color: #b3261e; }
+.c-green { color: #1e7b34; }
+.c-blue { color: var(--oti-blue); }
+.c-white { color: inherit; }
+
+/* ---- Pictures ---------------------------------------------------------- */
+
+figure.frame {
+  margin: 0 0 1em;
+  padding: 6px;
+  border: 1px solid var(--rule);
+  background: var(--figure-bg);
+  text-align: center;
+  max-width: 100%;
+}
+figure.frame img { display: block; margin: 0 auto; width: 100%; height: auto; }
+figure.frame figcaption { font-size: .9rem; line-height: 1.35; padding-top: 6px; }
+figure.frame.plain { border: 0; background: none; padding: 0; }
+
+figure.frame.right, .figure-stack.right { float: right; clear: right; margin-left: 1.5em; }
+figure.frame.left, .figure-stack.left { float: left; clear: left; margin-right: 1.5em; }
+figure.frame.center, .figure-stack.center { margin-left: auto; margin-right: auto; }
+
+.figure-stack { margin-bottom: 1em; max-width: 100%; }
+.figure-stack figure.frame { margin: 0 0 10px; }
+
+@media (max-width: 600px) {
+  figure.frame.right, figure.frame.left,
+  .figure-stack.right, .figure-stack.left {
+    float: none;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---- Tables ------------------------------------------------------------- */
+
+.page-body table {
+  border-collapse: collapse;
+  margin: 1em 0;
+  max-width: 100%;
+  display: block;
+  overflow-x: auto;
+}
+.page-body td, .page-body th { vertical-align: top; padding: 6px 10px; text-align: left; }
+.page-body table.grid td, .page-body table.grid th { border: 1px solid var(--rule); }
+.page-body td > p:first-child { margin-top: 0; }
+.page-body td > p:last-child { margin-bottom: 0; }
+
+/* ---- Home page A-Z index ------------------------------------------------ */
+
+.az-index { columns: 2 320px; column-gap: 48px; }
+.az-index h2 {
+  break-after: avoid;
+  font-size: 1.5rem;
+  color: var(--heading);
+  border-bottom: 1px solid var(--rule);
+  margin: 1em 0 .3em;
+}
+.az-index h2:first-child { margin-top: 0; }
+.az-index ul { margin: 0; padding-left: 1.2em; }
+.az-index li { break-inside: avoid; }
+
+/* ---- Footer ------------------------------------------------------------- */
+
+.page-meta { clear: both; color: var(--muted); font-size: .9rem; margin-top: 3em; }
+
+.site-footer {
+  border-top: 3px solid var(--oti-blue);
+  background: var(--header-bg);
+  padding: 16px;
+  font-size: .9rem;
+  color: var(--muted);
+}
+.site-footer-inner { max-width: 1100px; margin: 0 auto; }
+.site-footer p { margin: .3em 0; }

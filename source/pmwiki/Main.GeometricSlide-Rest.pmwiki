@@ -1,0 +1,100 @@
+(:title Geometric Slide-Rest :)
+
+----
+! %navy% Overview
+
+%rframe width=450px% [[https://OrnamentalTurners.com/wiki/images/GeometricSlide-Rest.png | https://OrnamentalTurners.com/wiki/images/GeometricSlide-Rest.png]] | '''Geometric Slide-Rest'''
+
+The geometric slide-rest is an implementation of rose engine work where the cutter is moved according to the rosette's shape and the headstock stays fixed.  It was designed to allow for implementation of ornamental turning on lathes with fixed headstocks.
+
+The approach was created and patented by Captain Richard Pudsey Dawson in 1870.  It was noted in Norman Tweddle's book, {+The Rose Engine Lathe+}, as one of the nine appliances for rose engine turning other than the rose engine lathe (chapter 2).
+
+Paul Cler implemented a number of lathes using this approach.
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+
+https://OrnamentalTurners.com/wiki/images/BeltWelder.jpg
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+>><<
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+>><<
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+>>comment<<
+!!! {+Published Articles+}
+
+* '''Amplitude Adjuster for an MDF Rose Engine''' by Rich Colvin. [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 23
+>><<
+
+!!! {+Books and Papers+}
+
+* {+Ornamental Turning+}, by J.H. Evans.  
+** Physical book - Chapter XXIX
+** [[https://archive.org/details/cu31924092932122/page/n139/mode/2up | eBook, volume III]] - Chapter XII
+
+* {+The Rose Engine+}, by Norman Tweddle
+
+* &ldquo;Specification of the Richard Pudsey Dawson Slide Rest&rdquo; - British patent number 2830, 27 October 1870.
+
+>>comment<<
+!!! {+Web Sites+}
+>><<
+
+>>comment<<
+!!! {+Presentations+}
+>><<
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

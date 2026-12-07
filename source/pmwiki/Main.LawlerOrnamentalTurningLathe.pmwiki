@@ -1,0 +1,163 @@
+(:title Lawler Ornamental Turning Lathe :)
+
+----
+! %navy% Overview
+
+%red% This is still in development ...
+
+
+%comment% ########################################################################
+%comment% ### Code Examples
+%comment% ########################################################################
+
+>>comment<<
+(:table border=0 width=100%:)
+(:cellnr width=40%:)
+----
+(:cell:)
+&nbsp;
+(:tableend:)
+>><<
+
+>>comment<<
+   %rframe width=50px% https://OrnamentalTurners.info/images/OTI_Logo_Small.png | '''OTI Logo'''
+>><<
+
+>>comment<<
+Use this code for putting multiple pictures together.
+
+For the individual pictures, use one of these:
+   %width=50px% or %height=50px% or %width=50px height=50px%
+
+%block rframe width=300px% %width=250px height=50px%https://pmichaud.com/img/misc/gem.jpg\\
+Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod\\
+tempor incididunt ut labore et dolore magna aliqua.\\\
+%width=150px%https://pmichaud.com/img/misc/bubble.jpg\\
+Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod\\
+tempor incididunt ut labore et dolore magna aliqua.%%
+>><<
+
+>>comment<<
+Options for ordered lists
+# %item value=#% list item ....
+# %decimal%, %roman%, %ROMAN%, %alpha%, %ALPHA% 
+>><<
+
+
+%comment% ########################################################################
+%comment% ### Additional pictures of this device
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+
+https://OrnamentalTurners.info/images/BeltWelder.jpg
+>><<
+
+
+%comment% ########################################################################
+%comment% ### Examples of work produced with this device
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+%comment% ########################################################################
+%comment% ### Examples of this device in use
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+>><<
+
+%comment% ########################################################################
+%comment% ### Usage Notes
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+>><<
+
+%comment% ########################################################################
+%comment% ### How it works
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+>><<
+
+%comment% ########################################################################
+%comment% ### Notes on making one
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+>><<
+
+%comment% ########################################################################
+%comment% ### Notes on making parts for one
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on parts for making one
+>><<
+
+%comment% ########################################################################
+%comment% ### More Information
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+>><<
+
+>>comment<<
+!!! {+Published Articles+}
+
+* '''Amplitude Adjuster for an MDF Rose Engine''' by Rich Colvin. [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 23
+>><<
+
+>>comment<<
+!!! {+Books and Papers+}
+>><<
+
+>>comment<<
+!!! {+Web Sites+}
+
+* %newwin% [[]]
+>><<
+
+>>comment<<
+!!! {+Presentations+}
+>><<
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

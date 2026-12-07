@@ -1,0 +1,292 @@
+(:title Approaches for Implementing the Rose Engine Lathe's Movement :)
+
+----
+There are a number of approaches that could be taken to achieve ornamental turning. This page outlines the ones I know, and will probably trigger new ideas in the reader.
+
+>>comment<< ################################################
+>><<
+!! %navy% Index of Approaches
+
+(:table border=0 width=100%:)
+(:cellnr width=50%:)
+'''Object''' moves (rocks or pumps & rotates\\
+'''Cutter''' stays fixed
+
+* [[#Traditional | Traditional Approach]]
+* [[#Coers | Richard Coers' Approach]]
+* [[#Tallack | Rod Tallack's Approach]]
+(:cell width=50%:)
+'''Cutter''' moves (rocks or pumps\\
+'''Objects''' stays fixed & rotates
+
+* [[#PaulCler | Paul Cler's Approach]]
+* [[#ComputerAssisted | Computer-assisted Approach]]
+(:tableend:)
+
+There are certainly exceptions to these, but these are good starting points for discussion.
+
+>>comment<< ################################################
+>><<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %block id=Traditional% %navy% Traditional Approach
+
+(:table border=0 width=300px align="right":)
+(:cellnr:)
+%cframe width=300px% [[https://OrnamentalTurners.com/wiki/images/Rotation.png | https://OrnamentalTurners.com/wiki/images/Rotation.png]]
+%cframe width=300px% [[https://OrnamentalTurners.com/wiki/images/Rocking.png | https://OrnamentalTurners.com/wiki/images/Rocking.png]]
+%cframe width=300px% [[https://OrnamentalTurners.com/wiki/images/Pumping.png | https://OrnamentalTurners.com/wiki/images/Pumping.png]]
+(:tableend:)
+
+The traditional approach to a rose engine is where the object rotates as on a traditional lathe, whilst also moving:
+
+# back and forth, along the X axis (rocking),
+# back and forth, along the Z axis (pumping), or
+# both rocking and pumping.
+
+To make these motions happen requires movement that would not happen easily on a traditional lathe.
+
+'''{+[[Rocking]]+}''' requires the head stock to rock back and forth. In the traditional approach, the headstock is mounted on shaft that provides for the rocking motion.
+
+# The upper shaft in the headstock is used to rotate the object.
+# The lower shaft in the headstock is used to allow for the rocking motion.
+
+'''{+[[Pumping]]+}''' is lateral movement of the upper shaft in the head stock whilst also rotating. This would be a problem if the shaft were held in bearings, so it is typically held in bushings, or the shaft may float on a layer of oil (e.g., journal bearings).
+
+Whilst all that object movement is happening, a cutter, held in a  [[cutting frame]] (or [[drill spindle]]) is cutting into the object.  The cutting frame stays fixed, held in the [[quick change tool post]] on a [cross slide]].
+
+%lframe width=300px% [[https://OrnamentalTurners.com/wiki/images/MDFRoseEngine.jpeg | https://OrnamentalTurners.com/wiki/images/MDFRoseEngine.jpeg]] | '''MDF Rose Engine Lathe'''
+
+This [[https://youtu.be/5PHrgVhpDUQ | YouTube video]] shows all these things happening together.
+
+The [[http://www.rogueturner.com/root/MDF_Rose_Engine.html | MDF Rose Engine]] was designed by Jon Magill, and uses the traditional approach.  The first designs did not make pumping motions; however I believe he has added that functionality in later designs.  Others have also come up with designs to achieve this in different ways (see also, the YouTube video of [[https://youtu.be/36N9HJjr5ug | Pat Miller's design]]).
+
+(:table width="100%" border=0:)
+(:cellnr width=50% bgcolor=#addfad:)
+'''Advantages'''
+(:cell width=50% bgcolor=#f4c2c2:)
+'''Disadvantages'''
+(:cellnr:)
+# This style of machine is widely used, and there are loads more people who can help a new person get started.
+
+# If you are considering whether you want to pursue this hobby, this can be a great way to get started.  The design is well documented, and easy to follow.  also, the investment is not high, and the parts can be resold if the artist choses to abandon this craft.
+(:cell:)
+# Depending on what the artist wants to do, the design may have to be started on a traditional lathe (or finished there), and moved to an ornamental lathe.
+** These movements allow for the introduction of error.
+** The amount of error could be small enough that it won't matter.
+** Error introduction can be minimized by holding the chuck in the lathe via a Morse taper adapter (held in held into place with a draw bar) or a [[collet chuck]].
+(:tableend:)
+
+>>comment<< ################################################
+>><<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %block id=Coers% %navy% Richard Coers' Approach
+
+(:table border=0 width=300px align="right":)
+(:cellnr:)
+%cframe width=300px% [[https://OrnamentalTurners.com/wiki/images/CoersLathe1.jpg | https://OrnamentalTurners.com/wiki/images/CoersLathe1.jpg]]
+%cframe width=300px% [[https://OrnamentalTurners.com/wiki/images/CoersLathe2.jpg | https://OrnamentalTurners.com/wiki/images/CoersLathe2.jpg]]
+'''Richard Coers' Rose Engine Lathe'''
+[-''Images courtesy Richard Coers''-]
+(:tableend:)
+
+Richard Coers first showed an approach on the [[https://www.woodturner.org/ | American Association of Woodturners']] [[https://www.aawforum.org/ | Forum]] where a smaller lathe (a midi lathe) is rocked.  Fundamentally, the midi lathe becomes the headstock in an ornamental lathe.
+
+Richard's approach is to mount a rosette on the outboard side of the midi lathe's headstock.  Pictures of this approach are on the right.
+
+I've not seen the work he makes with it (I think he does pen turning on it), but I do like the idea of reusing equipment that is otherwise unused.  So I took that approach and flipped it around though.
+
+My first rose engine lathe held the rosettes on a shaft between the headstock and tailstock, and the object was held in the outboard position (the headstock was rotated 180 degrees).
+
+Videos of my first rose engine lathe in operation are below.
+* [[https://youtu.be/s_RHcwzfMLg | RoseEngine1]]
+* [[https://youtu.be/3PAF1XRYJk4 | RoseEngine3]]
+
+(:table width="100%" border=0:)
+(:cellnr width=50% bgcolor=#addfad:)
+'''Advantages'''
+(:cell width=50% bgcolor=#f4c2c2:)
+'''Disadvantages'''
+(:cellnr:)
+# If you are considering whether you want to pursue this hobby, this is a way to get started. The investment is not high.
+
+# This approach reuses older machines (which you may have sitting around, taking up space, or just something on which you stub your foot).
+(:cell:)
+# The midi lathe is '''{+''much heavier'''+}'' than a typical rose engine lathe's headstock, and needs quite a bit of work to stabilize it's motion.  This is a pretty significant design consideration.
+
+# This lathe cannot be modified to accommodate a pumping motion.
+
+#This lathe also takes up quite a bit of space; far more than many other options.
+
+# Each of these machines is a one-off, and the craftsman or craftswoman who wants one will have to build their own.
+
+# There is not a large community of people to help if you get into problems.  (The ornamental turning community is pretty small already, but one-offs like this provide for an even smaller community.)
+(:tableend:)
+
+%red% '''{+Update+}''' :  I have abandoned this approach, and built an MDF rose engine lathe.  There are a number of reasons, but suffice it to say, the user community for MDF lathes makes the change worthwhile.
+
+>>comment<< ################################################
+>><<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %block id=Tallack% %navy% Rod Tallack's Approach
+
+%rframe width=350px% [[https://OrnamentalTurners.com/wiki/images/RodTallack.jpg | https://OrnamentalTurners.com/wiki/images/RodTallack.jpg]] | Rod Tallack
+
+Mr. Tallack told me that ornamental turning just took too long to make a piece.  So he designed a lathe that moves the object quite fast, whilst a router cuts the object.
+
+He wrote a book about it titled, [[https://www.amazon.com/Woodturning-Another-Dimension-Rod-Tallack-ebook/dp/B01MUQI5JF/ref=sr_1_1?keywords=Woodturning+%3A+Another+Dimension&qid=1573940139&sr=8-1 | Woodturning :  Another Dimension]].  Quite the read.
+
+Rod had a YouTube video showing his lathe in action; however I cannot find it anymore.  I watch this thing working and think, something must surely be falling apart soon.  But, I've corresponded with him, and he assures me the machine is quite stable.
+
+(:table width="100%" border=0:)
+(:cellnr width=50% bgcolor=#addfad:)
+'''Advantages'''
+(:cell width=50% bgcolor=#f4c2c2:)
+'''Disadvantages'''
+(:cellnr:)
+# The system is really fast, compared to more traditional means.  I read that his system could make a new object in 45 minutes !
+(:cell:)
+# The machine is a one-off, and the artist who wants one will have to build his own (or contract it through a machine shop).
+
+# There are limits to what can be made on this system.
+(:tableend:)
+
+>>comment<< ################################################
+>><<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %block id=PaulCler% %navy% Paul Cler's Approach
+
+%rframe width=600px% [[https://OrnamentalTurners.com/wiki/images/PaulClerLatheAnnoted.jpg | https://OrnamentalTurners.com/wiki/images/PaulClerLatheAnnoted.jpg]] | '''Paul Cler Lathe'''
+
+Paul Cler built a limited production lathe between 2000 and 2006 (shown in the picture to the right) which works on a different principle:  namely the [[Geometric Slide-Rest]], patented by Captain Richard Pudsey Dawson in 1870.
+
+* The object is held in the rotating spindle (%red%'''A'''%black%) which can hold the object via a chuck mounted in the Morse taper or the threaded section.
+
+* There is a chassis which handles the movement of the cutter.
+
+** The direct drive (%red%'''C'''%black%) cutter in a horizontal cutting frame (%red%'''B'''%black%).  (Note:  a cutter could also be driven by an overhead drive.)
+ 
+** The cutting frame (%red%'''B'''%black%) is held in a quick change tool post (QCTP - %red%'''D'''%black%)
+
+** The QCTP is usually mounted on a cross slide.
+
+** The cross slide is mounted to a platform which is attached to two sets of [[https://en.wikipedia.org/wiki/Linear-motion_bearing | linear bearings]] (not well shown in this picture).  These linear bearings enable movement of the platform in the X or Y axis (or both).
+
+* The motor (%red%'''G'''%black%) that drives the spindle's rotational movement also drives a shaft (%red%'''H'''%black%) which rotates the rosette (%red%'''E'''%black%).  The rosette's shape then drives the movement of the cross slide along the linear bearings.
+
+* The motor (%red%'''G'''%black%) also drives a [[leadscrew]] (%red%'''F'''%black%).  This leadscrew provides for driving the cutter's movement along the Z axis, like would be needed to use a curvilinear slide.
+
+This approach greatly interests me.
+
+*I believe a chassis can be made to fit on the bed of a traditional lathe, and this chassis can also use [[https://en.wikipedia.org/wiki/Linear-motion_bearing | linear bearings]] to work like the one on the Paul Cler lathe for driving the action of the cutting frame.
+
+* The lathe's spindle can also be outfitted with a [[https://en.wikipedia.org/wiki/Stepper_motor | stepper motor]] to make this happen, and to drive the lathe shaft's rotation (like the motor labeled with %red%'''G'''%black%, above does).
+
+Jean Wiggins inherited a Cler lathe from her husband. In this [[https://youtu.be/8Se2ba-bJHc | YouTube video]], she gives a tour of her shop and lathe, gives lessons learned in Ornamental Turning, and tells stories about various past projects.
+
+This [[https://youtu.be/D7KsfLKJoBk | YouTube video]] from cbwim implements such Cler's approach. He used linear bearings for the movement along the X and Z axes. And he is rotating the spindle by hand. Turning the spindle without automation is typical for the guilloché he's doing.
+
+This [[https://youtu.be/KyMAn3FiFIA?si=gVjofhGasYNeSD-Q | YouTube video]] from Lignolathe also implements such Cler's approach.  That channel has a few other videos worth reviewing if you are going to pursue this path.
+
+(:table width="100%" border=0:)
+(:cellnr width=50% bgcolor=#addfad:)
+'''Advantages'''
+(:cell width=50% bgcolor=#f4c2c2:)
+'''Disadvantages'''
+(:cellnr:)
+# Adding a Paul Cler type chassis to a traditional lathe will allow the ornamental turner to :
+** Make larger pieces.
+** Add the ornamental embellishments to a piece which was started on the same lathe as it was finished.  By not moving the piece between lathes, the ability for introducing error is minimized.
+(:cell:)
+# The traditional lathe can't be used for other work until the object is finished.
+
+# There are more moving pieces, so preventive maintenance will be quite necessary.
+
+# There doesn't seem to be a large community of people to help if you get into problems.
+(:tableend:)
+
+There is a good article where this approach was taken: '''Elementary Geometric Turning''' by Roger Malcomson and George Popplewell.  [[https://the-sot.org | The Society of Ornamental Turners]] Bulletin 146, Spring, 2022, pg. 5
+
+>>comment<< ################################################
+>><<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %block id=ComputerAssisted% %navy% Computer-Assisted Approach
+
+(:table border=0 width=500px align="right":)
+(:cellnr width=100%:)
+%rframe width=500px% [[https://OrnamentalTurners.com/wiki/images/COrnLatheGOverall.jpg | https://OrnamentalTurners.com/wiki/images/COrnLatheGOverall.jpg]] | '''COrnLathe&trade;'''
+%rframe width=500px% [[https://OrnamentalTurners.com/wiki/images/OomsBill-Egg19.jpg | https://OrnamentalTurners.com/wiki/images/OomsBill-Egg19.jpg]] | '''Tri-Layer Box'''
+''Images courtesy Bill Ooms''
+(:tableend:)
+
+[[https://www.billooms.com/gallery.html | Bill Ooms]] and [[http://deweygarrett.com/| Dewey Garrett]] are also the leading pioneers in the use of computerization as an approach to ornamental turning.  Both have [[http://www.YouTube.com | YouTube]] channels with videos worth viewing:
+
+* [[https://www.youtube.com/user/dngarrett | dngarrett]]
+* [[https://www.youtube.com/user/MrBillOoms | MrBillOoms]]
+
+Bill and Dewey are very accomplished artists who have created great works.  The piece that I consider to be Bill's most beautiful is shown to the right (he was very kind to share it).  Dewey's work has been featured many places, and he has links to those on his [[http://deweygarrett.com/ | web site]].
+
+In my correspondence with Bill, he has stated that he prefers the term "computer-assisted" over "CNC".  His reasoning is that the use of a computer to help the artist achieve his goal is quite different from the typical use of [[https://en.wikipedia.org/wiki/Numerical_control | computer numerical control (CNC)]].
+
+CNC is often identified with the repeated production of given object, not one-off artistic work, but as noted in the video from Dewey, great artistic work can be done on a computer-driven lathe.
+
+Bill documented the building of his Computerized Ornamental Lathe (COrnLathe&trade;) on his web site.  That site has a load of great information, and I won't take the time to repeat it here.
+
+Bill is to be greatly commended for freely sharing three things :
+
+# the [[https://www.billooms.com/cornlathe/index.html | COrnLathe&trade;]] "hardware" designs he has created,
+# the [[https://www.billooms.com/cornlathe/cornlathe.html | software]] he has created, and
+# the designs he has created for cutting frames.
+
+These videos show Bill and Dewey's lathes in use:
+* [[https://youtu.be/NyyLl65CBsk | Bill's COrnLathe&trade; Decorating A Cube Box]]
+* [[https://youtu.be/3AmL36gEhSk | Dewey's Lathe Pi Box Ornamental Turning]]
+
+----
+
+Paul Paukstelis designed the [[LatheEngraver]] as a CNC-style system with the controls based around the very popular OctoPrint system used for years in 3D printing.  This is currently available as an option for the ornamental turner wanting to pursue such an approach.
+
+(:table width="100%" border=0:)
+(:cellnr width=50% bgcolor=#addfad:)
+'''Advantages'''
+(:cell width=50% bgcolor=#f4c2c2:)
+'''Disadvantages'''
+(:cellnr:)
+# The ornamental turner can add the ornamental embellishments to a piece which was started on the same lathe as it was finished. By not moving the piece between lathes, the ability for introducing error is minimized.
+
+# Once this machine is up and running, it can be programmed to make a lot of the types of cuts that would have required expensive or complicated apparatuses.  These include :
+** [[Curvilinear Slide]]
+** [[Spiral Apparatus]]
+
+# This may be something you wish to pursue if you are interested in technological hobbies like these:
+** 3D printing (especially building your own 3D printers)
+** [[https://www.arduino.cc | Arduino]] and [[https://www.raspberrypi.org | Raspberry Pi]]
+** [[https://en.wikipedia.org/wiki/Numerical_control | CNC]], especially [[http://linuxcnc.org | LinuxCNC]]
+(:cell:)
+# This requires the user to maintain the computer systems.
+** All equipment in the workshop requires preventive maintenance, but patching, software maintenance, etc. are all activities I'd rather leave at work. I want this to be a hobby I can enjoy.
+** Bill keeps his two computers networked together, but not connected to the Internet.  This helps with not having to always keep the systems up-to-date to prevent viruses or other problems.
+
+# The technologies being used require constant vigilance to keep them operational. If a technology is abandoned by a vendor, the user will have to step back and find a new path to address the need.  As Bill notes on his site:
+--> ''Apple, Oracle, and Microsoft make changes faster than I can keep up with them. So now I'm only providing the compiled software package for the same version that I'm using on my own Mac computers in the shop.''
+
+# There doesn't seem to be a large community of people to help if you get into problems.  But possibly, with the growth of hobbyist use of [[https://www.arduino.cc | Arduino]] and [[https://en.wikipedia.org/wiki/Numerical_control | CNC]], that may change.
+(:tableend:)
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

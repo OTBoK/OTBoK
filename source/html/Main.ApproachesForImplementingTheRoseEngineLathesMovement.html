@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <title>OTI BoK | Main / Approaches for Implementing the Rose Engine Lathe's Movement  </title>
+  <!-- Skin Copyright 2017-2024 Petko Yotov www.pmwiki.org/petko ; Skin License GNU GPLv2+ -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel='stylesheet' href='https://otbok.info/pub/skins/pmwiki-responsive/skin.css' type='text/css' />
+  <!--HTMLHeader--><script src='https://otbok.info/pub/pmwiki-darktoggle.js' 
+      data-config='{"enable":3,"label":"Color theme: ","modes":["Light","Dark","Auto"]}'></script><meta http-equiv='Content-Type' content='text/html; charset=utf-8' /><style type='text/css'><!--
+--></style>  <meta name='robots' content='index,follow' />
+<script type='text/javascript' src='https://otbok.info/pub/pmwiki-utils.js?st=1723542805'
+          data-config='{&quot;sortable&quot;:1,&quot;highlight&quot;:0,&quot;copycode&quot;:&quot;&quot;,&quot;toggle&quot;:0,&quot;localtimes&quot;:0,&quot;rediquiet&quot;:0,&quot;updrop&quot;:false,&quot;pmtoc&quot;:{&quot;Enable&quot;:1,&quot;MaxLevel&quot;:6,&quot;MinNumber&quot;:3,&quot;ParentElement&quot;:&quot;&quot;,&quot;NumberedHeadings&quot;:&quot;&quot;,&quot;EnableBacklinks&quot;:0,&quot;EnableQMarkup&quot;:0,&quot;contents&quot;:&quot;Contents&quot;,&quot;hide&quot;:&quot;hide&quot;,&quot;show&quot;:&quot;show&quot;}}' data-fullname='Main.ApproachesForImplementingTheRoseEngineLathesMovement'></script>
+</head>
+<body data-group="Main" data-fullname="Main.ApproachesForImplementingTheRoseEngineLathesMovement">
+  <div id="bodywrap">
+    <input id="wikileft-toggle" type="checkbox"/>
+    <label for="wikileft-toggle" id="wikileft-toggle-label"></label>
+
+    <input id="wikihead-search-toggle" type="checkbox"/>
+    <label for="wikihead-search-toggle" id="wikihead-search-toggle-label"></label>
+    <input id="wikicmds-toggle" type="checkbox"/>
+
+
+<!--PageHeaderFmt-->
+    <header id="wikihead">
+      <div id="wikihead-content">
+        <span id="wikilogo"><a href="https://otbok.info/index.php"><img src="https://ornamentalturners.com/wiki/images/OTI_Logo_Sm.png" alt="OTI BoK"/></a></span>
+        <form id="wikihead-searchform" action="https://otbok.info/index.php" method="get">
+          <span class="pmToggleDarkTheme" title="Toggle dark theme"></span>
+          <span class="headnav" id="wikihead-recent-changes-link">
+            <a href="https://otbok.info/index.php?n=Main.RecentChanges" accesskey="c">Recent Changes</a> -
+          </span>
+          <span id="wikihead-searchlink"><a href="https://otbok.info/index.php?n=Site.Search">Search</a>:</span>
+          <input type="hidden" name="n" value="Main.ApproachesForImplementingTheRoseEngineLathesMovement" />
+          <input type="hidden" name="action" value="search" />
+          <input id="wikihead-searchquery" type="search" name="q" value="" class="inputbox searchbox" placeholder="Search" />
+          <input id="wikihead-searchsubmitbtn" type="submit" class="inputbutton searchbutton" value="Go" />
+        </form>
+      </div><!--wikiheadcontent-->
+    </header><!--wikihead-->
+<!--/PageHeaderFmt-->
+
+    <div id="wikimid">
+<!--PageLeftFmt-->
+      <nav id="wikisidebar">
+        <div id="wikileft">
+          <div class='PmTOCdiv'></div>
+<div class='vspace'></div><h3><a class='wikilink' href='https://otbok.info/index.php?n=Main.HomePage'>Index</a></h3>
+<p class='vspace'><a class='wikilink' href='https://otbok.info/index.php?n=Main.Template'>Template</a>  
+</p>
+<p class='vspace'  style='text-align: right;'> <span style='font-size: 83%;'><a class='wikilink' href='https://otbok.info/index.php?n=Site.SideBar?action=edit'>edit SideBar</a></span>
+</p>
+
+        </div>
+      </nav>
+<!--/PageLeftFmt-->
+
+      <div id="wikibody">
+        <main>
+<!--PageActionFmt-->
+        <label for="wikicmds-toggle" id="wikicmds-toggle-label"></label>
+        <div id='wikicmds'><ul><li class='browse'>      <a accesskey=''  rel='nofollow'  class='selflink' href='https://otbok.info/index.php?n=Main.ApproachesForImplementingTheRoseEngineLathesMovement'>View</a> 
+</li><li class='edit'>      <a accesskey='e'  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.ApproachesForImplementingTheRoseEngineLathesMovement?action=edit'>Edit</a>
+</li><li class='diff'>   <a accesskey='h'  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.ApproachesForImplementingTheRoseEngineLathesMovement?action=diff'>History</a>
+</li><li class='print'>     <a accesskey=''  rel='nofollow'  class='wikilink' href='https://otbok.info/index.php?n=Main.ApproachesForImplementingTheRoseEngineLathesMovement?action=print'>Print</a>
+</li></ul>
+</div>
+<!--/PageActionFmt-->
+<!--PageTitleFmt-->
+          <div id='wikititle'>
+            <div class='pagegroup'><a href='https://otbok.info/index.php?n=Main'>Main</a> /</div>
+            <h1 class='pagetitle'>Approaches for Implementing the Rose Engine Lathe's Movement </h1>
+          </div>
+<!--/PageTitleFmt-->
+
+<!--PageText-->
+<div id='wikitext'>
+<div class='vspace'></div><hr />
+<p>There are a number of approaches that could be taken to achieve ornamental turning. This page outlines the ones I know, and will probably trigger new ideas in the reader.
+</p>
+<div class='vspace'></div><div  style='display: none;' > ################################################ 
+</div>
+<h2><span  style='color: navy;'> Index of Approaches</span></h2>
+<table border='0' width='100%' ><tr><td width='50%'  valign='top'>
+<p><strong>Object</strong> moves (rocks or pumps &amp; rotates<br /><strong>Cutter</strong> stays fixed
+</p>
+<div class='vspace'></div><ul><li><a href='#Traditional'>Traditional Approach</a>
+</li><li><a href='#Coers'>Richard Coers' Approach</a>
+</li><li><a href='#Tallack'>Rod Tallack's Approach</a>
+</li></ul></td><td width='50%'  valign='top'>
+<p><strong>Cutter</strong> moves (rocks or pumps<br /><strong>Objects</strong> stays fixed &amp; rotates
+</p>
+<div class='vspace'></div><ul><li><a href='#PaulCler'>Paul Cler's Approach</a>
+</li><li><a href='#ComputerAssisted'>Computer-assisted Approach</a>
+</li></ul></td></tr></table>
+<p class='vspace'>There are certainly exceptions to these, but these are good starting points for discussion.
+</p>
+<div class='vspace'></div><div  style='display: none;' > ################################################ 
+</div>
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1  id='Traditional'> <span  style='color: navy;'> Traditional Approach</span></h1>
+<table border='0' width='300px' align='right' ><tr><td  valign='top'>
+<div class='frame' style='margin-left: auto; margin-right: auto; width: 300px; text-align: center;' class='img imgonly'> <a class='urllink' href='https://OrnamentalTurners.com/wiki/images/Rotation.png' rel='nofollow'><img src='https://OrnamentalTurners.com/wiki/images/Rotation.png' alt='' /></a></div>
+<div class='frame' style='margin-left: auto; margin-right: auto; width: 300px; text-align: center;' class='img imgonly'> <a class='urllink' href='https://OrnamentalTurners.com/wiki/images/Rocking.png' rel='nofollow'><img src='https://OrnamentalTurners.com/wiki/images/Rocking.png' alt='' /></a></div>
+<div class='frame' style='margin-left: auto; margin-right: auto; width: 300px; text-align: center;' class='img imgonly'> <a class='urllink' href='https://OrnamentalTurners.com/wiki/images/Pumping.png' rel='nofollow'><img src='https://OrnamentalTurners.com/wiki/images/Pumping.png' alt='' /></a></div>
+</td></tr></table>
+<p class='vspace'>The traditional approach to a rose engine is where the object rotates as on a traditional lathe, whilst also moving:
+</p>
+<div class='vspace'></div><ol><li>back and forth, along the X axis (rocking),
+</li><li>back and forth, along the Z axis (pumping), or
+</li><li>both rocking and pumping.
+</li></ol><p class='vspace'>To make these motions happen requires movement that would not happen easily on a traditional lathe.
+</p>
+<p class='vspace'><strong><ins><a class='wikilink' href='https://otbok.info/index.php?n=Main.Rocking'>Rocking</a></ins></strong> requires the head stock to rock back and forth. In the traditional approach, the headstock is mounted on shaft that provides for the rocking motion.
+</p>
+<div class='vspace'></div><ol><li>The upper shaft in the headstock is used to rotate the object.
+</li><li>The lower shaft in the headstock is used to allow for the rocking motion.
+</li></ol><p class='vspace'><strong><ins><a class='wikilink' href='https://otbok.info/index.php?n=Main.Pumping'>Pumping</a></ins></strong> is lateral movement of the upper shaft in the head stock whilst also rotating. This would be a problem if the shaft were held in bearings, so it is typically held in bushings, or the shaft may float on a layer of oil (e.g., journal bearings).
+</p>
+<p class='vspace'>Whilst all that object movement is happening, a cutter, held in a  <a class='wikilink' href='https://otbok.info/index.php?n=Main.CuttingFrame'>cutting frame</a> (or <a class='wikilink' href='https://otbok.info/index.php?n=Main.DrillSpindle'>drill spindle</a>) is cutting into the object.  The cutting frame stays fixed, held in the <a class='wikilink' href='https://otbok.info/index.php?n=Main.QuickChangeToolPost'>quick change tool post</a> on a [cross slide]].
+</p>
+<div class='vspace'></div><div class='img imgcaption'><span class='frame lfloat'> <a class='urllink' href='https://OrnamentalTurners.com/wiki/images/MDFRoseEngine.jpeg' rel='nofollow'><img width='300px' src='https://OrnamentalTurners.com/wiki/images/MDFRoseEngine.jpeg' alt='' /></a><br /><span class='caption'><strong>MDF Rose Engine Lathe</strong></span></span></div>
+<p class='vspace'>This <a class='urllink' href='https://youtu.be/5PHrgVhpDUQ' rel='nofollow'>YouTube video</a> shows all these things happening together.
+</p>
+<p class='vspace'>The <a class='urllink' href='http://www.rogueturner.com/root/MDF_Rose_Engine.html' rel='nofollow'>MDF Rose Engine</a> was designed by Jon Magill, and uses the traditional approach.  The first designs did not make pumping motions; however I believe he has added that functionality in later designs.  Others have also come up with designs to achieve this in different ways (see also, the YouTube video of <a class='urllink' href='https://youtu.be/36N9HJjr5ug' rel='nofollow'>Pat Miller's design</a>).
+</p>
+<div class='vspace'></div>
+<table width='100%' border='0' ><tr><td width='50%' bgcolor='#addfad'  valign='top'>
+<p><strong>Advantages</strong>
+</p></td><td width='50%' bgcolor='#f4c2c2'  valign='top'>
+<p><strong>Disadvantages</strong>
+</p></td></tr><tr><td  valign='top'>
+<ol><li>This style of machine is widely used, and there are loads more people who can help a new person get started.
+<div class='vspace'></div></li><li>If you are considering whether you want to pursue this hobby, this can be a great way to get started.  The design is well documented, and easy to follow.  also, the investment is not high, and the parts can be resold if the artist choses to abandon this craft.
+</li></ol></td><td  valign='top'>
+<ol><li>Depending on what the artist wants to do, the design may have to be started on a traditional lathe (or finished there), and moved to an ornamental lathe.
+<ul><li>These movements allow for the introduction of error.
+</li><li>The amount of error could be small enough that it won't matter.
+</li><li>Error introduction can be minimized by holding the chuck in the lathe via a Morse taper adapter (held in held into place with a draw bar) or a <a class='wikilink' href='https://otbok.info/index.php?n=Main.ColletChuck'>collet chuck</a>.
+</li></ul></li></ol></td></tr></table>
+<div class='vspace'></div><div  style='display: none;' > ################################################ 
+</div>
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1  id='Coers'> <span  style='color: navy;'> Richard Coers' Approach</span></h1>
+<table border='0' width='300px' align='right' ><tr><td  valign='top'>
+<div class='frame' style='margin-left: auto; margin-right: auto; width: 300px; text-align: center;' class='img imgonly'> <a class='urllink' href='https://OrnamentalTurners.com/wiki/images/CoersLathe1.jpg' rel='nofollow'><img src='https://OrnamentalTurners.com/wiki/images/CoersLathe1.jpg' alt='' /></a></div>
+<div class='frame' style='margin-left: auto; margin-right: auto; width: 300px; text-align: center;' class='img imgonly'> <a class='urllink' href='https://OrnamentalTurners.com/wiki/images/CoersLathe2.jpg' rel='nofollow'><img src='https://OrnamentalTurners.com/wiki/images/CoersLathe2.jpg' alt='' /></a></div>
+<p><strong>Richard Coers' Rose Engine Lathe</strong>
+<span style='font-size: 83%;'><em>Images courtesy Richard Coers</em></span>
+</p></td></tr></table>
+<p class='vspace'>Richard Coers first showed an approach on the <a class='urllink' href='https://www.woodturner.org/' rel='nofollow'>American Association of Woodturners'</a> <a class='urllink' href='https://www.aawforum.org/' rel='nofollow'>Forum</a> where a smaller lathe (a midi lathe) is rocked.  Fundamentally, the midi lathe becomes the headstock in an ornamental lathe.
+</p>
+<p class='vspace'>Richard's approach is to mount a rosette on the outboard side of the midi lathe's headstock.  Pictures of this approach are on the right.
+</p>
+<p class='vspace'>I've not seen the work he makes with it (I think he does pen turning on it), but I do like the idea of reusing equipment that is otherwise unused.  So I took that approach and flipped it around though.
+</p>
+<p class='vspace'>My first rose engine lathe held the rosettes on a shaft between the headstock and tailstock, and the object was held in the outboard position (the headstock was rotated 180 degrees).
+</p>
+<p class='vspace'>Videos of my first rose engine lathe in operation are below.
+</p><ul><li><a class='urllink' href='https://youtu.be/s_RHcwzfMLg' rel='nofollow'>RoseEngine1</a>
+</li><li><a class='urllink' href='https://youtu.be/3PAF1XRYJk4' rel='nofollow'>RoseEngine3</a>
+</li></ul><div class='vspace'></div>
+<table width='100%' border='0' ><tr><td width='50%' bgcolor='#addfad'  valign='top'>
+<p><strong>Advantages</strong>
+</p></td><td width='50%' bgcolor='#f4c2c2'  valign='top'>
+<p><strong>Disadvantages</strong>
+</p></td></tr><tr><td  valign='top'>
+<ol><li>If you are considering whether you want to pursue this hobby, this is a way to get started. The investment is not high.
+<div class='vspace'></div></li><li>This approach reuses older machines (which you may have sitting around, taking up space, or just something on which you stub your foot).
+</li></ol></td><td  valign='top'>
+<ol><li>The midi lathe is <strong><ins><em>much heavier</strong></ins></em> than a typical rose engine lathe's headstock, and needs quite a bit of work to stabilize it's motion.  This is a pretty significant design consideration.
+<div class='vspace'></div></li><li>This lathe cannot be modified to accommodate a pumping motion.
+<div class='vspace'></div></li><li>This lathe also takes up quite a bit of space; far more than many other options.
+<div class='vspace'></div></li><li>Each of these machines is a one-off, and the craftsman or craftswoman who wants one will have to build their own.
+<div class='vspace'></div></li><li>There is not a large community of people to help if you get into problems.  (The ornamental turning community is pretty small already, but one-offs like this provide for an even smaller community.)
+</li></ol></td></tr></table>
+<p class='vspace'><span  style='color: red;'> <strong><ins>Update</ins></strong> :  I have abandoned this approach, and built an MDF rose engine lathe.  There are a number of reasons, but suffice it to say, the user community for MDF lathes makes the change worthwhile.</span>
+</p>
+<div class='vspace'></div><div  style='display: none;' > ################################################ 
+</div>
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1  id='Tallack'> <span  style='color: navy;'> Rod Tallack's Approach</span></h1>
+<div class='img imgcaption'><span class='frame rfloat'> <a class='urllink' href='https://OrnamentalTurners.com/wiki/images/RodTallack.jpg' rel='nofollow'><img width='350px' src='https://OrnamentalTurners.com/wiki/images/RodTallack.jpg' alt='' /></a><br /><span class='caption'>Rod Tallack</span></span></div>
+<p class='vspace'>Mr. Tallack told me that ornamental turning just took too long to make a piece.  So he designed a lathe that moves the object quite fast, whilst a router cuts the object.
+</p>
+<p class='vspace'>He wrote a book about it titled, <a class='urllink' href='https://www.amazon.com/Woodturning-Another-Dimension-Rod-Tallack-ebook/dp/B01MUQI5JF/ref=sr_1_1?keywords=Woodturning+%3A+Another+Dimension&amp;qid=1573940139&amp;sr=8-1' rel='nofollow'>Woodturning :  Another Dimension</a>.  Quite the read.
+</p>
+<p class='vspace'>Rod had a YouTube video showing his lathe in action; however I cannot find it anymore.  I watch this thing working and think, something must surely be falling apart soon.  But, I've corresponded with him, and he assures me the machine is quite stable.
+</p>
+<div class='vspace'></div>
+<table width='100%' border='0' ><tr><td width='50%' bgcolor='#addfad'  valign='top'>
+<p><strong>Advantages</strong>
+</p></td><td width='50%' bgcolor='#f4c2c2'  valign='top'>
+<p><strong>Disadvantages</strong>
+</p></td></tr><tr><td  valign='top'>
+<ol><li>The system is really fast, compared to more traditional means.  I read that his system could make a new object in 45 minutes !
+</li></ol></td><td  valign='top'>
+<ol><li>The machine is a one-off, and the artist who wants one will have to build his own (or contract it through a machine shop).
+<div class='vspace'></div></li><li>There are limits to what can be made on this system.
+</li></ol></td></tr></table>
+<div class='vspace'></div><div  style='display: none;' > ################################################ 
+</div>
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1  id='PaulCler'> <span  style='color: navy;'> Paul Cler's Approach</span></h1>
+<div class='img imgcaption'><span class='frame rfloat'> <a class='urllink' href='https://OrnamentalTurners.com/wiki/images/PaulClerLatheAnnoted.jpg' rel='nofollow'><img width='600px' src='https://OrnamentalTurners.com/wiki/images/PaulClerLatheAnnoted.jpg' alt='' /></a><br /><span class='caption'><strong>Paul Cler Lathe</strong></span></span></div>
+<p class='vspace'>Paul Cler built a limited production lathe between 2000 and 2006 (shown in the picture to the right) which works on a different principle:  namely the <a class='wikilink' href='https://otbok.info/index.php?n=Main.GeometricSlide-Rest'>Geometric Slide-Rest</a>, patented by Captain Richard Pudsey Dawson in 1870.
+</p>
+<div class='vspace'></div><ul><li>The object is held in the rotating spindle (<span  style='color: red;'><strong>A</strong></span><span  style='color: black;'>) which can hold the object via a chuck mounted in the Morse taper or the threaded section.</span>
+<div class='vspace'></div></li><li>There is a chassis which handles the movement of the cutter.
+<div class='vspace'></div><ul><li>The direct drive (<span  style='color: red;'><strong>C</strong></span><span  style='color: black;'>) cutter in a horizontal cutting frame (</span><span  style='color: red;'><strong>B</strong></span><span  style='color: black;'>).  (Note:  a cutter could also be driven by an overhead drive.)</span>
+<div class='vspace'></div></li><li>The cutting frame (<span  style='color: red;'><strong>B</strong></span><span  style='color: black;'>) is held in a quick change tool post (QCTP - </span><span  style='color: red;'><strong>D</strong></span><span  style='color: black;'>)</span>
+<div class='vspace'></div></li><li>The QCTP is usually mounted on a cross slide.
+<div class='vspace'></div></li><li>The cross slide is mounted to a platform which is attached to two sets of <a class='urllink' href='https://en.wikipedia.org/wiki/Linear-motion_bearing' rel='nofollow'>linear bearings</a> (not well shown in this picture).  These linear bearings enable movement of the platform in the X or Y axis (or both).
+</li></ul><div class='vspace'></div></li><li>The motor (<span  style='color: red;'><strong>G</strong></span><span  style='color: black;'>) that drives the spindle's rotational movement also drives a shaft (</span><span  style='color: red;'><strong>H</strong></span><span  style='color: black;'>) which rotates the rosette (</span><span  style='color: red;'><strong>E</strong></span><span  style='color: black;'>).  The rosette's shape then drives the movement of the cross slide along the linear bearings.</span>
+<div class='vspace'></div></li><li>The motor (<span  style='color: red;'><strong>G</strong></span><span  style='color: black;'>) also drives a <a style='color: black' class='wikilink' href='https://otbok.info/index.php?n=Main.Leadscrew'>leadscrew</a> (</span><span  style='color: red;'><strong>F</strong></span><span  style='color: black;'>).  This leadscrew provides for driving the cutter's movement along the Z axis, like would be needed to use a curvilinear slide.</span>
+</li></ul><p class='vspace'>This approach greatly interests me.
+</p>
+<div class='vspace'></div><ul><li>I believe a chassis can be made to fit on the bed of a traditional lathe, and this chassis can also use <a class='urllink' href='https://en.wikipedia.org/wiki/Linear-motion_bearing' rel='nofollow'>linear bearings</a> to work like the one on the Paul Cler lathe for driving the action of the cutting frame.
+<div class='vspace'></div></li><li>The lathe's spindle can also be outfitted with a <a class='urllink' href='https://en.wikipedia.org/wiki/Stepper_motor' rel='nofollow'>stepper motor</a> to make this happen, and to drive the lathe shaft's rotation (like the motor labeled with <span  style='color: red;'><strong>G</strong></span><span  style='color: black;'>, above does).</span>
+</li></ul><p class='vspace'>Jean Wiggins inherited a Cler lathe from her husband. In this <a class='urllink' href='https://youtu.be/8Se2ba-bJHc' rel='nofollow'>YouTube video</a>, she gives a tour of her shop and lathe, gives lessons learned in Ornamental Turning, and tells stories about various past projects.
+</p>
+<p class='vspace'>This <a class='urllink' href='https://youtu.be/D7KsfLKJoBk' rel='nofollow'>YouTube video</a> from cbwim implements such Cler's approach. He used linear bearings for the movement along the X and Z axes. And he is rotating the spindle by hand. Turning the spindle without automation is typical for the guilloché he's doing.
+</p>
+<p class='vspace'>This <a class='urllink' href='https://youtu.be/KyMAn3FiFIA?si=gVjofhGasYNeSD-Q' rel='nofollow'>YouTube video</a> from Lignolathe also implements such Cler's approach.  That channel has a few other videos worth reviewing if you are going to pursue this path.
+</p>
+<div class='vspace'></div>
+<table width='100%' border='0' ><tr><td width='50%' bgcolor='#addfad'  valign='top'>
+<p><strong>Advantages</strong>
+</p></td><td width='50%' bgcolor='#f4c2c2'  valign='top'>
+<p><strong>Disadvantages</strong>
+</p></td></tr><tr><td  valign='top'>
+<ol><li>Adding a Paul Cler type chassis to a traditional lathe will allow the ornamental turner to :
+<ul><li>Make larger pieces.
+</li><li>Add the ornamental embellishments to a piece which was started on the same lathe as it was finished.  By not moving the piece between lathes, the ability for introducing error is minimized.
+</li></ul></li></ol></td><td  valign='top'>
+<ol><li>The traditional lathe can't be used for other work until the object is finished.
+<div class='vspace'></div></li><li>There are more moving pieces, so preventive maintenance will be quite necessary.
+<div class='vspace'></div></li><li>There doesn't seem to be a large community of people to help if you get into problems.
+</li></ol></td></tr></table>
+<p class='vspace'>There is a good article where this approach was taken: <strong>Elementary Geometric Turning</strong> by Roger Malcomson and George Popplewell.  <a class='urllink' href='https://the-sot.org' rel='nofollow'>The Society of Ornamental Turners</a> Bulletin 146, Spring, 2022, pg. 5
+</p>
+<div class='vspace'></div><div  style='display: none;' > ################################################ 
+</div>
+<table border='0' width='100%' bgcolor='darkblue' ><tr><td width='100%'  valign='top'>
+</td></tr></table>
+<h1  id='ComputerAssisted'> <span  style='color: navy;'> Computer-Assisted Approach</span></h1>
+<table border='0' width='500px' align='right' ><tr><td width='100%'  valign='top'>
+<div class='img imgcaption'><span class='frame rfloat'> <a class='urllink' href='https://OrnamentalTurners.com/wiki/images/COrnLatheGOverall.jpg' rel='nofollow'><img width='500px' src='https://OrnamentalTurners.com/wiki/images/COrnLatheGOverall.jpg' alt='' /></a><br /><span class='caption'><strong>COrnLathe&trade;</strong></span></span></div>
+<div class='img imgcaption'><span class='frame rfloat'> <a class='urllink' href='https://OrnamentalTurners.com/wiki/images/OomsBill-Egg19.jpg' rel='nofollow'><img width='500px' src='https://OrnamentalTurners.com/wiki/images/OomsBill-Egg19.jpg' alt='' /></a><br /><span class='caption'><strong>Tri-Layer Box</strong></span></span></div>
+<p><em>Images courtesy Bill Ooms</em>
+</p></td></tr></table>
+<p class='vspace'><a class='urllink' href='https://www.billooms.com/gallery.html' rel='nofollow'>Bill Ooms</a> and <a class='urllink' href='http://deweygarrett.com/' rel='nofollow'>Dewey Garrett</a> are also the leading pioneers in the use of computerization as an approach to ornamental turning.  Both have <a class='urllink' href='http://www.YouTube.com' rel='nofollow'>YouTube</a> channels with videos worth viewing:
+</p>
+<div class='vspace'></div><ul><li><a class='urllink' href='https://www.youtube.com/user/dngarrett' rel='nofollow'>dngarrett</a>
+</li><li><a class='urllink' href='https://www.youtube.com/user/MrBillOoms' rel='nofollow'>MrBillOoms</a>
+</li></ul><p class='vspace'>Bill and Dewey are very accomplished artists who have created great works.  The piece that I consider to be Bill's most beautiful is shown to the right (he was very kind to share it).  Dewey's work has been featured many places, and he has links to those on his <a class='urllink' href='http://deweygarrett.com/' rel='nofollow'>web site</a>.
+</p>
+<p class='vspace'>In my correspondence with Bill, he has stated that he prefers the term "computer-assisted" over "CNC".  His reasoning is that the use of a computer to help the artist achieve his goal is quite different from the typical use of <a class='urllink' href='https://en.wikipedia.org/wiki/Numerical_control' rel='nofollow'>computer numerical control (CNC)</a>.
+</p>
+<p class='vspace'>CNC is often identified with the repeated production of given object, not one-off artistic work, but as noted in the video from Dewey, great artistic work can be done on a computer-driven lathe.
+</p>
+<p class='vspace'>Bill documented the building of his Computerized Ornamental Lathe (COrnLathe&trade;) on his web site.  That site has a load of great information, and I won't take the time to repeat it here.
+</p>
+<p class='vspace'>Bill is to be greatly commended for freely sharing three things :
+</p>
+<div class='vspace'></div><ol><li>the <a class='urllink' href='https://www.billooms.com/cornlathe/index.html' rel='nofollow'>COrnLathe&trade;</a> "hardware" designs he has created,
+</li><li>the <a class='urllink' href='https://www.billooms.com/cornlathe/cornlathe.html' rel='nofollow'>software</a> he has created, and
+</li><li>the designs he has created for cutting frames.
+</li></ol><p class='vspace'>These videos show Bill and Dewey's lathes in use:
+</p><ul><li><a class='urllink' href='https://youtu.be/NyyLl65CBsk' rel='nofollow'>Bill's COrnLathe&trade; Decorating A Cube Box</a>
+</li><li><a class='urllink' href='https://youtu.be/3AmL36gEhSk' rel='nofollow'>Dewey's Lathe Pi Box Ornamental Turning</a>
+</li></ul><div class='vspace'></div><hr />
+<p class='vspace'>Paul Paukstelis designed the <a class='wikilink' href='https://otbok.info/index.php?n=Main.LatheEngraver'>LatheEngraver</a> as a CNC-style system with the controls based around the very popular OctoPrint system used for years in 3D printing.  This is currently available as an option for the ornamental turner wanting to pursue such an approach.
+</p>
+<div class='vspace'></div>
+<table width='100%' border='0' ><tr><td width='50%' bgcolor='#addfad'  valign='top'>
+<p><strong>Advantages</strong>
+</p></td><td width='50%' bgcolor='#f4c2c2'  valign='top'>
+<p><strong>Disadvantages</strong>
+</p></td></tr><tr><td  valign='top'>
+<ol><li>The ornamental turner can add the ornamental embellishments to a piece which was started on the same lathe as it was finished. By not moving the piece between lathes, the ability for introducing error is minimized.
+<div class='vspace'></div></li><li>Once this machine is up and running, it can be programmed to make a lot of the types of cuts that would have required expensive or complicated apparatuses.  These include :
+<ul><li><a class='wikilink' href='https://otbok.info/index.php?n=Main.CurvilinearSlide'>Curvilinear Slide</a>
+</li><li><a class='wikilink' href='https://otbok.info/index.php?n=Main.SpiralApparatus'>Spiral Apparatus</a>
+</li></ul><div class='vspace'></div></li><li>This may be something you wish to pursue if you are interested in technological hobbies like these:
+<ul><li>3D printing (especially building your own 3D printers)
+</li><li><a class='urllink' href='https://www.arduino.cc' rel='nofollow'>Arduino</a> and <a class='urllink' href='https://www.raspberrypi.org' rel='nofollow'>Raspberry Pi</a>
+</li><li><a class='urllink' href='https://en.wikipedia.org/wiki/Numerical_control' rel='nofollow'>CNC</a>, especially <a class='urllink' href='http://linuxcnc.org' rel='nofollow'>LinuxCNC</a>
+</li></ul></li></ol></td><td  valign='top'>
+<ol><li>This requires the user to maintain the computer systems.
+<ul><li>All equipment in the workshop requires preventive maintenance, but patching, software maintenance, etc. are all activities I'd rather leave at work. I want this to be a hobby I can enjoy.
+</li><li>Bill keeps his two computers networked together, but not connected to the Internet.  This helps with not having to always keep the systems up-to-date to prevent viruses or other problems.
+</li></ul><div class='vspace'></div></li><li>The technologies being used require constant vigilance to keep them operational. If a technology is abandoned by a vendor, the user will have to step back and find a new path to address the need.  As Bill notes on his site:
+<div class='indent'><em>Apple, Oracle, and Microsoft make changes faster than I can keep up with them. So now I'm only providing the compiled software package for the same version that I'm using on my own Mac computers in the shop.</em>
+</div><div class='vspace'></div></li><li>There doesn't seem to be a large community of people to help if you get into problems.  But possibly, with the growth of hobbyist use of <a class='urllink' href='https://www.arduino.cc' rel='nofollow'>Arduino</a> and <a class='urllink' href='https://en.wikipedia.org/wiki/Numerical_control' rel='nofollow'>CNC</a>, that may change.
+</li></ol></td></tr></table>
+<div class='vspace'></div><div  style='display: none;' >  ##########  Standard Footer for all pages ########## 
+</div>
+<table border='1' width='100%' bgcolor='LightGray' ><tr><td width='100%'  valign='top'>
+<p  style='text-align: center;'> <a class='wikilink' href='https://otbok.info/index.php?n=Main.AboutThisSite'>About this Site</a>
+</p>
+<p class='vspace'><span style='font-size: 83%;'><strong>Disclaimer</strong>: eMail comments to me at <a class='urllink' href='mailto:OTBookOfKnowledge@Gmail.com' rel='nofollow'>OTBookOfKnowledge @ Gmail.com</a>. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.</span>
+</p></td></tr></table>
+</div>
+
+        </main>
+
+      </div><!--wikibody-->
+
+    </div><!--wikimid-->
+
+
+<!--PageFooterFmt-->
+    <footer id='wikifoot'>
+      <div id="wikifoot-links" class="footnav">
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.ApproachesForImplementingTheRoseEngineLathesMovement?action=edit">Edit</a> -
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.ApproachesForImplementingTheRoseEngineLathesMovement?action=diff">History</a> -
+        <a rel="nofollow" href="https://otbok.info/index.php?n=Main.ApproachesForImplementingTheRoseEngineLathesMovement?action=print" target="_blank">Print</a> -
+        <a href="https://otbok.info/index.php?n=Main.RecentChanges">Recent Changes</a> -
+        <a href="https://otbok.info/index.php?n=Site.Search">Search</a>
+      </div>
+      <div id="wikifoot-lastmod" class="lastmod">Page last modified on November 17, 2026, at 09:03 pm</div>
+    </footer>
+<!--/PageFooterFmt-->
+    <div id="wikioverlay"></div>
+  </div><!--bodywrap-->
+
+  <script type='text/javascript' src='https://otbok.info/pub/skins/pmwiki-responsive/skin.js' async></script>
+
+<!--HTMLFooter-->
+
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl506289'},{'dcenter':'p3'},{'cp_id':'2513361'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+

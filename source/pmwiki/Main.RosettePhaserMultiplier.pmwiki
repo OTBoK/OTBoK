@@ -1,0 +1,915 @@
+(:title Rosette Phaser / Multiplier :)
+
+----
+%rframe width=300px% [[https://OrnamentalTurners.com/wiki/images/RPM%20Installed.png | https://OrnamentalTurners.com/wiki/images/RPM%20Installed.png]] | '''Rosette Phaser / Multiplier Installed on\\
+an MDF Rose Engine Lathe'''
+
+Tom Johanson came up with the idea of adding a second drive motor to the MDF Rose Engine Lathe, letting it drive the rotation of the rosettes.  By doing this, the spindle drive motor is no longer driving the rosette rotation; only the rotation of the object being turned.
+
+Ed French then added the functionality to use this in version 3.0 of [[ELFOS]] (more information about that system is available at the [[https://mdfre2.colvintools.com | MDF Rose Engine Lathe 2.0 Library]]).
+
+Together, these deliver these functions for the turner:
+
+# multiplication of the rosette's patterns, including making virtual rosettes which would otherwise be impossible to use,
+# indexing of the rosette, separate from the object held in the spindle (as done using the worm screw on a [[crossing wheel]]),
+# phasing of the rosette (as done using phasing holes on the rosette or a [[crossing wheel]]), and
+# dynamic phasing of the rosette.
+
+%comment% *************************************************************************************************
+%comment% ***************************** Rosette Pattern Multiplication *************************************
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+----
+!! %navy% Rosette Pattern Multiplication
+
+%rframe width=300px% [[https://OrnamentalTurners.com/wiki/images/Oval.png | https://OrnamentalTurners.com/wiki/images/Oval.png]] | '''Oval Rosette'''
+
+By rotating the rosette at a different speed from the object, the rosette's pattern will be repeated more or less often.  For example, if the rosette is rotating at twice the speed of the object, then the effect will be the same as having twice the patterns on the rosette.
+
+The picture to the right shows an oval rosette with three multiplication factors, all using the same starting point (at 9:00 in the picture).
+
+* The black line is at 100% (i.e., no multiplication).
+        
+* %red% The red line is at 50%. %black%  At 50%, there is only one lobe on the oval, making it rather circular.
+        
+* %blue% The blue line is at 200%. %black%  At 200%, there are four lobes.  This looks like two oval rosettes were overlaid at 90&deg; to each other.
+
+
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+Below are some examples using an F-4 rosette:
+
+(:table border=0 width=100%:)
+(:cellnr align="left" valign="middle" width=25% :)
+Actual Rosette = F-4\\
+Speed Differential = 50%\\
+Effective Rosette = F-2
+(:cell align="center" valign="middle" width=25% :)
+%cframe width=250px% https://OrnamentalTurners.com/wiki/images/F4%20050.png
+(:cell align="left" valign="middle" width=25% :)
+Actual Rosette = F-4\\
+Speed Differential = 75%\\
+Effective Rosette = F-3
+(:cell align="center" valign="middle" width=25% :)
+%cframe width=250px% https://OrnamentalTurners.com/wiki/images/F4%20075.png
+(:cellnr align="left" valign="middle" :)
+Actual Rosette = F-4\\
+Speed Differential = 100%\\
+Effective Rosette = F-4
+(:cell align="center" valign="middle":)
+%cframe width=250px% https://OrnamentalTurners.com/wiki/images/F4%20100.png
+(:cell align="left" valign="middle":)
+Actual Rosette = F-4\\
+Speed Differential = 125%\\
+Effective Rosette = F-5
+(:cell align="center" valign="middle":)
+%cframe width=250px% https://OrnamentalTurners.com/wiki/images/F4%20125.png
+
+(:cellnr align="left" valign="middle":)
+Actual Rosette = F-4\\
+Speed Differential = 150%\\
+Effective Rosette = F-6
+(:cell align="center" valign="middle":)
+%cframe width=250px% https://OrnamentalTurners.com/wiki/images/F4%20150.png
+
+(:cell align="left" valign="middle":)
+Actual Rosette = F-4\\
+Speed Differential = 200%\\
+Effective Rosette = F-8
+(:cell align="center" valign="middle":)
+%cframe width=250px% https://OrnamentalTurners.com/wiki/images/F4%20200.png
+(:tableend:)
+
+This opens up opportunities for the turner to have access to previously unavailable rosettes.
+
+(:table border=0 width=100%:)
+(:cellnr align="left" valign="middle" width=25% :)
+Actual Rosette = GDP-3\\
+Speed Differential = 50%\\
+Effective Rosette = GDP-1.5
+
+It takes 2 revolutions to complete the pattern.
+(:cell align="center" valign="middle": width=25% :)
+%cframe width=250px% https://OrnamentalTurners.com/wiki/images/GDP-3%20050.png
+(:cell align="left" valign="middle" width=25% :)
+Actual Rosette = A-96\\
+Speed Differential = 100%\\
+Effective Rosette = A-96
+(:cell align="center" valign="middle" width=25% :)
+%cframe width=250px% https://OrnamentalTurners.com/wiki/images/A96%20100.png
+(:cellnr align="left" valign="middle":)
+Actual Rosette = GDP-3\\
+Speed Differential = 100%\\
+Effective Rosette = GDP-3
+(:cell align="center" valign="middle":)
+%cframe width=250px% https://OrnamentalTurners.com/wiki/images/GDP-3%20100.png
+(:cell align="left" valign="middle":)
+Actual Rosette = A-96\\
+Speed Differential = 200%\\
+Effective Rosette = A-192
+(:cell align="center" valign="middle":)
+%cframe width=250px% https://OrnamentalTurners.com/wiki/images/A96%20200.png
+(:cellnr align="left" valign="middle":)
+Actual Rosette = GDP-3\\
+Speed Differential = 200%\\
+Effective Rosette = GDP-6
+(:cell align="center" valign="middle":)
+%cframe width=250px% https://OrnamentalTurners.com/wiki/images/GDP-3%20200.png
+(:cell align="left" valign="middle":)
+&nbsp;
+(:tableend:)
+
+Rosettes with different lobe structures have different amplitudes.  For example, an F1 at 400% is very different from an F4 at 100%.
+
+(:table border=0 width=100%:)
+(:cellnr align="left" valign="middle" width=25% :)
+Actual Rosette = F-4\\
+Speed Differential = 100%\\
+Effective Rosette = F-4
+(:cell align="center" valign="middle" width=25% :)
+%cframe width=250px% https://OrnamentalTurners.com/wiki/images/F4%20100.png
+(:cell align="left" valign="middle" width=25% :)
+Actual Rosette = F-1\\
+Speed Differential = 400%\\
+Effective Rosette = ???
+(:cell align="center" valign="middle" width=25% :)
+%cframe width=250px% https://OrnamentalTurners.com/wiki/images/F1%20400.png
+(:tableend:)
+
+(:table border=0 width=100%:)
+(:cellnr width=35%:)
+----
+(:cell width=65%:)
+(:tableend:)
+!!! %navy% "Impossible" Rosettes
+
+%lframe width=250px% https://OrnamentalTurners.com/wiki/images/Rosette-One-Lobe.png | '''One-Lobed Rosette'''
+Tom was able to demonstrate some really unique features using his One-Lobed Rosette.  By running the rosette at 16x the speed of the spindle, the effective result was a rosette which looked like the pattern shown to the left.
+
+%rframe width=175px% https://OrnamentalTurners.com/wiki/images/Rosette-One-Lobe-16x.png | '''16-Lobed Virtual Rosette'''
+Such a pattern of rises and falls would be impossible for a rubber to follow, so this would be a rosette which would be "impossible" to use.
+
+%comment% *************************************************************************************************
+%comment% ************************************ Rosette Indexing *******************************************
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+----
+!! %navy% Rosette Indexing
+
+If the turner wants to adjust the rotational alignment of the rosette to the object being turned, there are a number of ways to do that; however the approach here is easiest.  The steps would be:
+
+# %gray% Secure the object in the chuck, and ensure it is aligned properly along the Z axis.
+
+# %gray% Ensure the cutter is properly aligned, especially along the Y axis.
+
+# %gray% Rotate the spindle so that the object is set at the desired starting point for cuts.
+
+# %red% Index the rosette (relative to the object held in the spindle) so that it is also aligned with the starting point for cutting. %black% This is the new functionality for the MDF Rose Engine Lathe, and is similar to what is provided by the worm screw on a crossing wheel.
+        
+# %gray% Begin cutting ...
+
+An example of where this function would be quite useful is when adding ornamentation to a segmented or staved piece.  The piece can be rotated so that the pattern imparted by the rosette would start wherever the turner wanted.
+
+%comment% *************************************************************************************************
+%comment% ************************************* Rosette Phasing *******************************************
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+----
+!! %navy% Rosette Phasing
+
+As the rosette can be indexed independently from the spindle, the effect of phasing can be also achieved.  This is especially easy when using [[ELFOS]] as indexing can be done in divisions of a circle.  
+
+For example, if you are using a 7-sided rosette, 
+* 1 lobe = '^[-1-]^'/'_[-7-]_''^th^' of a circle
+* '^[-1-]^'/'_[-2-]_' lobe = '^[-1-]^'/'_[-14-]_''^th^' of a circle
+* '^[-1-]^'/'_[-4-]_' lobe = '^[-1-]^'/'_[-28-]_''^th^' of a circle
+Each indexing of the rosette, using 28 divisions of a circle, will achieve indexing the rosette by '^[-1-]^'/'_[-4-]_' lobe.
+
+See also, [[#UsageNotes | Usage Notes]].
+
+%comment% *************************************************************************************************
+%comment% ******************************* Dynamic Rosette Phasing ***************************************
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+----
+!! %navy% Dynamic Rosette Phasing
+
+%rframe width=200px% [[https://OrnamentalTurners.com/wiki/images/RPM-Tudor-8.jpeg | https://OrnamentalTurners.com/wiki/images/RPM-Tudor-8.jpeg]] | '''Tudor-8 pattern wrapped\\
+180&deg; around a cylinder'''
+
+With the historical way in which phasing has been implemented, a series of cuts would be made, and then the rosette would be rotated (phased) relative to the object being cut.  This certainly enabled some wonderful artistic effects.
+
+With dynamic phasing, there is no need to stop the cutting before phasing.
+
+An example of where this function would be useful is when cutting along the side of a piece using a linear or curvilinear slide.  As the cutter is moved along the piece, the rosette can be phased dynamically.  The effect would be to impart the rosette's design helically along the object, similar to screw threads.
+
+The piece shown to the right shows such a pattern of rosette rotation.
+
+%comment% *************************************************************************************************
+%comment% ********************** Examples of work produced with this device ******************************
+>>comment<<
+(:table border=0:)
+(:cellnr width=100%:)
+----
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+%comment% *************************************************************************************************
+%comment% **************************** Examples of this device in use **************************************
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+----
+! %navy% Examples of this device in use
+
+%rframe width=300px% https://OrnamentalTurners.com/wiki/images/Rosette%20Paper%20Chuck%20-%20Oval%20Near%20Side%20Rot.png | '''Oval Rosette'''
+
+Tom Johanson did some testing surrounding the multiplication of the rosette's patterns. His tests were to try various options on the multiplication percentage when using an oval rosette.  The oval rosette was chosen as its pattern collapses when the cut radius is small.  This can be seen in the paper chuck drawing of an oval rosettes's pattern, shown to the right.
+
+In this testing, the relationship of the rosette to the spindle's speed is reflected in the table below.  All the drawings were made at a small diameter, with the same pen setting, and the same amplitude adjustment (100%).
+
+What was found is that the percentage selection can drive an increase or decrease in the number of lobes (as noted above).  Where there is an integer number of lobes, the results were shown in the table below on a row basis.
+
+The columns in the table below, the number of revolutions, represents the full revolutions required to complete the pattern.
+
+(:table border=1:)
+(:cellnr bgcolor="navy" align="left" valign="left" width=50px:)
+(:cell bgcolor="navy" align="center" valign="middle" colspan=8:)
+%white% '''Revolutions'''
+(:cellnr bgcolor="navy" align="left" valign="left":)
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''1'''
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''2'''
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''3'''
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''4'''
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''5'''
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''6'''
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''7'''
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''8'''
+>>comment<<
+1 Lobe
+>><<
+(:cellnr bgcolor="navy" align="center" valign="middle":)
+%white% 1\\
+Lobe
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L1-P50-R1.png
+50%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L1-P25-R2.png
+25%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L1-P16.666-R3.png
+16.667%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L1-P12.5-R4.png
+12.5%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L1-P10-R5.png
+10%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L1-P8.333-R6.png
+8.333%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L1-P7.1429-R7.png
+7.1429%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L1-P6.25-R8.png
+6.25%
+>>comment<<
+2 Lobes
+>><<
+(:cellnr bgcolor="navy" align="center" valign="middle":)
+%white% 2\\
+Lobes
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L2-P100-R1.png
+100%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+50% = 1 lobe,\\
+1 revolution
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L2-P33.33-R3.png
+33.333%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+25% = 1 lobe,\\
+2 revolutions
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L2-P20-R5.png
+20%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+16.667% = 1 lobe,\\
+3 revolutions
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L2-P14.286-R7.png
+14.286%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+12.5% = 1 lobe,\\
+4 revolutions
+>>comment<<
+3 Lobes
+>><<
+(:cellnr bgcolor="navy" align="center" valign="middle":)
+%white% 3\\
+Lobes
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L3-P150-R1.png
+150%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L3-P75-R2.png
+75%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+50% = 1 lobe,\\
+1 revolution
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L3-P37.5-R4.png
+37.5%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L3-P30-R5.png
+30%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+25% = 1 lobe,\\
+2 revolutions
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L3-P21.429-R7.png
+21.429%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L3-P18.75-R8.png
+18.75%
+>>comment<<
+4 Lobes
+>><<
+(:cellnr bgcolor="navy" align="center" valign="middle":)
+%white% 4\\
+Lobes
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L4-P200-R1.png
+200%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+100% = 2 lobes,\\
+1 revolution
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L4-P66.667-R3.png
+66.67%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+50% = 1 lobe,\\
+1 revolution
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L4-P40-R5.png
+40%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+33.333% = 2 lobes,\\
+2 revolutions
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L4-P28.971-R7.png
+28.571%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+25% = 1 lobe,\\
+2 revolutions
+>>comment<<
+5 Lobes
+>><<
+(:cellnr bgcolor="navy" align="center" valign="middle":)
+%white% 5\\
+Lobes
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L5-P250-R1.png
+250%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L5-P125-R2.png
+125%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L5-P83.333-R3.png
+83.333%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L5-P62.5-R4.png
+62.5%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+50% = 1 lobe,\\
+1 revolution
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L5-P41.666-R6.png
+41.667%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L5-P35.714-R7.png
+35.714%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L5-P31.25-R8.png
+31.25%
+>>comment<<
+6 Lobes
+>><<
+(:cellnr bgcolor="navy" align="center" valign="middle":)
+%white% 6\\
+Lobes
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L6-P300-R1.png
+300%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+150% = 3 lobes,\\
+1 revolution
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+100% = 2 lobes,\\
+1 revolution
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+75% = 3 lobe,\\
+2 revolutions
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L6-P60-R5.png
+60%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+50% = 1 lobe,\\
+1 revolution
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L6-P42.857-R7.png
+42.857%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+37.5% = 3 lobe,\\
+4 revolutions
+>>comment<<
+7 Lobes
+>><<
+(:cellnr bgcolor="navy" align="center" valign="middle":)
+%white% 7\\
+Lobes
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L7-P350-R1.png
+350%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L7-P175-R2.png
+175%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L7-P116.666-R3.png
+116.667%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L7-P87.5-R4.png
+87.5%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L7-P70-R5.png
+70%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L7-P58.33-R6.png
+58.33%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+50% = 1 lobe,\\
+1 revolution
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L7-P43.75-R8.png
+43.75%
+>>comment<<
+8 Lobes
+>><<
+(:cellnr bgcolor="navy" align="center" valign="middle":)
+%white% 8\\
+Lobes
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L8-P400-R1.png
+400%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+200% = 4 lobes,\\
+1 revolution
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L8-P133.33-R3.png
+133.33%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+100% = 2 lobes,\\
+1 revolution
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L8-P80-R5.png
+80%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a''''''\\
+66.67% = 4 lobes,\\
+3 revolutions
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L8-P57.143-R7.png
+57.143%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+50% = 1 lobe,\\
+1 revolution
+>>comment<<
+9 Lobes
+>><<
+(:cellnr bgcolor="navy" align="center" valign="middle":)
+%white% 9\\
+Lobes
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L9-P450-R1.png
+450%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L9-P225-R2.png
+225%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+300% = 6 lobes,\\
+1 revolution
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L9-P112.5-R4.png
+112.5%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L9-P90-R5.png
+90%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+75% = 3 lobes,\\
+2 revolutions
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L9-P64.286-R7.png
+64.286%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L9-P56.23-R8.png
+56.23%
+>>comment<<
+10 Lobes
+>><<
+(:cellnr bgcolor="navy" align="center" valign="middle":)
+%white% 10\\
+Lobes
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L10-P500-R1.png
+500%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+250% = 5 lobes,\\
+1 revolution
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L10-P166.66-R3.png
+166.67%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+125% = 5 lobes,\\
+1 revolutions
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+100% = 2 lobes,\\
+1 revolution
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+83.33% = 5 lobes,\\
+3 revolutions
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L10-P71.429-R7.png
+71.429%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''\\
+62.5% = 5 lobes,\\
+4 revolutions
+(:tableend:)
+
+To generalize what was found, for a given number of Lobes(L),
+
+--> M3Speed'_L_' = Lobes &times; 50%
+
+There are solutions also at harmonic values to this speed.  So, for a given harmonic value (H),
+
+--> M3Speed'_LH_' = M3Speed'_L_' &divide; H
+
+What was also found is that the number of revolutions (R)  required to complete the pattern equals the harmonic.
+
+--> R = H
+
+(:table border=0  width=100%:)
+(:cellnr align="center" valign="top" width=100px:)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L5-P83.333-R3.png
+'''5 Lobes'''\\
+'''3d Harmonic'''
+(:cell align="left" valign="top":)
+So, if you want 5 lobes with a design at the 3rd harmonic, the speed of M3 would need to be:
+
+--> L = 5
+--> H = 3
+--> R = 3
+
+--> M3Speed'_L5_' = 5 &times; 50%
+--> M3Speed'_L5_' = 250%
+
+--> M3Speed'_L5H3_' = 250% &divide; 3
+--> M3Speed'_L5H3_' = 83.33%
+
+
+(:table border=0  width=100%:)
+(:cellnr align="center" valign="top" width=100px:)
+(:cell align="left" valign="top":)
+Where there are blank cells in this table, there is no good solution.  For example, there are desired solutions such as:
+ 
+--> L = 3
+--> H = 3
+
+--> M3Speed'_L3_' = 3 &times; 50%
+--> M3Speed'_L3_' = 150%
+
+--> M3Speed'_L3H3_' = 150% &divide; 3
+--> M3Speed'_L3H3_' = 50%
+
+(:cellnr align="center" valign="top" width=100px:)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-L1-P50-R1.png
+'''1 Lobe'''\\
+'''1st Harmonic'''
+(:cell align="left" valign="top":)
+In theory that should work; however we also know that 50% yields a 1 Lobe object at the 1st harmonic.
+(:tableend:)
+
+------
+
+%rframe width=250px% https://OrnamentalTurners.com/wiki/images/Rosette%20Paper%20Chuck%20-%20Bumpy%20Ellipse%20Near%20Side%20Rot.png | '''Bumpy Ellipse Rosette'''
+
+Tom Johanson then ran a subset of this test again using the Bumpy Ellipse rosette.
+
+What is greatly interesting here is how, at 11 and 12 revolutions, the bumps on the rosette become lobes in the design.
+
+(:table border=1:)
+>>comment<<
+Header
+>><<
+(:cellnr bgcolor="navy" align="center" valign="middle" colspan=7:)
+%white% '''Revolutions'''
+(:cellnr bgcolor="navy" align="left" valign="left" width=50px:)
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''1'''
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''2'''
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''3'''
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''4'''
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''5'''
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''6'''
+>>comment<<
+5 Lobes
+>><<
+(:cellnr bgcolor="navy" align="center" valign="middle":)
+%white% 5\\
+Lobes
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-Bumpy-L5-P250-R1.png
+250%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-Bumpy-L5-P125-R2.png
+125%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-Bumpy-L5-P83.33-R3.png
+83.33%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-Bumpy-L5-P62.5-R4.png
+62.5%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-Bumpy-L5-P41.666-R6.png
+41.666%
+(:tableend:)
+
+(:table border=1 align="right":)
+>>comment<<
+Header
+>><<
+(:cellnr bgcolor="navy" align="center" valign="middle" colspan=7:)
+%white% '''Revolutions'''
+(:cellnr bgcolor="navy" align="left" valign="left" width=50px:)
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''7'''
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''8'''
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''9'''
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''10'''
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''11'''
+(:cell bgcolor="navy" align="center" valign="middle" width=100px:)
+%white% '''12'''
+>>comment<<
+5 Lobes
+>><<
+(:cellnr bgcolor="navy" align="center" valign="middle":)
+%white% 5\\
+Lobes\\
+(cont'd)
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-Bumpy-L5-P35.714-R7.png
+35.714%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-Bumpy-L5-P31.25-R8.png
+31.25%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-Bumpy-L5-P27.777-R9.png
+27.777%
+(:cell align="center" valign="middle" bgcolor="gray":)
+%white% '''''n/a'''''
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-Bumpy-L5-P22.727-R11.png
+22.727%
+(:cell align="center" valign="middle":)
+%cframe width=100px% https://OrnamentalTurners.com/wiki/images/RPM-Bumpy-L5-P20.833-R12.png
+20.833%
+(:tableend:)
+
+%comment% *************************************************************************************************
+%comment% ************************************* Usage Notes **********************************************
+[[#UsageNotes]]
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+----
+! %navy% Usage Notes
+
+!! %navy% Phasing a Rosette's Design
+Phasing of the design can be achieved by:
+* Indexing the rosette whilst keeping the spindle fixed, or
+* Indexing the spindle whilst keeping the rosette fixed.
+
+It is recommended that you pick one approach and always use that one.  This will develop muscle memory and make repeatability easier.  Otherwise it would be too easy to make a mistake.
+
+!! %navy% Phasing a Virtualized Rosette's Design
+When using rosette multiplication, the indexing for phasing is different when indexing the rosette than when indexing the spindle.
+
+'''{+Example+}'''[[<<]]
+For this example, an 8-sided rosette will be virtualized to be 7-sided by rotating the rosette at '^[-7-]^'/'_[-8-]_' speed (87.5%) of the spindle.  The spindle (and the object) continues to run at 100%.
+
+(:table style="border-collapse: collapse; ":)
+%comment% ********************* Header Row 1 *********************
+(:cellnr width=50px  rowspan=2 style="border-style: none; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+&nbsp;
+(:cell width=75px: align=Left valign=Bottom rowspan=2 style="border-style: none; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+&nbsp;
+(:cell width= 75px: align=Center valign=Bottom rowspan=2 style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+'''Speed'''
+(:cell width= 75px: align=Center valign=Bottom rowspan=2 style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+'''Lobes in 360&deg;'''
+(:cell rowspan=2 :)
+&nbsp;
+(:cell align=Center valign=Bottom colspan=2 style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+'''Full Lobe'''
+(:cell rowspan=2 :)
+&nbsp;
+(:cell align=Center valign=Bottom colspan=2 style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+'''Half Lobe'''
+%comment% ********************* Header Row 2 *********************
+(:cellnr width= 75px: align=Center valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+'''Degrees'''
+(:cell width= 75px: align=Center valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+'''Divisions of a Circle'''
+(:cell width= 75px: align=Center valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+'''Degrees'''
+(:cell width= 75px: align=Center valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+'''Divisions of a Circle'''
+%comment% ********************* Row 1 *********************
+(:cellnr :)
+&nbsp;
+(:cell align=Left valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+Rosette
+(:cell align=Right valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+87.5%
+(:cell align=Center valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+8 lobes
+(:cell :)
+&nbsp;
+(:cell align=Left valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+&nbsp; 45&deg;
+(:cell align=Center valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+8
+(:cell :)
+&nbsp;
+(:cell align=Left valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+&nbsp;  22.5&deg;
+(:cell align=Center valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+16
+%comment% ********************* Row 2 *********************
+(:cellnr :)
+&nbsp;
+(:cell align=Left valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+Spindle
+(:cell align=Right valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+100.0%
+(:cell align=Center valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+7 lobes
+(:cell :)
+&nbsp;
+(:cell align=Left valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+~51.4286&deg;
+(:cell align=Center valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+7
+(:cell :)
+&nbsp;
+(:cell align=Left valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+~25.7143&deg;
+(:cell align=Center valign=Bottom style="border-style: solid; border-color: black; border-top-width: thin; border-bottom-width: thin; border-right-width: thin; border-left-width: thin; ":)
+14
+(:tableend:)
+
+Phasing of the design half a lobe can be achieved by:
+* indexing the rosette, using 16 divisions of a circle or 22.5&deg;, or
+* indexing the spindle (i.e., the object), using 14 divisions of a circle or 25.7142857143&deg;.
+
+The recommended approach is to always index the rosette.  This way, any virtualization to achieve a different number of lobes can be ignored.
+
+!! %navy% Indexing with ELFOS
+When using ELFOS, be certain indexing is set the way you want.
+* For certain operations, you will want to have the spindle and M3 synchronized so that the index operation rotates both simultaneously.  In those cases, be sure the Synchro is set to on.
+* If you are wanting to use the Index function to phase only the rosette (and not the spindle), then the spindle and M3 should not be synchronized.  In those cases, be sure the Synchro is set to off.
+
+
+%comment% *************************************************************************************************
+%comment% ************************************** How it works *********************************************
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+----
+! %navy% How it works
+
+* This [[https://youtu.be/fbBeYa45JPg | YouTube video]] overviews what it is, how it is attached to the rose engine lathe, and discusses how it works.
+
+
+%comment% *************************************************************************************************
+%comment% ********************************** Notes on making one *****************************************
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+----
+! %navy% Notes on making one
+
+The instructions for making one are in a manual at the [[https://mdfre2.colvintools.com | MDF Rose Engine Lathe 2.0 Library]].  There is a red book there  titled, [[https://mdfre2.colvintools.com/Documents/MDF%20RE%202.0%20-%20Instructions,%20Jigs,%20Fixtures,%20and%20Add-Ons.pdf | Jigs, Fixtures, &amp; Add-Ons]].
+
+
+%comment% *************************************************************************************************
+%comment% ************************************* More Information ******************************************
+>>comment<<
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+----
+! %navy% More Information
+>><<
+
+
+>>comment<<
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+-----
+!!! {+Published Articles+}
+
+* '''Amplitude Adjuster for an MDF Rose Engine''' by Rich Colvin. [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 23
+>><<
+
+>>comment<<
+!!! {+Books and Papers+}
+>><<
+
+>>comment<<
+!!! {+Web Sites+}
+>><<
+
+>>comment<<
+!!! {+Presentations+}
+>><<
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

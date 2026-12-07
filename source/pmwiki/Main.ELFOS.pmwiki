@@ -1,0 +1,426 @@
+(:title ELFOS - a Control System for Multiple Stepper Motors :)
+
+----
+! %navy% Overview
+%rframe width=500px% https://OrnamentalTurners.info/images/MDFRE-MSMCSv3/Splash_RE2.jpg | '''ELFOS v3 Splash Screen'''
+
+Ed L. French (ELF) created an operating system to make use of stepper motors on the rose engine lathe significantly easier.  This system is based on the [[Teensy Microcontroller]] and uses a [[Nextion | Nextion Human Machine Interface]] touch screen.
+
+This system was developed to
+
+# Automate the mundane tasks
+
+# Provide for the use of stepper motors
+
+# Provide for electronically synchronizing multiple activities (much like other OT equipment is synchronized using mechanical linkages)
+
+# Provide a way to do this for users who are not strongly computer-literate by using an intuitive, touch-screen interface
+
+ELFOS versions are outlined below.
+
+(:table border=1 :)
+(:cellnr width=75px align=center valign=bottom bgcolor=Navy:)
+%white% '''Version'''
+(:cell width=75px align=center valign=bottom bgcolor=Navy :)
+%white% '''Spindle'''
+(:cell width=75px align=center valign=bottom bgcolor=Navy :)
+%white% '''X Axis'''
+(:cell width=75px align=center valign=bottom bgcolor=Navy :)
+%white% '''Y Axis'''
+(:cell width=75px align=center valign=bottom bgcolor=Navy :)
+%white% '''B Axis'''
+(:cell width=75px align=center valign=bottom bgcolor=Navy :)
+%white% '''M3 Axis''''^[-1-]^'
+(:cell width=75px align=center valign=bottom bgcolor=Navy :)
+%white% '''M4 Axis''''^[-2-]^'
+(:cell align=center valign=bottom bgcolor=Navy:)
+%white% '''Comments'''
+(:cellnr align=center bgcolor=LightGray :)
+'''[+2+]'''
+(:cell align=center bgcolor=LightGray :)
+'''[++&#10003;++]'''
+(:cell align=center bgcolor=LightGray :)
+'''[++&#10003;++]'''
+(:cell align=center bgcolor=LightGray :)
+'''[++&#10003;++]'''
+(:cell align=center bgcolor=LightGray :)
+'''[++&#10003;++]'''
+(:cell align=center bgcolor=LightGray :)
+(:cell align=center bgcolor=LightGray :)
+(:cell align=left bgcolor=LightGray :)
+Version 2 has been deprecated.  Upgrading to version 3 is recommended.
+(:cellnr align=center :)
+'''[+3+]'''
+(:cell align=center :)
+'''[++&#10003;++]'''
+(:cell align=center :)
+'''[++&#10003;++]'''
+(:cell align=center :)
+'''[++&#10003;++]'''
+(:cell align=center :)
+(:cell align=center :)
+'''[++&#10003;++]'''
+(:cell align=center :)
+'''[++&#10003;++]'''
+(:cell align=left :)
+&nbsp;
+(:tableend:)
+
+
+'''{+Notes+}:'''
+# M3 (motor 3) is a configurable axis, and is often used for controlling the [[Rosette Phaser_Multiplier | rosette phaser / multiplier]]
+# M4 (motor 4) is a configurable axis, and is easily used for spherical slide
+>>comment<<
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+----
+! %navy% Additional pictures of this device
+
+https://OrnamentalTurners.com/wiki/images/BeltWelder.jpg
+>><<
+
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+>><<
+
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+
+The 
+%newwin% [[https://mdfre2.colvintools.com/MSMCSv3/MSMCS.html | ELFOS V3 User Manual]] 
+contains a number of calculators which make some operations easier. Examples of this include:
+
+* Dynamic rosette phasing with lobe multiplication
+* Using the Recip function to make a basket weave pattern 
+
+The on-line manual also includes instructions for topics like
+
+* Adding threads to an object
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+The system is comprised of these key components:
+
+(:table border=0 width=100% align=center:)
+(:cellnr colspan=3:)
+%lframe width=25px% [+++'''1'''+++]
+%rframe width=300px% https://OrnamentalTurners.com/wiki/images/NextionInCase.png | '''Nextion Human Machine Interface[[<<]]in 3D-Printed Case'''
+A [[Nextion | Nextion Human Machine Interface]] touch screen which is the manner by which the artist interacts with the system.  Ed's software includes the screen configurations for the Nextion display.
+
+This display is often-times many feet away from the rest of the system, tethered by a single cable.  Ed has developed a 3D-printed case for both the 4.3" and the 7" displays, and the 3D printing designs are on his GitHub page.
+(:cellnr width=30%:)
+-----
+(:cell:)
+&nbsp;
+(:cellnr colspan=3:)
+%lframe width=25px% [+++'''2'''+++]
+%rframe width=200px% https://OrnamentalTurners.com/wiki/images/MDFRE-MSMCSv3/TeensyOnPCBv3.png | '''Teensy Microcontroller [[<<]]on 5-axis PCB'''
+A [[Teensy Microcontroller]] is used to perform the actions selected by the user on the Nextion display.  It performed the real-time computation to synchronize all the movement on the selected axes (AKA, stepper motors).  Ed's software includes all the programming necessary for this.  
+
+%lframe width=200px% https://OrnamentalTurners.com/wiki/images/Teensy35.png | '''Teensy Microcontroller'''
+
+Ed has also developed a [[https://en.wikipedia.org/wiki/Printed_circuit_board | printed circuit board]] (PCB) for more easily connecting all the electronics needed for the Teensy.  This 5-axis PCB is used by the Teensy to connect to the Nextion display and the stepper motors via drivers.
+
+There are 3 Teensy microcontrollers supported by ELFOS at this time:
+
+||  border=1  width=100%
+||'''Microcontroller''' ||'''Comments''' ||'''Supports''' ||'''Limitations''' ||
+||'''Teensy 3.2''' ||This microcontroller is fundamentally the same as a 3.5 ||5 axes ||This microcontroller does not have enough pins to support use of limit switches, a cutoff switch, nor an [[https://mdfre2.colvintools.com/MSMCSv3/MSMCS-Config-More-Auxillary-Pin.html | auxiliary pin]].  Also, it is no longer being made, so it is relatively hard to find. ||
+||'''Teensy 3.5''' ||This is the standard microcontroller which was used by most ||5 axes ||It is no longer being made, so it is hard to find. ||
+||'''Teensy 3.6''' ||This microcontroller is faster than the 3.5 ||5 axes ||This microcontroller is more sensitive to voltage spikes than the 3.5.  Also, it is no longer being made, so it is hard to find. ||
+||'''Teensy 4.1''' || || ||This is not supported by the ELFOS software.  Some key libraries have not been ported to the new computing platform. ||
+
+(:cellnr width=30%:)
+-----
+(:cell:)
+&nbsp;
+(:cellnr colspan=3:)
+%lframe width=25px% [+++'''3'''+++]
+%rframe width=150px% https://OrnamentalTurners.com/wiki/images/MDFRE-MSMCSv3/DM542T.png | '''DM542T Stepper Driver'''
+Each stepper motor is connected to a stepper driver.  The one typically used is the StepperOnline DM542T, though there are other options.  
+
+The Pololu DRV8825 is used by some and has the advantage that it mounts onto the PCB.  However, it does require more work to ensure it is correctly setup or the chip can be overloaded, necessitating replacement.
+
+A separate driver is needed for the spindle and for each axis.
+(:tableend:)
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+Ed has maintains the complete code base for the system on [[https://github.com/elfren/RoseEngine_SpindleAndAxis | GitHub]].
+
+The documentation for building the system, along with the components required is on the [[https://mdfre2.colvintools.com/ | MDF Rose Engine Library]].  The key documents are on the 2nd shelf.  The manuals of note in the {+Instructions for Building the Control System for Multiple Stepper Motors+} include:
+
+# ELFOS Hardware:  General Instructions &amp; BOM (Volume 1, Part 1), which outlines the bill of materials for the system,
+
+# ELFOS Hardware:  Electronics (Volume 1, Part 3), which outlines how to build the system, and
+
+# ELFOS Software:  Installing &amp; Upgrading the System (Volume 2)
+
+>>comment<< 
+*************** Microcontroller Options
+>><<
+!! %navy% Microcontrollers Supported
+(:table border=1 :)
+(:cellnr width=75px align=center valign=bottom bgcolor=Navy rowspan=2:)
+%white% '''ELFOS'''\\
+'''Ver'''
+(:cell align=center valign=bottom bgcolor=Navy colspan=4:)
+%white% '''Microcontroller'''
+(:cell align=center valign=bottom bgcolor=Navy rowspan=2:)
+%white% '''Comments'''
+(:cellnr align=center valign=bottom bgcolor=Navy :)
+%white% '''Teensy 3.2'''
+(:cell align=center valign=bottom bgcolor=Navy :)
+%white% '''Teensy 3.5'''
+(:cell align=center valign=bottom bgcolor=Navy :)
+%white% '''Teensy 3.6'^[-3-]^''''
+(:cell align=center valign=bottom bgcolor=Navy :)
+%white% '''Teensy 4.1'^[-4-]^''''
+(:cellnr align=center valign=middle bgcolor=LightGray :)
+'''[+2+]'''
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%green% [++&#10004;++]
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%green% [++&#10004;++]
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%green% [++&#10004;++]
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%red% [+&#10799;+]
+(:cell align=left bgcolor=LightGray :)
+Version 2 has been deprecated.  Upgrading to version 3 is recommended.
+When using a Teensy 3.2, a microSD card reader is needed for loading the INI file.  This connects via the SPI connections. 
+(:cellnr align=center valign=middle:)
+'''[+3.0.5+]'''
+(:cell align=left align=center valign=middle :)
+%green% [++&#10004;++]
+(:cell align=left align=center valign=middle :)
+%green% [++&#10004;++]
+(:cell align=left align=center valign=middle :)
+%green% [++&#10004;++]
+(:cell align=left align=center valign=middle :)
+%red% [+&#10799;+]
+(:cell align=left:)
+When using a Teensy 3.2, a microSD card reader is needed for loading the INI file.  This connects via the SPI connections. The Teensy 4.1 is not supported.
+(:cellnr align=center valign=middle rowspan=2 bgcolor=LightGray :)
+'''[+3.0.8++]'''
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%red% [+&#10799;+]
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%green% [++&#10004;++]
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%green% [++&#10004;++]
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%red% [+&#10799;+]
+(:cell align=left rowspan=2 bgcolor=LightGray :)
+The Teensy 3.2 and Teensy 4.1 are not supported.
+(:tableend:)
+
+>>comment<< 
+*************** Display Options
+>><<
+!! %navy% Displays Supported
+(:table border=1 :)
+(:cellnr width=75px align=center valign=bottom bgcolor=Navy rowspan=2:)
+%white% '''ELFOS'''\\
+'''Ver'''
+(:cell width=100px align=center valign=bottom bgcolor=Navy rowspan=2:)
+%white% '''Printed'''\\
+'''Circuit'''\\
+'''Board'''
+(:cell align=center valign=bottom bgcolor=Navy colspan=3:)
+%white% '''Nextion Display Options'''
+(:cell align=center valign=bottom bgcolor=Navy rowspan=2:)
+%white% '''Comments'''
+(:cellnr width=125px align=center valign=bottom bgcolor=Navy:)
+%white% '''4.3&rdquo;'''\\
+'''Enhanced'''
+(:cell width=125px align=center valign=bottom bgcolor=Navy:)
+%white% '''5&rdquo;'''\\
+'''Intelligent'''
+(:cell width=125px align=center valign=bottom bgcolor=Navy:)
+%white% '''7&rdquo;'''\\
+'''Intelligent'''
+(:cellnr align=center valign=middle bgcolor=LightGray rowspan=2:)
+'''[+2+]'''
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+4-axis
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%green% [++&#10004;++]
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%red% [+&#10799;+]
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%red% [+&#10799;+]
+(:cell align=left bgcolor=LightGray rowspan=2:)
+Version 2 has been deprecated.  Upgrading to version 3 is recommended.
+(:cellnr align=center valign=middle bgcolor=LightGray:)
+5-axis
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%green% [++&#10004;++]
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%red% [+&#10799;+]
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%red% [+&#10799;+]
+(:cellnr align=center valign=middle rowspan=2:)
+'''[+3.0.5+]'''
+(:cell align=left align=center valign=middle :)
+4-axis
+(:cell align=left align=center valign=middle :)
+%green% [++&#10004;++]
+(:cell align=left align=center valign=middle :)
+not\\
+recommended
+(:cell align=left align=center valign=middle :)
+not\\
+recommended
+(:cell align=left rowspan=2:)
+When using any of the Nextion Intelligent displays, a 5-axis PCB is recommended.  That board has circuitry to handle the higher voltages used on these displays.  This can particularly be an issue if you are using a Teensy 3.6.
+(:cellnr align=center valign=middle :)
+5-axis
+(:cell align=left align=center valign=middle :)
+%green% [++&#10004;++]
+(:cell align=left align=center valign=middle :)
+%green% [++&#10004;++]
+(:cell align=left align=center valign=middle :)
+%green% [++&#10004;++]
+(:cellnr align=center valign=middle rowspan=2 bgcolor=LightGray :)
+'''[+3.0.8++]'''
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+4-axis
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%red% [+&#10799;+]
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+not\\
+recommended
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+not\\
+recommended
+(:cell align=left rowspan=2 bgcolor=LightGray :)
+Use of the 5-axis PCB is highly recommended for the reasons mentioned above.
+(:cellnr align=center valign=middle bgcolor=LightGray :)
+5-axis
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%red% [+&#10799;+]
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%green% [++&#10004;++]
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%green% [++&#10004;++]
+(:tableend:)
+
+>>comment<< 
+*************** Driver Options
+>><<
+!! %navy% Stepper Motor Drivers Supported
+(:table border=1 :)
+(:cellnr width=75px align=center valign=bottom bgcolor=Navy rowspan=2:)
+%white% '''ELFOS'''\\
+'''Ver'''
+(:cell align=center valign=bottom bgcolor=Navy colspan=2:)
+%white% '''Driver Options'''
+(:cell align=center valign=bottom bgcolor=Navy rowspan=2:)
+%white% '''Comments'''
+(:cellnr width=125px align=center valign=bottom bgcolor=Navy:)
+%white% '''StepperOnline'''\\
+'''DM542T''''^[-1-]^'
+(:cell width=125px align=center valign=bottom bgcolor=Navy:)
+%white% '''Pololu'''\\
+'''DRV8825'^[-2-]^''''
+(:cellnr align=center valign=middle bgcolor=LightGray :)
+'''[+2+]'''
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%green% [++&#10004;++]
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%green% [++&#10004;++]
+(:cell align=left bgcolor=LightGray :)
+Version 2 has been deprecated.  Upgrading to version 3 is recommended.
+(:cellnr align=center valign=middle:)
+'''[+3.0.5+]'''
+(:cell align=left align=center valign=middle :)
+%green% [++&#10004;++]
+(:cell align=left align=center valign=middle :)
+%green% [++&#10004;++]
+(:cell align=left:)
+Other drivers can also be used, but these have been extensively tested.
+(:cellnr align=center valign=middle rowspan=2 bgcolor=LightGray :)
+'''[+3.0.8++]'''
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%green% [++&#10004;++]
+(:cell align=left align=center valign=middle bgcolor=LightGray :)
+%green% [++&#10004;++]
+(:cell align=left rowspan=2 bgcolor=LightGray :)
+Other drivers can also be used, but these have been extensively tested.
+(:tableend:)
+
+
+'''{+Notes+}:'''
+# The [[https://www.omc-stepperonline.com/digital-stepper-driver-1-0-4-2a-20-50vdc-for-nema-17-23-24-stepper-motor-dm542t |StepperOnline DM542T]] requires less re-configuration as options or connections change.  However, it also requires more space than the on-board Pololu DRV8825s.
+# The [[https://www.pololu.com/product/2133 |Pololu DRV8825]] mounts onto the printed circuit board (PCB).  However, it does require more work to ensure it is correctly setup or the chip can be overloaded, necessitating replacement.
+# The Teensy 3.6 is faster than the 3.5; however that extra speed is really not needed.  Additionally, the pins on the Teensy 3.6 are more sensitive to over voltages than the Teensy 3.5.  This voltage sensitivity can be more problematic when using a Nextion Intelligent display as these use higher voltages for communications than the Nextion Enhanced displays (5V vs 3.3V).
+# The Teensy 4.1 is not supported at this time by the code library used with ELFOS.
+
+If you pursue making one of these, consider the 7" display options.  The larger screen is much nicer to use than the 4.3" display, though it does take up more space.
+
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+>>comment<<
+!!! {+Published Articles+}
+
+* '''Amplitude Adjuster for an MDF Rose Engine''' by Rich Colvin. [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 23
+>><<
+
+>>comment<<
+!!! {+Books and Papers+}
+>><<
+
+!!! {+Web Sites+}
+
+* %newwin% [[https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_43 | 3D-printable Enclosure for 4.3" Nextion Display]]
+
+* %newwin% [[https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_7i | 3D-printable Enclosure for 7" Nextion Display]] - The 7" display is recommended
+
+* %newwin% [[https://github.com/elfren/RoseEngine_SpindleAndAxis | ELFOS Code]] on GitHub
+
+* %newwin% [[https://mdfre2.colvintools.com/MSMCSv3/MSMCS.html | ELFOS V3 User Manual]]
+
+* %newwin% [[https://mdfre2.colvintools.com/ | MDF Rose Engine Library]]
+
+>>comment<<
+!!! {+Presentations+}
+>><<
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

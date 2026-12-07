@@ -1,0 +1,158 @@
+(:title Rosetta - a Control System for Stepper Motors on Ornamental Turning Machines :)
+
+----
+! %navy% Overview
+%rframe width=200px% https://rosetta.colvintools.com/Images/Rosetta.png | '''Rosetta'''
+
+Rosetta is a control system for using stepper motors on the [[Rose Engine Lathe | rose engine lathe]] and other ornamental turning machines.  It was developed by ornamental turners - Rich Colvin &amp; Chuck Peplinski, and is based on [[LinuxCNC]] running on a [[https://en.wikipedia.org/wiki/Raspberry_Pi | Raspberry Pi]] 5.
+
+Rosetta's own screens do the everyday tasks (indexing, synchronized movement, threading) from menus and buttons, so the turner does not need to know G-code;  for more complex work, it runs standard G-code programs, including ones its own design programs write.  LinuxCNC is normally hard to set up, so Rosetta has its own settings program for choosing which device is on which motor, tuning the motors, and adding accessories.
+
+'''Key Features:'''
+* Up to 10 [[stepper motor]]s:  6 from the base box, and 4 more from an optional expansion box
+** 2 spindles - the work spindle and a [[Rosette Phaser Multiplier | rosette phaser / multiplier]] - which can run together at different speeds
+** Linear axes (X, Z, U, V, W) and rotary / angular axes (A, B, C), e.g. a cross slide, a [[curvilinear slide]], or a rotating cutter
+** Any device can be plugged into any channel;  the settings program says which is which
+* Built from off-the-shelf parts:  a Raspberry Pi 5, a Mesa 7i92 FPGA card and StepperOnline DM542T stepper drives
+* Main screen, without G-code:
+** Indexing of any axis or spindle, in degrees or divisions, with a count of the indexes made
+** Synchronized movement - several axes move together and finish together (e.g. the spindle turning while a slide advances)
+** Threading, including multi-start threads, cut by turning the spindle and moving the slide together
+** A progress bar while a program runs, and a Pause / Continue button
+* Rosette Designer - software-defined [[rosette]]s:
+** Holtzapffel shapes (from the Holtzapffel & Co. guide's drawings), sine waves, polygons, and lotus and Tudor shapes
+** Rocking, pumping, or both at once, each with its own rosette and phase
+** An ellipse set by its length and width, with a second rosette's pattern wrapped around it
+** Amplitude, number of lobes and phase set as numbers, and the pattern drawn on the screen before cutting
+** Roughing passes, a slower finishing pass, and spring passes
+* Geometric Chuck Designer - a multi-stage [[geometric chuck]]:
+** Up to 5 stages, with the pattern drawn on the screen
+** Figures from T. S. Bazley's ''Index to the Geometric Chuck'' (1875) filled in by figure number (being added)
+** Patterns through the centre allowed, with a warning
+* A Check Circle program, to set the cutter's starting radius when the axis of rotation is hard to measure
+* Optional accessories:  limit switches (up to 6), an emergency stop button, an external pause button, a signal tower (green / red lights and a siren), sounds when a program finishes or pauses, and alerts to the turner's phone
+* Back up and restore to a USB flash drive, and software updates from the Applications menu
+--> https://rosetta.colvintools.com/
+
+>>comment<<
+(:table border=0 width=100%:)
+(:cellnr width=40%:)
+----
+(:cell:)
+&nbsp;
+(:tableend:)
+!! %navy% H2
+>><<
+
+%comment% ########################################################################
+%comment% ### Additional pictures of this device
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+>><<
+
+%comment% ########################################################################
+%comment% ### Examples of work produced with this device
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+%comment% ########################################################################
+%comment% ### Examples of this device in use
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+>><<
+
+%comment% ########################################################################
+%comment% ### Usage Notes
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+>><<
+
+%comment% ########################################################################
+%comment% ### How it works
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it Works
+>><<
+
+%comment% ########################################################################
+%comment% ### Notes on one
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on Making One
+>><<
+
+%comment% ########################################################################
+%comment% ### Sources for buying one
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Sources for Buying One
+>><<
+
+%comment% ########################################################################
+%comment% ### More Information
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+>>comment<<
+!!! {+Published Articles+}
+>><<
+
+>>comment<<
+!!! {+Books and Papers+}
+>><<
+
+!!! {+Web Sites+}
+* [[Main.GcodeForOrnamentalTurning | G-code for Ornamental Turning]] - on this site
+* '''Rosetta'''
+** [[https://rosetta.colvintools.com/ | Rosetta]] web site
+** [[https://rosetta.colvintools.com/UserManual | Rosetta User Manual]]
+** [[https://rosetta.colvintools.com/Gcode/ | Rosetta G-code library]] - G-code programs shared by ornamental turners
+** [[https://colvintools.com/Rosetta/Forum/index.php | Rosetta user forum]]
+** [[https://www.youtube.com/playlist?list=PL9WeBVI2Iby6HMYFQFcAu5I1L3QOwVCcS | Rosetta videos]] on YouTube
+
+>>comment<<
+!!! {+Presentations+}
+>><<
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

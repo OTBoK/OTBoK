@@ -1,0 +1,604 @@
+(:title Cutting Frame :)
+
+----
+! %navy% Overview
+(:table border=0 width=200px align="right" :)
+(:cellnr width=100%:)
+%cframe width=200px% [[https://OrnamentalTurners.com/wiki/images/CuttingFrame-Horizontal.jpg | https://OrnamentalTurners.com/wiki/images/CuttingFrame-Horizontal.jpg]] | '''Horizontal Cutting Frame'''\\
+'-''Image courtesy [[http://billooms.com/sourceOT.html  | Bill Ooms]]''-'
+%cframe width=200px% [[https://OrnamentalTurners.com/wiki/images/CuttingFrame.jpeg | https://OrnamentalTurners.com/wiki/images/CuttingFrame.jpeg]] | '''Universal Cutting Frame'''\\
+'-''Image courtesy [[http://billooms.com/sourceOT.html  | Bill Ooms]]''-'
+%cframe width=200px% [[https://OrnamentalTurners.com/wiki/images/UCF.png | https://OrnamentalTurners.com/wiki/images/UCF.png]] | '''Small Universal Cutting Frame'''\\
+'-''Image courtesy Fred Armbruster''-'
+(:tableend:)
+The cutting frame is similar to a circular saw or a router in the way it works: It has a spinning cutter which is engaged with the wood to cut into it.
+
+For use, it is usually held in a quick change tool post (QCTP), and the QCTP bolted to an cross slide (much like a metal lathe's tooling is held in the compound rest).
+
+There are many varieties of cutting frames, but the first 4 listed below are the most used today:
+
+* '''horizontal cutting frame''' (HCF) - where the cutting head spins horizontally along a vertical axis. This is the one which is shown in the upper picture on the right.
+
+* '''vertical cutting frame''' (VCF) - where the cutting head spins vertically along a horizontal axis.
+
+* '''universal cutting frame''' (UCF) - where the cutting head can be rotated to the left or right, making the cutting head spin along an axis determined by the ornamental turner. This is the one which is shown in the lower picture on the right.
+
+-> In the pictures of the horizontal and universal cutting frames to the right, the brass part at the end of the arms is the cutter head. The pointed part in the cutter head is the cutter.
+
+%rframe width=350px% [[https://OrnamentalTurners.com/wiki/images/ICFCutters.png | https://OrnamentalTurners.com/wiki/images/ICFCutters.png]] | '''Figures 177-184 - Turning and\\
+Mechanical Manipulation, vol. 5'''
+* '''internal cutting frame''' (ICF) - which are basically drill spindles that hold a cutter perpendicular to the axis of rotation. These are particularly useful for cutting the inside of cylinders and egg-shaped objects.
+
+%comment% ########################################################################
+%comment% ### Additional pictures of this device
+%comment% ########################################################################
+
+-> Cutters for ICFs take various shapes, and some examples from Holtzapffel's {+Turning and Mechanical Manipulation, vol. 5+} are shown to the right.
+
+* '''[[eccentric cutting frame]]''' (ECF) - a variation of the fly cutter, but the cutter's body is held in a Drill Spindle.
+
+* '''[[elliptical cutting frame]]''' - another variation of the fly cutter.
+
+* '''[[epicycloidal cutting frame]]''' - another variation of the fly cutter that is basically the merger of a eccentric cutting frame and a geometric chuck.
+
+* '''[[omniversal cutting frame]]''' - this is a cutting frame used to add contrast to the cut surface without increasing the cutter radius.
+
+* '''[[rose cutting frame]]''' - really interesting fly cutter where the cutter's holder rides along a rosette for it's movement (whilst also spinning).
+
+%comment% ########################################################################
+%comment% ### Cutters Used in Cutting Frames
+%comment% ########################################################################
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+----
+!! %navy% Cutters Used in Cutting Frames
+
+There are two types of cutters,
+
+* Carbide insert cutters 
+* Fly cutters
+
+!!! %navy% Carbide insert cutters
+%rframe width=100px% [[https://OrnamentalTurners.com/wiki/images/CarbideCutter.png | https://OrnamentalTurners.com/wiki/images/CarbideCutter.png]] | '''Carbide Cutter'''\\
+'-''Image courtesy''-'\\
+'-''[[http://billooms.com/sourceOT.html  | Bill Ooms]]''-'
+
+These are triangular pieces of carbide held by a screw in the brass cutter head. They are similiar to ones used on a metal lathe. An example is shown in the picture to the right.
+
+Advantages of using carbide cutters are: 
+# There are two on the wheel, making the cutting action happen twice as fast. (Brad Davis made one with three cutters.)  This is far more noticeable than it would appear at first thought.  It was about 6 years before I purchased one of these, and when I did I was only upset with myself for not having gotten one sooner.  But is is more expensive than one with a fly cutter.
+# The carbide cutters stay sharper longer.
+# The carbide cutters can be easily replaced when they become dull.
+
+The insert recommended is from Circle Machine Co., part number is 2828732 (the industry number for them is TDAB-505-C25). It is grade C25 carbide, and has a 0.007" corner radius. This radius is recommended over those cutters with 0.002" radii (or smaller).
+
+A larger corner radius "blurs" the definition, and that may be what you want as an artist. However, a corner radius smaller than 0.007" will not necessarily give better definition. Those will amplify each and every striation in your cuts, making them look like someone dragged a rake over your workpiece.
+
+!!! %navy% Fly cutters
+%rframe width=100px% [[https://OrnamentalTurners.com/wiki/images/FlyCutter.png | https://OrnamentalTurners.com/wiki/images/FlyCutter.png]] | '''Fly Cutter'''\\
+'-''Image courtesy''-'\\
+'-''[[http://billooms.com/sourceOT.html  | Bill Ooms]]''-'
+
+Advantages of using fly cutters include:
+# The fly cutters can be ground to different shapes than simply a triangular bit. This is of particular note as I have found that rounding over the end (vs. taking it to a point) makes the results better for softer woods (e.g., cherry) and woods with wider grain patters (e.g., ash).
+# The fly cutters can be resharpened by the home ornamental turner. Sharpening instructions are on the are on the Sharpening Handbook web site:
+** round rod fly cutters.
+** traditional fly cutters
+
+The two shapes of these are:
+ %rframe width=400px% [[https://OrnamentalTurners.com/wiki/images/Cutters-Old.png | https://OrnamentalTurners.com/wiki/images/Cutters-Old.png]] | '''Traditional Fly Cutters'''
+
+* Sharpened / Shaped Rods - The primary advantage of using this type of fly cutters is that the holder of the cutter can be easily made on a bench top metal lathe; no milling machine is needed.
+
+* Shaped Flat Cutters - Traditionally, fly cutters were flat pieces of metal with various shapes, and there are some ornamental turners who use these still today. Many of these are used with vertical cutting frames, but they work on other cutting frames : It just really mattes what the turner is trying to achieve.
+
+Some examples are shown to the right.
+
+The smaller cutters shown in that picture would be used in internal, eccentric, elliptical, and epicycloidal cutting frames, whilst the larger would be used in vertical, horizontal, and universal cutting frames.
+
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+----
+%rframe width=150px% [[https://OrnamentalTurners.com/wiki/images/metal-slitting-saws.png | https://OrnamentalTurners.com/wiki/images/metal-slitting-saws.png]] | '''Slitting Saw'''
+
+At the 2018 Ornamental Turners International Symposium, Steve White introduced the idea of using slitting saws in a cutting frame. These are the same saws that get used in milling machines for cutting slits in an object.
+
+Steve's use of this was to cut a slit of a certain size (say, 1/16") along the Z axis in an object at various locations (e.g., every 90° around the circumference), and then insert a piece of contrasting wood into the slit. This is different from segments glued together with thin contrasting woods. In this case, the slits did not traverse the entire length of the piece, only a part of it. (I realize a picture would be great, and I'm working on getting one.) It is a great way to produce a uniformity and beauty that couldn't be easily done via other methods.
+
+(:table border=0 width=100%:)
+(:cellnr width=100%:)
+(:tableend:)
+----
+The cutting head is traditionally rotated using an overhead drive, but direct drive approaches are also used.
+
+Cutting frames can be purchased from a number of vendors, or you can make your own. Directions for making a cutting frame are nicely described by Bill Ooms. There are additional notes about this at [[making a cutting frame]].
+
+If you make your own, you will need belting for it (that is the orange stuff in the universal cutting frame picture, above). I used the same cable belting for this as I used on my overhead drive.
+
+%comment% ########################################################################
+%comment% ### Additional pictures of this device
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Additional pictures of this device
+
+https://OrnamentalTurners.com/wiki/images/BeltWelder.jpg
+>><<
+
+%comment% ########################################################################
+%comment% ### Examples of work produced with this device
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of work produced with this device
+>><<
+
+%comment% ########################################################################
+%comment% ### Examples of this device in use
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Examples of this device in use
+
+* This YouTube video, [[https://youtu.be/M6mte7EpRo8 | MDF Rose Engine Lathe : #5 - Horizontal Cutting Frame]], shows a horizontal cutting frame in use.
+
+* This YouTube video, [[https://youtu.be/3FH_q5hw2ak | Fly Cutter for a Rose Engine Ornamental Lathe]], shows a fly cutter in use.
+
+* This YouTube video, [[https://youtu.be/_t1LcexmpSA | MDF Rose Engine Lathe : #8 - Making & Sharpening Fly Cutters]], shows how I make and sharpen a rod-based fly cutter.
+
+%comment% ########################################################################
+%comment% ### Usage Notes
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Usage Notes
+(:table border=0 width=250 px align="right":)
+(:cellnr width=50%:)
+%cframe width=125px% [[https://OrnamentalTurners.com/wiki/images/CutterAlignment2a.png | https://OrnamentalTurners.com/wiki/images/CutterAlignment2a.png]]
+(:cell width=50%:)
+%cframe width=125px% [[https://OrnamentalTurners.com/wiki/images/CutterAlignment2b.png | https://OrnamentalTurners.com/wiki/images/CutterAlignment2b.png]]
+(:cellnr colspan=2 align="center":)
+'''Cutter Aligned too High'''
+(:cellnr:)
+%cframe width=125px% [[https://OrnamentalTurners.com/wiki/images/CutterAlignment3a.png | https://OrnamentalTurners.com/wiki/images/CutterAlignment3a.png]]
+(:cell :)
+%cframe width=125px% [[https://OrnamentalTurners.com/wiki/images/CutterAlignment3b.png | https://OrnamentalTurners.com/wiki/images/CutterAlignment3b.png]] 
+(:cellnr colspan=2 align="center":)
+'''Cutter Aligned too Low'''
+(:cellnr colspan=2 align="center":)
+%cframe width=250px% [[https://OrnamentalTurners.com/wiki/images/CutterAlignment4.png | https://OrnamentalTurners.com/wiki/images/CutterAlignment4.png]]
+(:cellnr colspan=2 align="center":)
+'''Cutter Aligned Properly'''
+(:tableend:)
+The cutter needs to be aligned on the centerline of the spindle as shown in the picture to the right. This can be achieved by moving the cutting frame (or drill spindle) up or down in the quick-change tool post.
+
+You can test the cutter's alignment on the end of a piece and see how it matches up with the images of cuts to the left.
+
+* {+When the cutter is aligned too high+} in the quick-change tool post, it will create a pattern as shown in the first row of pictures to the left.
+* {+When the cutter is aligned too low+} in the quick-change tool post, it will create a pattern as shown in the second row of pictures.
+* {+When the cutter is aligned properly+}, it will create a pattern as shown in the third row.
+
+This is where the indexing function in the Control System for Multiple Stepper Motors comes in quite handy. Indexing the cuts 90&deg; after each cut makes the alignment verification easy. 
+
+One recommendation is to affix a scrap of wood to the end of the object and make cuts into that. (It can be held there using double-sided tape.)
+
+!! %navy% Additional Notes
+
+The directions for aligning the cutting frame and eccentric cutting frame are in the [[https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf | Lindow Rose Engine Alignment Procedures]].  There are a number of references, so be sure to read the complete document.
+
+!! %navy% Artistic Note
+
+Sometimes you may want the cutter to be below or above the axis of the spindle to achieve your desired artistic effect.  In that case, this step is even more important, though your target position for the cutter will be different.
+
+!! %navy% Rotating the Cutter
+
+%rframe width=600px% [[https://OrnamentalTurners.com/wiki/images/Universal%20Cutting%20Frame%201.png | https://OrnamentalTurners.com/wiki/images/Universal%20Cutting%20Frame%201.png]] | '''Universal Cutting Frame'''
+
+The picture to the right shows a typical, home-made universal cutting frame from the side and the end. This UCF has a fly cutter, and the axis of rotation of the fly cutter is not aligned with the axis of rotation of the cutting frame.  Other cutting frames are not made with such a difference, but many home-made cutting frames have this.
+
+The dashed lines show the two centers of rotation.
+
+* %blue% The blue line represents the rotation axis for the universal cutting frame.
+* %red% The red line represents the rotation axis for the cutter in the universal cutting frame.
+
+%lframe width=300px% [[https://OrnamentalTurners.com/wiki/images/Universal%20Cutting%20Frame%202.png | https://OrnamentalTurners.com/wiki/images/Universal%20Cutting%20Frame%202.png]] | '''Rotating the Universal Cutting Frame'''
+
+When we say that the cutter is aligned with the object, the cutter's axis of rotation (the red line) is aligned with the spindle's axis of rotation (the green line). This UCF's manufacture does not have the axis for the cutter and the axis for the UCF aligned, so when the UCF is rotated, there will be a change in where the cutter cuts the object.
+
+The picture to the left bottom shows the cutter rotated 45&deg;. As shown, the horizontal centerline for the cutter is now closer to the centerline for the UCF. If the cutter is not raised in the tool holder, then the cutter will be cutting below the axis of rotation on the piece being cut.  In this example, rotating the cutter 45&deg; moves red line to be closer to the blue line, and the distance between the lines has been reduced by ~29%.  For example:
+
+(:table border=0:)
+(:cellnr width=50px:)
+(:cell:)
+NewGap = OriginalGap x (1-sin(Rotation))
+
+NewGap = 0.125&rdquo; x (1 - sin(45&deg;))
+
+NewGap =  0.088&rdquo;
+(:tableend:)
+
+The cutter's center for rotation is aligned 0.037&rdquo; lower than before, and that difference will be quite noticeable.
+
+(:table border=0 width=300px align="right" :)
+(:cellnr width=50%:)
+%lframe width=150px% [[https://OrnamentalTurners.com/wiki/images/UCF%20Alignment%20High.png | https://OrnamentalTurners.com/wiki/images/UCF%20Alignment%20High.png]] | '''Cutter Aligned\\
+above spindle's\\
+axis of rotation'''
+(:cell width=50%:)
+%lframe width=150px% [[https://OrnamentalTurners.com/wiki/images/UCF%20Alignment%20Center.png | https://OrnamentalTurners.com/wiki/images/UCF%20Alignment%20Center.png]] | '''Cutter Aligned\\
+on spindle's\\
+axis of rotation'''
+(:tableend:)
+
+This means there is some distance between the axis of rotation for the cutter vs. the axis of rotation for the UCF. This distance is indicated by the two arrows in the picture to the left. The screw on the tool holder in the quick change tool post is used to adjust this vertical alignment.  A machinist height gauge can assist with the adjustment.
+
+If the cutter's vertical alignment is not adjusted, the resulting cuts will be different than possibly expected. The picture to the right shows the effect of having the cutter aligned above and on the spindle's axis of rotation.
+
+!! %navy% Cutter Rotational Speed
+
+When I was getting started with ornamental turning, I asked how fast the cutter should be spun. The gentleman responded, "I run it as fast as I can without burning the wood."
+
+It is common to use a variable speed motor like the midi lathe conversion kit from Penn State Industries for the overhead drive. To drive the belt, it is also common to use a multi-step pulley, with the pulley sizes at 4", 3", and 2" diameter. Based on that, the 4" pulley is used most often, and the 2" one almost never.
+
+General ideas are:
+
+* low density woods (like walnut) - run the cutter at maximum speed
+* high density woods like ironwood - run the cutter at medium speed
+* end grain on woods prone to burning (like maple) - run the cutter at slower speed
+
+Additional notes regarding materials used in ornamental turning are captured in the materials section of this site.
+
+%comment% ########################################################################
+%comment% ### How it works
+%comment% ########################################################################
+>>comment<<
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% How it works
+>><<
+
+%comment% ########################################################################
+%comment% ### Maintenance & Preventative Maintenance Notes
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Maintenance &amp; Preventative Maintenance Notes
+%rframe width=200px% [[https://OrnamentalTurners.com/wiki/images/LindowUCF-DustCover.jpeg | https://OrnamentalTurners.com/wiki/images/LindowUCF-DustCover.jpeg]] | '''Field-expedient dust cover'''
+It is a good practice on the Lindow universal cutting frame to add a drop of thin oil (e.g., sewing machine oil) to the cutter head bearing, and then cover the opening.  The picture to the right shows how tape is used to cover the bearing opening (only the top side is shown; the bottom side is the same - you can click on the picture to see a larger version).
+
+This preventative measure will help significantly reduce the dust which gets into the bearing when being used.
+
+(Thank you to Roy Lindley for noting this.  He noted that he saw this on Scott Barrett's UCF.)
+
+%comment% ########################################################################
+%comment% ### Notes on Making one
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Notes on making one
+
+'''{+Key Note+}:'''  Cutting Frames are where the quality of ornamental cutting comes to life. If there is vibration in the cutting frame it will be transmitted to the cuts, and the quality of the work will be poor.
+
+When you are using the rose engine lathe, listen for noise in the cutting frame. The cutting frame should have a whir like a finely tuned machine, and the noise level should be low. If there is vibration, the noise level will be higher; sometimes much higher and the tone of the noise will be higher. It won't sound or run like a finely tuned machine.
+
+Cutting Frames are not hard to make if you have a metal lathe (or access to one). A milling machine is also useful, but not required.
+
+* Bill Ooms provided [[http://billooms.com/resourceOT.html | great directions]] on making cutting frames, especially the UCF. I have used these plans, and additional notes from my own experiences making an HCF are on [[Making a Cutting Frame | this web page]].
+
+(:table border=0 width=600px align="right" :)
+(:cellnr:)
+%cframe width=200px% [[https://OrnamentalTurners.com/wiki/images/HVR_Horizontal.png | https://OrnamentalTurners.com/wiki/images/HVR_Horizontal.png]] | '''Horizontal Cutting'''
+(:cell:)
+%cframe width=200px% [[https://OrnamentalTurners.com/wiki/images/HVR_Vertical.png | https://OrnamentalTurners.com/wiki/images/HVR_Vertical.png]] | '''Vertical Cutting'''
+(:cell:)
+%cframe width=200px% [[https://OrnamentalTurners.com/wiki/images/HVR_RightAngle.png | https://OrnamentalTurners.com/wiki/images/HVR_RightAngle.png]] | '''Right Angle Cutting'''
+(:tableend:)
+
+* Ed French published directions for making a number of cutting frame designs on his GitHub page (pictures of one design are below to the right). The advantages to what Ed has published is that his designs are published as both PDF images and Fusion 360 models.
+
+-> One of Ed's designs includes the ability to handle small milling bits which can be quite useful for operations like cutting slots on the inside of a cylinder (e.g., a cricket box). This is the right angle cutting frame.
+
+-> One common feature in the designs shown to the right is the ability to adjust the tension on belt that drives the motion of the cutting head. Ed achieved this by allowing for moving the idler pulley up or down as needed.
+
+* Fred Connell & Roland Hege have also outlined directions for making one at [[https://www.OrnamentalRoseEngine.com | www.OrnamentalRoseEngine.com]].
+
+!! %navy% Some Things to Consider
+# The cutting head should probably be made from steel.  It needs to hold the cutter very firmly.
+# The cutting head needs to be held firmly in the bearings; it can't be flopping around or your cuts will be sloppy
+# The cutting head needs to spin freely in the bearings.  It will be turning at a high rate for quite a while and can heat up.  It is easy for some to seem like they have seized up when the bearings are just too tight when everything is hot.
+# Set the bearing sizes to match the size of the cutter.  
+** For smaller rods like 1/8", the bearings can be smaller.  
+** For larger rods like 6mm, the bearings need to be substantial.
+# If you are making a universal cutting frame, aim for the plane of the cutter's rotation to be on the axis of the cutting head's rotation.  (There are more details about this above.)
+
+!! %navy% 3D-Printable Cutting Frames
+Ed French developed a UCF which can be 3D-printed.  The files needed are on his \
+%newwin% [[https://github.com/elfren/RoseEngine_CuttingFrames/tree/master/3d_Printed_Frames | GitHub]] page.
+
+%comment% ########################################################################
+%comment% ### Sources for buying one
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Sources for buying one
+
+* Dr. Fred Armbruster - Instagram - [[https://www.instagram.com/otbirch/ | otbirch]], or eMail [[mailto:otdeity@gmail.com | otdeity@gmail.com]]
+
+* %newwin% [[https://lindowroseengine.com// | Lindow Rose Engine, LLC]]
+
+
+%comment% ########################################################################
+%comment% ### Sources for buying cutters for one
+%comment% ########################################################################
+[[#cutters]]
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Sources for buying cutters for one
+
+* For the fly cutters: 
+** [[https://www.ornamentaltools.com/ | Ornamental Tools]] from [[https://chrisploof.com/ | Chris Ploof Designs]] makes some really neat designs.
+** [[https://www.facebook.com/cuttingtools | Jon Spencer]] also makes some nice designs.  You can contact him at [[mailto:jspencer.co@gmail.com | jspencer.co@gmail.com]].
+
+* For the carbide inserts, consider Circle Machine Company's part number is 2828732 (the industry number for them is TDAB-505-C25). It is grade C25 carbide, and has a 0.007" corner radius.  You will need to search for a source for this on the Internet:  Circle Machine Company does not seem to sell directly to the public.
+
+%comment% ########################################################################
+%comment% ### Specifications and Replacement Parts for Commonly Available Cutting Frames
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% Specifications and Replacement Parts for Commonly Available Cutting Frames
+
+(:table border=0 width=100%:)
+>>comment<<    
+                     ******** Brad Davis' UCF ********
+>><<
+(:cellnr colspan=999:)
+!!! %navy% '''Brad Davis&rsquo; UCF'''
+(:cellnr width=40px :)
+&nbsp;
+(:cell width=200px :)
+'''Overhead Drive Cable'''
+(:cell:)
+4mm (~&frac18;&rdquo;) round belting.  [[https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts | Habasit textured belting]] recommended.
+(:cellnr width=40px :)
+&nbsp;
+(:cell width=200px :)
+'''Secondary Cable'''
+(:cell:)
+2mm round belting.  [[https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts | Habasit textured belting]] recommended.
+(:cellnr width=40px :)
+&nbsp;
+(:cell width=200px :)
+'''Cutter Head Bearings'''
+(:cell:)
+Dynaroll High Precision Ball Bearing, R2-2Z, Stainless Steel, [[https://en.wikipedia.org/wiki/ABEC_scale | ABEC]] 5\\
+0.1250&rdquo; x 0.3750&rdquo; x 0.1562&rdquo;, [[https://www.mcmaster.com/ | McMaster-Carr]] p/n [[https://www.mcmaster.com/57155K368/ | 57155K368]]
+(:cellnr:)
+&nbsp;
+(:cell:)
+'''UCF Pulley Bearings'''
+(:cell:)
+R-188-2Z Flange Bearing, Stainless Steel, [[https://en.wikipedia.org/wiki/ABEC_scale | ABEC]] 5\\
+0.250&rdquo; x 0.50&rdquo; x 0.1875&rdquo;, McMaster-Carr p/n [[https://www.mcmaster.com/57155K323/ | 57155K323]]
+(:cellnr:)
+&nbsp;
+(:cell:)
+'''Cutters'''
+(:cell:)
+Widia C25 Insert\\
+Circle Machine p/n 2828732
+(:cellnr:)
+&nbsp;
+(:cell:)
+'''Cutter Screw'''
+(:cell:)
+Widia Insert Screw for Indexables: T7 Torx, #2-56 Thread p/n 2830477\\
+MSC p/n [[https://www.mscdirect.com/product/details/70730411?orderedAs=2830477&pxno=31572719 | 70730411]]
+(:cellnr:)
+&nbsp;
+(:cell:)
+'''Spacer Shims'''
+(:cell:)
+0.014&rdquo; thick x 0.125&rdquo; ID x 0.187&rdquo; OD\\
+McMaster-Carr p/n [[https://www.mcmaster.com/99040A314/ | 99040A314]]
+
+0.005&rdquo; thick x 0.125&rdquo; ID x 0.187&rdquo; OD (additional, and as needed for the top)\\
+McMaster-Carr p/n [[https://www.mcmaster.com/99040A305/ | 99040A305]]
+(:cellnr:)
+&nbsp;
+(:cell colspan=2:)
+{+'''Comments'''+}
+# Bearings seated with [[https://www.mcmaster.com/products/loctite-620/?s=loctite-620 | Loctite 620]]
+>>comment<<    
+                     ******** Fred Armbuster's Small Diameter HCF with small carbide insert ********
+>><<
+(:cellnr colspan=999:)
+!!! %navy% '''Fred Armbuster&rsquo;s &lsquo;Jack of All Trades&rsquo; UCF'''
+(:cellnr width=40px :)
+&nbsp;
+(:cell width=200px :)
+'''Overhead Drive Cable'''
+(:cell:)
+4mm (~&frac18;&rdquo;) round belting.  [[https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts | Habasit textured belting]] recommended.
+(:cellnr width=40px :)
+&nbsp;
+(:cell width=200px :)
+'''Secondary Cable'''
+(:cell:)
+2mm round belting.  [[https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts | Habasit textured belting]] recommended.
+(:cellnr width=40px :)
+&nbsp;
+(:cell:)
+'''UCF Pulley Bearings'''
+(:cell:)
+R-3-2Z Bearing, Stainless Steel, Shielded, [[https://en.wikipedia.org/wiki/ABEC_scale | ABEC]] 5\\
+0.50&rdquo; OD x 0.1875&rdquo; ID, McMaster-Carr p/n [[https://www.mcmaster.com/57155K385/ | 57155K385]]
+>>comment<<    
+                     ******** Fred Armbuster's Small Diameter HCF with 0.0625" cutter ********
+>><<
+(:cellnr colspan=999:)
+!!! %navy% '''Fred Armbuster&rsquo;s Small Diameter HCF with 0.0625&rdquo; Cutter'''
+(:cellnr width=40px :)
+&nbsp;
+(:cell width=200px :)
+'''Overhead Drive Cable'''
+(:cell:)
+2mm round belting.  [[https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts | Habasit textured belting]] recommended.
+(:cellnr width=40px :)
+&nbsp;
+(:cell width=200px :)
+'''Cutter Head Bearings'''
+(:cell:)
+0.156&rdquo; diameter
+(:cellnr:)
+&nbsp;
+(:cell:)
+'''Cutters'''
+(:cell:)
+Carbide rod, 0.0625&rdquo; diameter, 0.375&rdquo; long
+(:cellnr:)
+&nbsp;
+(:cell colspan=2:)
+{+'''Comments'''+}
+# When reversing direction for the cutter, be sure to always keep the flat under the set screw.
+# Wrench for the cutter screw is 0.035 hex Allen wrench
+# Fred can rebuild this cutting frame, replacing the bearings and cutting head.  Contact Fred for the cost and process.
+>>comment<<    
+                     ******** Fred Armbuster's Small Diameter HCF with small carbide insert ********
+>><<
+(:cellnr colspan=999:)
+!!! %navy% '''Fred Armbuster&rsquo;s Small Diameter HCF with Small Carbide Insert'''
+(:cellnr width=40px :)
+&nbsp;
+(:cell width=200px :)
+'''Overhead Drive Cable'''
+(:cell:)
+2mm round belting.  [[https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts | Habasit textured belting]] recommended.
+(:cellnr width=40px :)
+&nbsp;
+(:cell width=200px :)
+'''Cutter Head Bearings'''
+(:cell:)
+0.156&rdquo; diameter
+(:cellnr:)
+&nbsp;
+(:cell:)
+'''Cutters'''
+(:cell:)
+Widia C25 Insert, p/n TDHB07S102
+(:cellnr:)
+&nbsp;
+(:cell colspan=2:)
+{+'''Comments'''+}
+# Wrench for the cutter screw is T7 Torx wrench.  Use the supplied wrench to minimize the torque applied to these small screws.  If lost, it is available from [[https://bondhus.com/ | Bondus]]; it is known as a [[https://bondhus.com/pages/torx-flag-tools | flag tool]].
+# Fred can rebuild this cutting frame.  Contact Fred for the cost and process.
+>>comment<<    
+                     ******** Lindow UCF ********
+>><<
+(:cellnr colspan=999:)
+!!! %navy% '''Lindow UCF'''
+(:cellnr width=40px :)
+&nbsp;
+(:cell width=200px :)
+'''Overhead Drive Cable'''
+(:cell:)
+4mm (~&frac18;&rdquo;) round belting.  [[https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts | Habasit textured belting]] recommended.
+(:cellnr width=40px :)
+&nbsp;
+(:cell width=200px :)
+'''Secondary Cable'''
+(:cell:)
+4mm (~&frac18;&rdquo;) round belting.  [[https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts | Habasit textured belting]] recommended.
+(:cellnr width=40px :)
+&nbsp;
+(:cell:)
+'''UCF Pulley Bearings'''
+(:cell:)
+R4A-2Z Bearing, Stainless Steel, Shielded,\\
+0.250&rdquo; ID x 0.750&rdquo; OD, McMaster-Carr p/n [[https://www.mcmaster.com/60355K271/ | 60355K271]]
+(:cellnr width=40px :)
+&nbsp;
+(:cell width=200px :)
+'''Cutter Head Bearings'''
+(:cell:)
+R-188-2Z Flange Bearing, Stainless Steel, [[https://en.wikipedia.org/wiki/ABEC_scale | ABEC]] 5\\
+0.250&rdquo; ID x 0.50&rdquo; OD x 9/32&rdquo; thick, McMaster-Carr p/n [[https://www.mcmaster.com/57155K323/ | 57155K323]]
+(:cellnr:)
+&nbsp;
+(:cell:)
+'''Cutters'''
+(:cell:)
+Widia C25 Insert, p/n TDHB07S102
+(:cellnr:)
+&nbsp;
+(:cell colspan=2:)
+{+'''Comments'''+}
+# Wrench for the cutter screw is T7 Torx wrench.  Use one like the [[https://bondhus.com/ | Bondus]] [[https://bondhus.com/pages/torx-flag-tools | flag tool]] to minimize the torque applied to these small screws.
+(:tableend:)
+
+%comment% ########################################################################
+%comment% ### More Information
+%comment% ########################################################################
+(:table border=0 width=100%  bgcolor=darkblue:)
+(:cellnr width=100%:)
+(:tableend:)
+! %navy% More Information
+
+!!! {+Published Articles+}
+
+* '''A Methodology for Evaluating Carbide Inserts''' by Bill Ooms.  [[https://OrnamentalTurners.org | Ornamental Turners International]] Newsletter, Volume 21, No. 1 - Spring, 2014, pg. 27
+
+* '''A Note on Cutting Frame Bearings ''' by David Lindow.  [[https://ornamentalturners.org | Ornamental Turners International]] Newsletter, Volume 29, Special Edition 2 - December, 2022, pg. 35
+
+* [[http://www.rogueturner.com/root/Ornamental_Obsessions_files/CuttingFrames-Spring2008.pdf | '''The Cutting Edge of OT''']] by Jon Magill.  This article has more pictures and details.  [[https://www.woodturner.org/ | AAW]]'s magazine, "American Woodturner" in Spring 2008, pages 32-35.
+
+* '''Interchangeable Cutting Frames for the Cler Lathe''' by Boyko Varney.  [[https://OrnamentalTurners.org | Ornamental Turners International]] Newsletter, Volume 10, No. 3 - October, 2003, pg. 2
+        
+* [[https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf | '''Lindow Rose Engine Alignment Procedures''']], Section 2, pg. 1
+
+* '''Spencer Drills and Cutters''' by (unknown). [[https://lindowmachineworksdotcom.files.wordpress.com/2016/07/lindow-white-rose-engine-news-v7n1.pdf | Rose Engine News]], Volume 7, No. 1, Spring-Summer, 2017, pg, 12.
+
+!!! {+Books and Papers+}
+
+* [[https://books.google.com/books?id=IkmXmgEACAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false  | Eccentric Turning]], by an Amateur (actually, Nathaniel Brown Engleheart)
+
+* More information about cutting frames and cuttters (with pictures) is available in Holtzapffel's {+Turning and Mechanical Manipulation, vol. 5+}.
+
+!!! {+Web Sites+}
+* [[https://www.billooms.com/resourceOT.html | Bill Ooms&rsquo; Resources -- Ornamental Turning Chucks & Cutting Frames]].  This web page has many resources for making your own cutting frame.
+
+!!! {+Presentations+}
+
+* Eddie Bell gave [[https://youtu.be/HPz9tA3WHOY | this presentation]] about variations on the Gorst du Plessis finials at the 2018 Ornamental Turners International Symposium. This is a nice presentation about the effect fly cutter shapes can have on the object shape.
+
+* Richard Vanstrum gave a demonstration to the club about his cutting frames and shaped cutters.  The recording for this video is in the [[https://ornamentalturners.org/ | Ornamental Turners Int'l (OTI)]] member meeting videos, June 2023.
+
+
+>>comment<<
+!!! {+Other+}
+>><<
+
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)

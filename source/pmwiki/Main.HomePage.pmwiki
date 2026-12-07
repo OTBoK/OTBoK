@@ -1,0 +1,315 @@
+(:Summary:The default home page for the PmWiki distribution:)
+(:title Ornamental Turning Book of Knowledge :)
+
+----
+
+This site is where we are cataloging our knowledge of ornamental turning, and adding links to locations where the ornamentally turning artists can get more information.
+
+(:table border=0 width=100%:)
+
+%comment% ########################################################################
+%comment% ### Left Column
+%comment% ########################################################################
+(:cellnr width=48%:)
+|| border=0 width=100%
+|| '''[++++A++++]''' ||
+* [[Acorn Box with Screw Lid]]
+* [[Amplitude Adjuster]]
+* [[Armbruster Mark II Rose Engine Lathe | Armbruster Mark II Rose Engine]]
+* [[Artists Ornamentally Turning Art]]
+* [[Automation]]
+** [[ELFOS]] - Control System for Multiple Stepper Motors
+** [[Linux CNC | LinuxCNC]]
+** [[Pololu Tic]] to drive the spindle
+** [[Rosetta]]
+* [[Automaton Lathe]]
+
+|| border=0 width=100%
+|| '''[++++B++++]''' ||
+* [[Backlash]]
+* Barleycorn - ''see Using an [[ECF on Round Surfaces]]''
+** ''See also [[Eccentric Cutting Frame]]''
+* [[Barrel Chuck]]
+* [[OTNoRE#Beall | Beall Pen Wizard]]
+* [[Bezel Chuck]]
+* [[Books]] for ornamental turners
+* Boules de Canton - ''see [[Nested Spheres]]''
+* [[Boxes]]
+** [[Acorn Box with Screw Lid]]
+* [[Brocade Machine]]
+
+|| border=0 width=100%
+|| '''[++++C++++]''' ||
+* [[Cable Welding Jig]]
+* [[Ceramics]] made with an ornamental turning machine
+* [[Charpignon_Armbruster Lathe | Charpignon/Armbruster Lathe]]
+* Chinese Balls - ''see [[Nested Spheres]]''
+* [[Chuck]]
+** [[Barrel Chuck]]
+** [[Bezel Chuck]]
+** [[Collet Chuck]]
+** [[Crescent Chuck]]
+** [[Dome Chuck]]
+** [[Eccentric Chuck]]
+** [[Ellipse Chuck]]
+** [[Geometric Chuck]]
+** [[Leveling Chuck]]
+** [[Oblique Chuck]]
+** Oval Chuck - ''see [[Ellipse Chuck]]''
+** [[Paper Chuck]]
+** [[Pencil Chuck]]
+** Pillar Chuck - ''see [[Pencil Chuck]]''
+** [[Rectilinear Chuck]]
+** [[Rose Chuck]]
+** Spring Chuck - ''see [[Barrel Chuck]]''
+** [[Straightline Chuck]]
+** Tympan Chuck - ''see [[Paper Chuck]]''
+* [[Collet Chuck]]
+* Computer-Assisted Approaches
+** [[Main.ApproachesForImplementingTheRoseEngineLathesMovement#ComputerAssisted | COrnLathe]]&trade;
+** [[LatheEngraver]]
+** [[Rosetta]]
+* Crossing Plate - ''see [[Crossing Wheel]]''
+* [[Crossing Wheel]]
+* [[Cross Slide]]
+* [[Curling Finish on Brass]]
+* [[Curvilinear Slide | Curvilinear Slide / Curvilinear Apparatus]]
+* Cutters
+** for [[Cutting Frame#cutters | Cutting Frames]]
+** for [[Drill Spindle#cutters | Drill Spindles]]
+* [[Cutting Frame]]
+** [[Eccentric Cutting Frame]]
+** Ellipse Cutting Frame - ''see [[Elliptical Cutting Frame]]''
+** [[Elliptical Cutting Frame]]
+** [[Epicycloidal Cutting Frame]]
+** [[Omniversal Cutting Frame]]
+** [[Rose Cutting Frame]]
+
+|| border=0 width=100%
+|| '''[++++D++++]''' ||
+* [[Dial Indicator]]
+* Division Plate - ''see [[Indexing Wheel]]''
+* [[Dome Chuck]]
+* [[Drill Spindle]]
+* Drilling Frame - ''see [[Drill Spindle]]''
+
+|| border=0 width=100%
+|| '''[++++E++++]''' ||
+* [[Eccentric Chuck]]
+* [[Eccentric Cutting Frame]]
+** Using an [[ECF on Flat Surfaces]]
+** Using an [[ECF on Round Surfaces]]
+* Eccentric Steady Rest - ''see [[Eccentric Chuck]]''
+* [[ELFOS]] - Control System for Multiple Stepper Motors
+** [[https://mdfre2.colvintools.com/MSMCSv3/MSMCS.html | ELFOS v3 User Manual]] (link to that web site)
+* [[Ellipse Chuck]]
+* Ellipse Cutting Frame - ''see [[Elliptical Cutting Frame]]''
+* Elliptical Chuck - ''see [[Ellipse Chuck]]''
+* [[Elliptical Compensator]]
+* [[Elliptical Cutting Frame]]
+* [[Engine Turning]]
+* Epicycloidal Chuck - ''see [[Geometric Chuck]]''
+* [[Epicycloidal Cutting Frame]]
+* [[Erbschloe-Musterman Lathe]]
+
+|| border=0 width=100%
+|| '''[++++F++++]''' ||
+* [[Fading]]
+* [[Finials]]
+* [[Fixed Tool Turning]]
+* [[OTNoRE#FluteMaster | Flute Master's Spiral Master]]
+
+|| border=0 width=100%
+|| '''[++++G++++]''' ||
+* [[Gcode for Ornamental Turning]]
+* [[Geometric Chuck]]
+* Geometric Cutting Frame - ''see [[Epicycloidal Cutting Frame]]''
+* [[Geometric Slide-Rest]]
+* [[Goniostat]]
+* Grailing - ''see [[Graining]]''
+* [[Graining]]
+* [[Guilloché]]
+
+|| border=0 width=100%
+|| '''[++++H++++]''' ||
+* [[Holtzapffel Rose Engine Lathe]]
+* Holtzapffel Threads - ''see [[Holtzapffel Rose Engine Lathe]]''
+* Horizontal Cutting Frame (HCF) - ''see [[Cutting Frame]]''
+
+|| border=0 width=100%
+|| '''[++++I++++]''' ||
+* [[Illuminated Magnifier]]
+* [[https://en.wikipedia.org/wiki/Inclinometer | Inclinometer]] (Wikipedia)
+* [[Indexing Wheel]]
+* Internal Cutting Frame (ICF) - ''see [[Cutting Frame]]''
+
+|| border=0 width=100%
+|| '''[++++J++++]''' ||
+* [[OTNoRE#JaHo | JaHo Ornamental Turning Device]]
+* Jeweler's Chuck - ''see [[Bezel Chuck]]''
+
+|| border=0 width=100%
+|| '''[++++K++++]''' ||
+* [[Kaleidoscopes]]
+
+(:cell width=4%:)
+%comment% ########################################################################
+%comment% ### Right Column
+%comment% ########################################################################
+(:cell width=48%:)
+|| border=0 width=100%
+|| '''[++++L++++]''' ||
+* Lace Patterns - ''see [[Lattice Patterns]]''
+* [[Laser Decoration]]
+* [[Laser Guided Design]]
+* [[LatheEngraver]]
+* [[Lattice Patterns]]
+* [[Lawler Ornamental Turning Lathe]]
+* [[Leadscrew]]
+* [[Leveling Chuck]]
+* [[Limit Switch]]
+* [[Lindow-White Rose Engine Lathe]]
+* [[https://en.wikipedia.org/wiki/Linear-motion_bearing | Linear Bearings]] (Wikipedia)
+* [[Linux CNC | LinuxCNC]]
+
+|| border=0 width=100%
+|| '''[++++M++++]''' ||
+* [[https://en.wikipedia.org/wiki/Machinist_square | Machinist Square]] (Wikipedia)
+* [[MADE Lathe]]
+* [[MagEyes]]
+* [[Magnetic Switch]]
+* [[Mandala Rose Engine Lathe]]
+* [[Materials | Materials used in ornamental turning]]
+* [[MDF Rose Engine Lathe]]
+* [[Medallion Engine]]
+* [[Microcontroller]]
+* Motors
+** [[https://youtu.be/TgHYb_jRHQw?si=IVlNSGEIi91zP-9S | Brushless Motors]] (YouTube video).  This covers the various terms used when describing and specifying brushless motors
+** [[Stepper Motor]]
+* [[Multi-Angle Arm]]
+
+|| border=0 width=100%
+|| '''[++++N++++]''' ||
+* [[Nested Spheres]]
+* [[Nextion | Nextion Human Machine Interface]]
+* [[Noga Arm]]
+* [[OTNoRE#Nova | NOVA Ornamental Turner]]
+
+|| border=0 width=100%
+|| '''[++++O++++]''' ||
+* [[Oblique Chuck]]
+* OctoPrint Based System - [[LatheEngraver]]
+* [[Omniversal Cutting Frame]]
+* [[OTOrgs | Organizations for ornamental turners]]
+* [[Ornamental Turning]]
+** [[OT and Auto | Ornamental turning and Automation]]
+** [[OT and 3D Print | Ornamental turning and 3D Printing]]
+* [[OT no RE | Ornamental turning without a Rose Engine Lathe]]
+** [[OTNoRE#Beall | Beall Pen Wizard]]
+** [[OTNoRE#FluteMaster | Flute Master's Spiral Master]]
+** [[OTNoRE#JaHo | JaHo Ornamental Turning Device]]
+** [[LatheEngraver]]
+** [[OTNoRE#Nova | NOVA Ornamental Turner]]
+** [[Rose Chuck]]
+** [[Rose Cutting Frame]]
+** [[OTNoRE#SorbyRS3000 | Sorby RS3000 Ornamental Turning Device]]
+* [[OTI Newsletter]]
+* Oval Chuck - ''see [[Ellipse Chuck]]''
+* [[Ovals]]
+* [[Overhead Drive]]
+
+|| border=0 width=100%
+|| '''[++++P++++]''' ||
+* [[Paper Chuck]]
+* [[Pearling Tool]]
+* [[Pen Turning]]
+* [[Pencil Chuck]]
+* Pillar Chuck - ''see [[Pencil Chuck]]''
+* [[Pololu Tic]]
+* [[Pumping]]
+
+|| border=0 width=100%
+|| '''[++++Q++++]''' ||
+* [[Quick Change Tool Post]]
+
+|| border=0 width=100%
+|| '''[++++R++++]''' ||
+* [[Ratchet Stop]]
+* [[Rectilinear Chuck]]
+* [[Reciprocrator]]
+* [[Retractor]]
+* [[Rocking]]
+* [[Rose Chuck]]
+* [[Rose Cutting Frame]]
+* [[Rose Engine Lathe]]
+** [[Approaches for implementing the rose engine lathe's movement]]
+** [[Buying a Rose Engine Lathe]]
+** [[Making a Rose Engine Lathe]]
+
+** [[Armbruster Mark II Rose Engine Lathe]]
+** [[Automaton Lathe]]
+** [[Charpignon_Armbruster Lathe | Charpignon/Armbruster Lathe]]
+** [[ApproachesForImplementingTheRoseEngineLathesMovement#PaulCler  | Cler Lathe]]
+** [[Erbschloe-Musterman Lathe]]
+** [[Holtzapffel Rose Engine Lathe]]
+** [[Lindow-White Rose Engine Lathe]]
+** [[MADE Lathe]]
+** [[Mandala Rose Engine Lathe]]
+** [[MDF Rose Engine Lathe]]
+* [[Rosetta]]
+* [[Rosette]]
+* [[Rosette Phaser_Multiplier | Rosette Phaser / Multiplier]]
+* [[Rubber]]
+
+|| border=0 width=100%
+|| '''[++++S++++]''' ||
+* [[Segment Stop]]
+* [[Sharpening]]
+* [[Sine Wave Rosette and Reciprocation Patterns on the End of a Piece]]
+* [[OTNoRE#SorbyRS3000 | Sorby RS3000 Ornamental Turning Device]]
+* Spherical Chuck - ''see [[Workholding]]''
+* [[Spherical Slide]]
+* [[Spindle Extender]]
+* [[Spiral Apparatus]]
+* Spring Chuck - ''see [[Barrel Chuck]]''
+* [[Startup Activities]]
+* [[Stepper Motor]]
+* [[Straightline Chuck]]
+* Straightline Engine - ''see [[Engine Turning]] or [[Guilloché]]''
+* Straightline Turning - ''see [[Engine Turning]]''
+
+|| border=0 width=100%
+|| '''[++++T++++]''' ||
+* [[Teensy Microcontroller]]
+* [[Threading]]
+** Holtzapffel threads - ''see [[Holtzapffel Rose Engine Lathe]]''
+* Touch - ''see [[Rubber]]''
+* Turk's Head - ''see Using an [[ECF on Flat Surfaces]]''
+** ''See also [[Eccentric Cutting Frame]]''
+* Tympan Chuck - ''see [[Paper Chuck]]''
+
+|| border=0 width=100%
+|| '''[++++U++++]''' ||
+* [[Undulator]]
+* Universal Cutting Frame (UCF) - ''see [[Cutting Frame]]''
+
+|| border=0 width=100%
+|| '''[++++V++++]''' ||
+* Vertical Cutting Frame (VCF) - ''see [[Cutting Frame]]''
+
+|| border=0 width=100%
+|| '''[++++W++++]''' ||
+* Watch Maker's Chuck - ''see [[Bezel Chuck]]''
+* [[Workholding]]
+
+(:tableend:)
+
+
+>>comment<<  ##########  Standard Footer for all pages ##########
+>><<
+(:table border=1 width=100% bgcolor="LightGray":)
+(:cellnr width=100%:)
+%center% [[About this Site]]
+
+[-'''Disclaimer''': eMail comments to me at [[mailto:OTBookOfKnowledge@Gmail.com | OTBookOfKnowledge @ Gmail.com]]. The process of woodturning involves the use of tools, machinery and materials which could cause injury or be a health hazard unless proper precautions are taken, including the wearing of appropriate protective equipment.-]
+(:tableend:)
