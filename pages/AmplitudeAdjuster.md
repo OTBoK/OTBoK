@@ -40,7 +40,7 @@ The amplitude adjuster I made for my [MDF rose engine lathe](https://mdfre2.colv
 
 [This video](https://youtu.be/VDwb5xCJsiE) below shows it in action.
 
-The amplitude adjuster which Al Collins implemented on his [MADE lathe](https://web.archive.org/web/20230530101658/https://madelathe.com/2016/04/24/an-amplitude-adjuster/), is a horizontal amplitude adjuster (using a design from Fred Armbruster). The video on that web page shows well how this works.
+The amplitude adjuster which Al Collins implemented on his MADE lathe, is a horizontal amplitude adjuster (using a design from Fred Armbruster).
 
 ## Usage Notes
 
