@@ -9,7 +9,7 @@ last_modified: 2026-12-07
 
 An Oblique Chuck is used in conjunction with a [dome chuck](../DomeChuck/) or a [rectilinear chuck](../RectilinearChuck/) to position objects in ways that a dome chuck cannot do. The details are difficult to explain, and are better explained by John Edwards in [chapter 7](https://www.the-sot.org/john01/lathes7.pdf) of his article for the Society of Ornamental Turners, [Ornamental Turning Lathes and Their Accessories](https://www.the-sot.org/craft.php).
 
-Lindow Machine Works makes a very nice one that they call an [oblique dome chuck](https://lindowmachineworks.com/item/lindow-oblique-dome-chuck/).
+Lindow Machine Works makes a very nice one that they call an [oblique dome chuck](https://lindowroseengine.com/).
 
 <table class="layout"><tr><td>
 <div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 250px; text-align: center;"> <a href="../assets/images/wiki/Chuck-Oblique1.png"><img alt="" src="../assets/images/wiki/Chuck-Oblique1.png"/></a></div>
@@ -23,4 +23,4 @@ Lindow Machine Works makes a very nice one that they call an [oblique dome chuck
 
 ## Sources for buying one
 
-* [Lindow Machine Works](https://lindowmachineworks.com/lindow-rose-engine-menu/lindow-rose-engine-accessories/)
+* [Lindow Machine Works](https://lindowroseengine.com/)

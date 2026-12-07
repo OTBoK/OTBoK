@@ -41,7 +41,7 @@ Ed French developed a drill spindle which can be mostly 3D-printed. The files ne
 
 ## Sources for buying one
 
-* [Lindow Machine Works](https://lindowmachineworks.com/lindow-rose-engine-menu/lindow-rose-engine-accessories/)
+* [Lindow Machine Works](https://lindowroseengine.com/)
 
 <a id="cutters"></a>
 

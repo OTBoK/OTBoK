@@ -38,7 +38,7 @@ Jon Magill made a combination dome chuck, [eccentric chuck](../EccentricChuck/),
 
 ## Sources for buying one
 
-* [Lindow Machine Works](https://lindowmachineworks.com/lindow-rose-engine-menu/lindow-rose-engine-accessories/)
+* [Lindow Machine Works](https://lindowroseengine.com/)
 
 ## More Information
 

@@ -75,12 +75,12 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 - [x] http://www.ornamentalturning.co.uk -> https://www.the-sot.org/ - `AboutThisSite`, `EllipseChuck` (already replaced, commit 16f26db)
 - [x] http://www.the-sot.com -> https://www.the-sot.org/ - `Books`, `BuyingARoseEngineLathe`, `GeometricChuck`, `OTOrgs` (now https://www.the-sot.org/; items "through the SOT's web site" - Rich: the site blocks direct links)
 - [x] https://OrnamentalTurning.co.uk -> https://www.the-sot.org/ - `EccentricCuttingFrame`, `EllipticalCuttingFrame` (already replaced, commit 16f26db)
-- [ ] https://lindowmachineworks.com -> https://lindowroseengine.com/ - `EccentricCuttingFrame`
-- [ ] https://lindowmachineworks.com/ -> https://lindowroseengine.com/ - `Lindow-WhiteRoseEngineLathe`
-- [ ] https://lindowmachineworks.com/item/lindow-oblique-dome-chuck/ -> https://lindowroseengine.com/ - `ObliqueChuck`
-- [ ] https://lindowmachineworks.com/lindow-rose-engine-menu -> https://lindowroseengine.com/ - `BezelChuck`
-- [ ] https://lindowmachineworks.com/lindow-rose-engine-menu/ -> https://lindowroseengine.com/ - `LevelingChuck`, `Lindow-WhiteRoseEngineLathe`, `MADELathe`, `PaperChuck`, `StraightlineChuck`
-- [ ] https://lindowmachineworks.com/lindow-rose-engine-menu/lindow-rose-engine-accessories/ -> https://lindowroseengine.com/ - `CrossSlide`, `CurvilinearSlide`, `DomeChuck`, `DrillSpindle`, `EccentricCuttingFrame`, `Goniostat`, `LevelingChuck`, `ObliqueChuck`, `PaperChuck`, `Rosette`, `StraightlineChuck`
+- [x] https://lindowmachineworks.com -> https://lindowroseengine.com/ - `EccentricCuttingFrame` (now https://lindowroseengine.com/ - Rich)
+- [x] https://lindowmachineworks.com/ -> https://lindowroseengine.com/ - `Lindow-WhiteRoseEngineLathe` (now https://lindowroseengine.com/ - Rich)
+- [x] https://lindowmachineworks.com/item/lindow-oblique-dome-chuck/ -> https://lindowroseengine.com/ - `ObliqueChuck` (now https://lindowroseengine.com/ - Rich)
+- [x] https://lindowmachineworks.com/lindow-rose-engine-menu -> https://lindowroseengine.com/ - `BezelChuck` (now https://lindowroseengine.com/ - Rich)
+- [x] https://lindowmachineworks.com/lindow-rose-engine-menu/ -> https://lindowroseengine.com/ - `LevelingChuck`, `Lindow-WhiteRoseEngineLathe`, `MADELathe`, `PaperChuck`, `StraightlineChuck` (now https://lindowroseengine.com/ - Rich)
+- [x] https://lindowmachineworks.com/lindow-rose-engine-menu/lindow-rose-engine-accessories/ -> https://lindowroseengine.com/ - `CrossSlide`, `CurvilinearSlide`, `DomeChuck`, `DrillSpindle`, `EccentricCuttingFrame`, `Goniostat`, `LevelingChuck`, `ObliqueChuck`, `PaperChuck`, `Rosette`, `StraightlineChuck` (now https://lindowroseengine.com/ - Rich)
 - [ ] https://lwmcnc.com/cnc-systems/past-models/ornamental-mills/ -> https://legacywoodworking.com/ - `Reciprocrator`
 - [ ] https://sites.google.com/site/tourdeforcewoodturning -> https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/tourdeforcewoodturning&followup=https://sites.google.com/site/tourdeforcewoodturning&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S421284958:1796671759641227 - `Books`
 - [ ] https://www.skinnerinc.com -> https://skinner.bonhams.com/ - `GeometricChuck`, `HoltzapffelRoseEngineLathe`

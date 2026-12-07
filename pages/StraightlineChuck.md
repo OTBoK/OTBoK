@@ -17,7 +17,7 @@ A Straightline Chuck is used to hold objects so they don't rotate; rather using 
 
 Current-day ones are commonly built with an [oblique chuck](../ObliqueChuck/) integrated into the device. This is particularly useful when making ornamentation on cylinders like pens, or on long, flat objects like bracelets.
 
-[Lindow Machine Works](https://lindowmachineworks.com/lindow-rose-engine-menu/) makes a very nice one that has even been used on an MDF rose engine lathe.
+[Lindow Machine Works](https://lindowroseengine.com/) makes a very nice one that has even been used on an MDF rose engine lathe.
 
 ## Examples of this device in use
 
@@ -28,7 +28,7 @@ Current-day ones are commonly built with an [oblique chuck](../ObliqueChuck/) in
 
 ## Sources for buying one
 
-* [Lindow Machine Works](https://lindowmachineworks.com/lindow-rose-engine-menu/lindow-rose-engine-accessories/)
+* [Lindow Machine Works](https://lindowroseengine.com/)
 
 ## More Information
 

@@ -229,7 +229,7 @@ The web site,
 
 ## Sources for buying rosettes
 
-* Lindow Rose Engine - [Lindow Machine Works](https://lindowmachineworks.com/lindow-rose-engine-menu/lindow-rose-engine-accessories/)
+* Lindow Rose Engine - [Lindow Machine Works](https://lindowroseengine.com/)
 * MDF Rose Engine - [Colvin Tools](https://www.colvintools.com/MDF-RE%20-%20Rosettes.html)
 * Other - Colin Spencer will work with you to develop rosettes for your need, and also to 3D print them. You will need to contact him via the "Contact Me" link on his web page, [turnlincs.com/rosettes](https://turnlincs.com/rosettes/)
 

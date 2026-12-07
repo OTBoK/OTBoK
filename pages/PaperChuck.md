@@ -13,7 +13,7 @@ A Paper Chuck is used to hold a piece of paper so that an image of the rosette's
 
 A paper chuck is sometimes called a **Tympan Chuck**, especially in historical documents. A tympan is a tightly stretched sheet or membrane, as on the head of a drum. In this case though, the tympan is a piece of paper held by the chuck. Typically, the ones which are more nicely done are called Tympan Chucks. Frank Dorion's article shows a very professional design (see below).
 
-A typical paper chuck is designed to hold an index card (e.g., 4" x 6"), and [Lindow Machine Works](https://lindowmachineworks.com/lindow-rose-engine-menu/) makes a very nice one. Other sizes of paper can be used as shown in the home made paper chuck to the right.
+A typical paper chuck is designed to hold an index card (e.g., 4" x 6"), and [Lindow Machine Works](https://lindowroseengine.com/) makes a very nice one. Other sizes of paper can be used as shown in the home made paper chuck to the right.
 
 <figure class="frame left" style="width: 400px"><a href="../assets/images/wiki/PaperChuck.png"><img alt="Traditional Paper Chuck" loading="lazy" src="../assets/images/wiki/PaperChuck.png"/></a><figcaption><strong>Traditional Paper Chuck</strong></figcaption></figure>
 
@@ -34,7 +34,7 @@ A typical paper chuck is designed to hold an index card (e.g., 4" x 6"), and [Li
 
 ## Sources for buying one
 
-* [Lindow Machine Works](https://lindowmachineworks.com/lindow-rose-engine-menu/lindow-rose-engine-accessories/)
+* [Lindow Machine Works](https://lindowroseengine.com/)
 
 ## More Information
 

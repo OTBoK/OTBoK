@@ -63,7 +63,7 @@ There are also some great articles and presentations noted below which are worth
 
 ## Sources for buying one
 
-* [Lindow Machine Works](https://lindowmachineworks.com/lindow-rose-engine-menu/lindow-rose-engine-accessories/)
+* [Lindow Machine Works](https://lindowroseengine.com/)
 * [LittleMachineShop.com](https://littlemachineshop.com)
 
 ## More Information

@@ -26,7 +26,7 @@ One pattern often produced with an ECF is a [barleycorn](../Barleycorn/). Anothe
 </td><td>
 <figure class="frame left"><a href="../assets/images/wiki/EccentricCuttingFrame.png"><img alt="Large ECF" loading="lazy" src="../assets/images/wiki/EccentricCuttingFrame.png"/></a><figcaption><strong>Large ECF</strong></figcaption></figure>
 </td></tr><tr><td colspan="2">
-<p><small>Images courtesy <a href="https://lindowmachineworks.com">Lindow Machine Works</a></small>
+<p><small>Images courtesy <a href="https://lindowroseengine.com/">Lindow Machine Works</a></small>
 </p></td></tr></table>
 
 Historical ECFs are held in a tool holder by the long shaft. Newer versions (as shown in the Small ECF and Large ECF pictures to the left) are held in a collet inserted into a [drill spindle](../DrillSpindle/). In both cases, they are usually rotated using an [overhead drive](../OverheadDrive/).
@@ -55,7 +55,7 @@ The book, <cite>The Rose Engine Lathe</cite> by Norman Tweddle, has some great e
 
 ## Sources for buying one
 
-* [Lindow Machine Works](https://lindowmachineworks.com/lindow-rose-engine-menu/lindow-rose-engine-accessories/)
+* [Lindow Machine Works](https://lindowroseengine.com/)
 
 ## Sources for buying cutters for one
 

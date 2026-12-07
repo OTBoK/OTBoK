@@ -2,7 +2,7 @@
 title: "Bezel Chuck"
 permalink: /BezelChuck/
 pmwiki: Main.BezelChuck
-last_modified: 2024-02-04
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -11,4 +11,4 @@ last_modified: 2024-02-04
 
 A **Bezel Chuck** (also known as a jeweler's or watch maker's chuck) is used to hold objects like medallions. It is particularly useful for [guilloché](../Guilloche/)  work.
 
-[Lindow Machine Works](https://lindowmachineworks.com/lindow-rose-engine-menu) makes a "pie chuck" which is a combination of a bezel chuck with a [leveling chuck](../LevelingChuck/) .
+[Lindow Machine Works](https://lindowroseengine.com/) makes a "pie chuck" which is a combination of a bezel chuck with a [leveling chuck](../LevelingChuck/) .

@@ -9,11 +9,11 @@ last_modified: 2026-12-07
 
 A Leveling Chuck is used allow the turner to adjust how an object is being held. It allows for adjustments in the X, Y, and Z axes. This is especially useful for [guilloché](../Guilloche/) work and when turning large items where runout will become more evident and pronounced.
 
-[Lindow Machine Works](https://lindowmachineworks.com/lindow-rose-engine-menu/) makes a leveling chuck, and a "pie chuck" which is a combination of a [bezel chuck](../BezelChuck/) with a leveling chuck.
+[Lindow Machine Works](https://lindowroseengine.com/) makes a leveling chuck, and a "pie chuck" which is a combination of a [bezel chuck](../BezelChuck/) with a leveling chuck.
 
 ## Sources for buying one
 
-* [Lindow Machine Works](https://lindowmachineworks.com/lindow-rose-engine-menu/lindow-rose-engine-accessories/)
+* [Lindow Machine Works](https://lindowroseengine.com/)
 
 ## More Information
 
