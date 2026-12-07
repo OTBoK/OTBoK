@@ -61,7 +61,7 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 - [x] http://www.the-sot.com/Matthews.php (ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED) - `Books` (now https://www.the-sot.org/; items "through the SOT's web site" - Rich: the site blocks direct links)
 - [x] https://escoulen.com/ (ERR URLError: <urlopen error [Errno 54] Connection reset by ) - `Rosette` (now https://www.escoulen.com/ - Rich)
 - [x] https://ia804501.us.archive.org/34/items/sim_scientific-american-supplement_1913-07-05_76_1957/sim_scientific-american-supplement_1913-07-05_76_1957.pdf (ERR URLError: <urlopen error timed out>) - `Undulator` (now archive.org/download/... - the ia/dn storage-server addresses change - with #page=14, Rich)
-- [ ] https://kentsupplies.com/beading-and-jewelry-tools/polishing-paste/oil-based-lapping-paste/13-pieces-set-of-20-gram-diamond-lapping-paste-polishing-compound-grits-0.25-to-40-microns.html (503) - `Sharpening`
+- [x] https://kentsupplies.com/beading-and-jewelry-tools/polishing-paste/oil-based-lapping-paste/13-pieces-set-of-20-gram-diamond-lapping-paste-polishing-compound-grits-0.25-to-40-microns.html (503) - `Sharpening` (link removed - Rich: the grades on offer change over time)
 - [ ] https://latheengraver.miraheze.org/wiki/Main_Page (ERR URLError: <urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERS) - `LatheEngraver`
 - [ ] https://www.OrnamentalRoseEngine.com (ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED) - `CuttingFrame`
 - [ ] https://www.liming.org/millindex/ (ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED) - `MakingARoseEngineLathe`

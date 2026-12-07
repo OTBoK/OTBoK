@@ -44,7 +44,7 @@ With regards to sharpening, the method outlined by J.H. Evans in [Ornamental Tur
 
 <div class="indent" markdown="1">
 
-From [Industrial Recipes](https://archive.org/details/industrialrecipe00phin/page/n4/mode/2up) by Dr. John Phin, pg. 116-117
+From <cite>[Industrial Recipes](https://archive.org/details/industrialrecipe00phin/page/n4/mode/2up)</cite> by Dr. John Phin, pg. 116-117
 
 </div>
 
@@ -54,7 +54,7 @@ From [Industrial Recipes](https://archive.org/details/industrialrecipe00phin/pag
 
 **Diamond-based lapping compounds** should be a very effective alternative.
 
-I have not done any testing with ornamental tools, but products like [Kent Grit Diamond Lapping Paste Polishing Compounds](https://kentsupplies.com/beading-and-jewelry-tools/polishing-paste/oil-based-lapping-paste/13-pieces-set-of-20-gram-diamond-lapping-paste-polishing-compound-grits-0.25-to-40-microns.html) should be usable. They are oil based and come in grits from 40 microns, all the way down to 0.25 microns. When used with paper wheels on a grinder, they are very effective for polishing knife edges to be better than razor sharp.
+I have not done any testing with ornamental tools, but products like Kent Grit Diamond Lapping Paste Polishing Compounds should be usable. They are oil based and come in grits from 40 microns, all the way down to 0.25 microns. When used with paper wheels on a grinder, they are very effective for polishing knife edges to be better than razor sharp.
 
 ### Current Approaches
 
