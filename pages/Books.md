@@ -158,9 +158,9 @@ Where possible, I've included links to electronic publications so you can get ac
 </p>
 <p>There are other, similar reference manuals which the maker of parts for ornamental turning equipment may wish to have, including:
 </p>
-<ul><li><strong><a href="https://archive.org/details/in.ernet.dli.2015.278569/page/n1/mode/2up">American Machinists' Handbook</a></strong> by Colvin &amp; Stanley
-</li><li><strong><a href="https://download.e-bookshelf.de/download/0000/5860/96/L-G-0000586096-0002309089.pdf">Audel's Mechanical Trades Pocket Manual</a></strong> by Davis &amp; Nelson
-</li><li><strong><a href="https://archive.org/details/dli.ernet.7823/page/3/mode/2up">Newnes Engineer's Reference Book</a></strong> by Camm, F.J.  This book is of particular note as it details the threads used on Holtzapffel lathes.
+<ul><li><cite><a href="https://archive.org/details/in.ernet.dli.2015.278569/page/n1/mode/2up">American Machinists' Handbook</a></cite> by Colvin &amp; Stanley
+</li><li><cite>Audel's Mechanical Trades Pocket Manual</cite> by Davis &amp; Nelson
+</li><li><cite><a href="https://archive.org/details/dli.ernet.7823/page/3/mode/2up">Newnes Engineer's Reference Book</a></cite> by Camm, F.J.  This book is of particular note as it details the threads used on Holtzapffel lathes.
 </li></ul></td></tr><tr><td colspan="2">
 <hr/>
 <p>
