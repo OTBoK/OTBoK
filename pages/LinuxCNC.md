@@ -51,7 +51,7 @@ Bill's design visualization software is not a part of the LinuxCNC system, but c
 
 ## Notes on building a LinuxCNC system
 
-the [LinuxCNC web site](https://linuxcnc.org/) provides some great resources for anyone to use:
+The [LinuxCNC web site](https://linuxcnc.org/) provides some great resources for anyone to use:
 
 * User and technical [manuals](https://linuxcnc.org/docs/) (the PDF versions are recommended)
 * Pre-built and pre-configured [downloads](https://linuxcnc.org/downloads/)
