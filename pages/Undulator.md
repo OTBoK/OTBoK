@@ -2,7 +2,7 @@
 title: "Undulator"
 permalink: /Undulator/
 pmwiki: Main.Undulator
-last_modified: 2025-11-08
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -55,7 +55,7 @@ Thank you to Jon Magill for this summary, and also for providing this [summary o
 
 #### Books and Papers
 
-* <cite>Hotzapffel, Volume VI</cite> by [John Edwards](http://www.ornamentalturning.co.uk/book_list.htm). John compiled a great amount of information about this device, starting on pg. 521. The drawings of various cams and associated waves produced explain this topic far better than I could.
+* <cite>Holtzapffel, Volume VI</cite> by [John Edwards](https://web.archive.org/web/20250210154816/https://ornamentalturning.co.uk/book_list.htm) (an archived copy of his book list). John compiled a great amount of information about this device, starting on pg. 521. The drawings of various cams and associated waves produced explain this topic far better than I could.
   * The Society of Ornamental Turners provides an electronic copy of this book on their web site. It is available to members.
 
 #### Presentations

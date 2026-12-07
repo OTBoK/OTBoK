@@ -2,7 +2,7 @@
 title: "Eccentric Cutting Frame"
 permalink: /EccentricCuttingFrame/
 pmwiki: Main.EccentricCuttingFrame
-last_modified: 2024-12-28
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -79,4 +79,4 @@ The book, <cite>The Rose Engine Lathe</cite> by Norman Tweddle, has some great e
 
 #### Web Sites
 
-* John Edwards' web site, [OrnamentalTurning.co.uk](https://OrnamentalTurning.co.uk), has really great information about the setup and use of these devices. There is a lot of great information on John's web site, and it is worth reading. Understanding the history behind the devices we use really helps make one far better at understanding and using today's rose engines. And, as I noted elsewhere on this site, the newer designs for devices like a spherical slide still draw much from what was done more than a hundred years ago. And this is why so many books that were written up to 200 years ago are referenced in the books section.
+* John Edwards' article for the Society of Ornamental Turners, [Ornamental Turning Lathes and Their Accessories](https://www.the-sot.org/craft.php), has really great information about the setup and use of these devices; [chapter 3](https://www.the-sot.org/john01/lathes3.pdf) covers the eccentric cutting frame. There is a lot of great information in John's article, and it is worth reading. Understanding the history behind the devices we use really helps make one far better at understanding and using today's rose engines. And, as I noted elsewhere on this site, the newer designs for devices like a spherical slide still draw much from what was done more than a hundred years ago. And this is why so many books that were written up to 200 years ago are referenced in the books section.

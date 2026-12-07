@@ -2,7 +2,7 @@
 title: "Elliptical Cutting Frame"
 permalink: /EllipticalCuttingFrame/
 pmwiki: Main.EllipticalCuttingFrame
-last_modified: 2024-12-28
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -38,4 +38,4 @@ Elliptical cutting frames are often used for adding designs to the end of an obj
 
 #### Web Sites
 
-* John Edwards' web site, [OrnamentalTurning.co.uk](https://OrnamentalTurning.co.uk)
+* John Edwards' article for the Society of Ornamental Turners, [Ornamental Turning Lathes and Their Accessories](https://www.the-sot.org/craft.php). [Chapter 3](https://www.the-sot.org/john01/lathes3.pdf) covers the ellipse cutting frame.

@@ -50,6 +50,10 @@ Pages below have something a person should look at after the automatic conversio
 
 - Kept a layout table (56 rows) — check it reads well
 
+## Main.BrocadeMachine
+
+- Edited by hand since the conversion — left as it is
+
 ## Main.CableWeldingJig
 
 - Kept a layout table (1 rows) — check it reads well
@@ -84,17 +88,19 @@ Pages below have something a person should look at after the automatic conversio
 
 ## Main.EccentricCuttingFrame
 
-- Kept a layout table (3 rows) — check it reads well
-- Kept a layout table (5 rows) — check it reads well
+- Edited by hand since the conversion — left as it is
+
+## Main.EllipseChuck
+
+- Edited by hand since the conversion — left as it is
 
 ## Main.EllipticalCuttingFrame
 
-- Kept a layout table (5 rows) — check it reads well
+- Edited by hand since the conversion — left as it is
 
 ## Main.EpicycloidalCuttingFrame
 
-- Kept a layout table (1 rows) — check it reads well
-- Kept a layout table (5 rows) — check it reads well
+- Edited by hand since the conversion — left as it is
 
 ## Main.HoltzapffelRoseEngineLathe
 
@@ -150,7 +156,7 @@ Pages below have something a person should look at after the automatic conversio
 
 ## Main.ObliqueChuck
 
-- Kept a layout table (2 rows) — check it reads well
+- Edited by hand since the conversion — left as it is
 
 ## Main.PaperChuck
 
@@ -162,7 +168,7 @@ Pages below have something a person should look at after the automatic conversio
 
 ## Main.Reciprocrator
 
-- Kept a layout table (1 rows) — check it reads well
+- Edited by hand since the conversion — left as it is
 
 ## Main.RoseCuttingFrame
 
@@ -204,3 +210,7 @@ Pages below have something a person should look at after the automatic conversio
 - Kept a bordered table (7 rows) — check it reads well
 - Kept a bordered table (2 rows) — check it reads well
 - Kept a layout table (3 rows) — check it reads well
+
+## Main.Undulator
+
+- Edited by hand since the conversion — left as it is

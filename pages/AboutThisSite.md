@@ -31,7 +31,7 @@ If you would like to contribute to this site, please contact me at [OTBookOfKnow
 
 If you are seeking information about the history of this truly wonderful craft, there are some other, great online resources which include:
 
-* John Edwards' web site, [OrnamentalTurning.co.uk](http://www.ornamentalturning.co.uk), which has a plethora of information about these machines, the devices historically used with them, and how to use them.
+* The [Society of Ornamental Turners](https://www.the-sot.org/) (SOT) web site, including John Edwards' illustrated article, [Ornamental Turning Lathes and Their Accessories](https://www.the-sot.org/craft.php), about these machines and the devices historically used with them. The Society also has an extensive [library](https://www.the-sot.org/library.php) and publishes a twice-yearly [Bulletin](https://www.the-sot.org/bulletin.php).
 * James Harris' web site, [A Brief History of Ornamental Turning](http://www.ornamentalturner.com/Archive/HISTORY.HTM).
 * Josh Salesin's web site, [Ornamental Turning.net](https://ornamentalturning.net/index.html).
 

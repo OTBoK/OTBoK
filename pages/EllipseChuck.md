@@ -2,7 +2,7 @@
 title: "Ellipse Chuck"
 permalink: /EllipseChuck/
 pmwiki: Main.EllipseChuck
-last_modified: 2026-02-18
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -45,7 +45,7 @@ Dale Winburn developed an ellipse / oval chuck which can be 3D-printed. The file
 
 #### Web Sites
 
-* John Edwards' web site, [OrnamentalTurning.co.uk](http://www.ornamentalturning.co.uk), really does a far better job explaining these devices than I could ever do, and there is also a lot of great information there which is worth reading.
+* John Edwards' article for the Society of Ornamental Turners, [Ornamental Turning Lathes and Their Accessories](https://www.the-sot.org/craft.php), really does a far better job explaining these devices than I could ever do. [Chapter 6](https://www.the-sot.org/john01/lathes6.pdf) covers the ornamental chucks, including the ellipse chuck, and there is a lot of other great information in the article which is worth reading.
 * Johannes Volmer has a [web page](http://www.volmer---ovaldrehen.de/englisch.htm) dedicated to oval turning.
 * Understanding the historical devices really helps make one far better at understanding and using today's rose engines. The newer designs for devices like a [spherical slide](../SphericalSlide/) still draw much from what was done more than a hundred years ago. And this is why so many books that were written up to 200 years ago are referenced in the [Books](../Books/) section.
 

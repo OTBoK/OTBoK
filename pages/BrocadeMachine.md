@@ -2,7 +2,7 @@
 title: "Brocade Machine"
 permalink: /BrocadeMachine/
 pmwiki: Main.BrocadeMachine
-last_modified: 2024-02-06
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -25,7 +25,7 @@ A **Brocade Machine** is basically a combination of a [Medallion Engine](../Meda
 
 #### Web Sites
 
-* John Edwards has a quick overview on the Brocade Machine on his [web site](http://www.ornamentalturning.co.uk/Q.A.Brocade%20Machine.pdf).
+* John Edwards has a [quick overview of the Brocade Machine](https://web.archive.org/web/20241217192524/https://www.ornamentalturning.co.uk/Q.A.Brocade%20Machine.pdf) (an archived copy from his former web site).
 
 #### Presentations
 

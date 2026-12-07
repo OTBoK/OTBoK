@@ -44,7 +44,13 @@ LEFTOVER_GROUPS = {"OTIBoK"}
 
 # Pages edited by hand after the conversion. A re-run leaves their files alone;
 # add a page here whenever you edit it, if you ever need to re-run this script.
-HAND_EDITED = {"Main.AboutThisSite"}
+HAND_EDITED = {
+    "Main.AboutThisSite",
+    # John Edwards links moved to the SOT and archived copies (December 2026)
+    "Main.BrocadeMachine", "Main.EllipseChuck", "Main.EllipticalCuttingFrame",
+    "Main.EpicycloidalCuttingFrame", "Main.EccentricCuttingFrame", "Main.ObliqueChuck",
+    "Main.Reciprocrator", "Main.Undulator",
+}
 OLD_HOSTS = {"otbok.info", "www.otbok.info"}
 IMAGE_EXT = re.compile(r"\.(jpe?g|png|gif|svg|webp)$", re.I)
 
