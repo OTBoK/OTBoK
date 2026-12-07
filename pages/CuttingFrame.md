@@ -437,7 +437,7 @@ Ed French developed a UCF which can be 3D-printed. The files needed are on his [
 
 * "A Methodology for Evaluating Carbide Inserts" by Bill Ooms. *[Ornamental Turners International](https://OrnamentalTurners.org) Newsletter*, Volume 21, No. 1 - Spring, 2014, pg. 27
 * "A Note on Cutting Frame Bearings"  by David Lindow. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 29, Special Edition 2 - December, 2022, pg. 35
-* "[The Cutting Edge of OT](https://web.archive.org/web/20220127163344/http://rogueturner.com/root/Ornamental_Obsessions_files/CuttingFrames-Spring2008.pdf)" by Jon Magill. This article has more pictures and details. [AAW](https://www.woodturner.org/)'s magazine, *American Woodturner* in Spring 2008, pages 32-35.
+* "[The Cutting Edge of OT](https://rogueturner.com/ewExternalFiles/the%20cutting%20edge.pdf)" by Jon Magill. This article has more pictures and details. [AAW](https://www.woodturner.org/)'s magazine, *American Woodturner* in Spring 2008, pages 32-35.
 * "Interchangeable Cutting Frames for the Cler Lathe" by Boyko Varney. *[Ornamental Turners International](https://OrnamentalTurners.org) Newsletter*, Volume 10, No. 3 - October, 2003, pg. 2
 * "[Lindow Rose Engine Alignment Procedures](https://lindowmachineworksdotcom.files.wordpress.com/2017/06/brian-clarry-lindow-re-alignment-procedures.pdf)," Section 2, pg. 1
 * "Spencer Drills and Cutters" by (unknown). *[Rose Engine News](https://lindowmachineworksdotcom.files.wordpress.com/2016/07/lindow-white-rose-engine-news-v7n1.pdf)*, Volume 7, No. 1, Spring-Summer, 2017, pg, 12.

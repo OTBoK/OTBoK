@@ -55,7 +55,7 @@ Whilst all that object movement is happening, a cutter, held in a [cutting frame
 
 This [YouTube video](https://youtu.be/5PHrgVhpDUQ) shows all these things happening together.
 
-The [MDF Rose Engine](https://web.archive.org/web/20220127180451/http://rogueturner.com/root/MDF_Rose_Engine.html) was designed by Jon Magill, and uses the traditional approach. The first designs did not make pumping motions; however I believe he has added that functionality in later designs. Others have also come up with designs to achieve this in different ways (see also, the YouTube video of [Pat Miller's design](https://youtu.be/36N9HJjr5ug)).
+The [MDF Rose Engine](https://rogueturner.com/mdf-rose-engine.html) was designed by Jon Magill, and uses the traditional approach. The first designs did not make pumping motions; however I believe he has added that functionality in later designs. Others have also come up with designs to achieve this in different ways (see also, the YouTube video of [Pat Miller's design](https://youtu.be/36N9HJjr5ug)).
 
 <table class="layout"><tr><td>
 <p><strong>Advantages</strong>
