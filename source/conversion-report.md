@@ -9,11 +9,6 @@ Pages below have something a person should look at after the automatic conversio
 - Could not download https://thefifty9.com/wp-content/uploads/2020/08/51-dZXrPqcL._AC_.jpg: HTTP Error 404: Not Found — the page links to the original address instead
 - Could not download https://www.graincentral.com/wp-content/uploads/2020/02/barley-018.jpg: HTTP Error 403: Forbidden — the page links to the original address instead
 
-## Category.Category
-
-- Link to "PmWiki.PmWiki" (not converted) left as plain text: "PmWiki"
-- Link to "PmWiki.Categories" (not converted) left as plain text: "Categories"
-
 ## Main.AdditionalExamples
 
 - Kept a layout table (11 rows) — check it reads well
@@ -205,19 +200,3 @@ Pages below have something a person should look at after the automatic conversio
 - Kept a bordered table (7 rows) — check it reads well
 - Kept a bordered table (2 rows) — check it reads well
 - Kept a layout table (3 rows) — check it reads well
-
-## Main.WikiSandbox
-
-- Link to "PmWiki.TextFormattingRules" (not converted) left as plain text: "Text Formatting Rules"
-
-## OTIBoK.BrocadeMachine
-
-- Link to "OTIBoK.MedallionEngine?action=edit" (not converted) left as plain text: "Medallion Engine"
-- Link to missing wiki page removed: "?"
-- Link to "OTIBoK.RoseEngineLathe?action=edit" (not converted) left as plain text: "Rose Engine Lathe"
-
-## OTIBoK.OTIBoK
-
-- Link to "OTIBoK.Sharpening?action=edit" (not converted) left as plain text: "Sharpening"
-- Link to missing wiki page removed: "?"
-- Link to "OTIBoK.StartupActivities?action=edit" (not converted) left as plain text: "Startup Activities"

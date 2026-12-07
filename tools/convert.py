@@ -36,6 +36,11 @@ IMG_MAP_FILE = ROOT / "source" / "image-map.json"
 REPORT = ROOT / "source" / "conversion-report.md"
 
 SKIP_PAGES = {"Main.HomePage"}           # converted separately from its source
+
+# Wiki leftovers deleted from the site in December 2026; never converted, and links
+# to them become plain text. The OTIBoK group was an older draft of some Main pages.
+LEFTOVER_PAGES = {"Main.Template", "Main.WikiSandbox", "Category.Category", "Category.GroupFooter"}
+LEFTOVER_GROUPS = {"OTIBoK"}
 OLD_HOSTS = {"otbok.info", "www.otbok.info"}
 IMAGE_EXT = re.compile(r"\.(jpe?g|png|gif|svg|webp)$", re.I)
 
@@ -54,7 +59,9 @@ def note(page, msg):
 
 def all_pages():
     names = [l.strip() for l in (SRC_WIKI / "pages.txt").read_text().splitlines() if l.strip()]
-    return [n for n in names if (SRC_HTML / f"{n}.html").exists()]
+    return [n for n in names
+            if (SRC_HTML / f"{n}.html").exists()
+            and n not in LEFTOVER_PAGES and n.split(".", 1)[0] not in LEFTOVER_GROUPS]
 
 
 PAGES = []                                # filled in main()
