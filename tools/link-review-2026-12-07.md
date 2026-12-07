@@ -65,8 +65,8 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 - [x] https://latheengraver.miraheze.org/wiki/Main_Page (ERR URLError: <urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERS) - `LatheEngraver` (works - Rich)
 - [x] https://www.OrnamentalRoseEngine.com (ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED) - `CuttingFrame` (http only - all four links now http://www.OrnamentalRoseEngine.com/ with a not-secure warning, Rich)
 - [x] https://www.liming.org/millindex/ (ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED) - `MakingARoseEngineLathe` (http only - now http, with a not-secure warning, Rich)
-- [ ] https://www.phcfirst.com/ (ERR URLError: <urlopen error timed out>) - `OTAndAuto`
-- [ ] https://www.phcfirst.com/words-in-motion/2016/9/7/a-brief-history-of-automation (ERR URLError: <urlopen error timed out>) - `OTAndAuto`
+- [x] https://www.phcfirst.com/ (ERR URLError: <urlopen error timed out>) - `OTAndAuto` (link removed, text kept - Rich)
+- [x] https://www.phcfirst.com/words-in-motion/2016/9/7/a-brief-history-of-automation (ERR URLError: <urlopen error timed out>) - `OTAndAuto` (link removed, text kept - Rich)
 
 ## Now lead somewhere else - update the address, or check it's still the right page
 

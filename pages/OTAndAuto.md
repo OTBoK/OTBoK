@@ -2,7 +2,7 @@
 title: "Ornamental Turning and Automation"
 permalink: /OTAndAuto/
 pmwiki: Main.OTAndAuto
-last_modified: 2024-02-06
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -32,7 +32,7 @@ By the 1800's the Industrial Revolution was in full swing. A heavy emphasis was 
 
 <div class="indent" markdown="1">
 
-From ["A Brief History of Automation"](https://www.phcfirst.com/words-in-motion/2016/9/7/a-brief-history-of-automation) on [Product Handling Concepts](https://www.phcfirst.com/)' Words in Motion blog (2019).
+From "A Brief History of Automation" on Product Handling Concepts' Words in Motion blog (2019).
 
 </div>
 
