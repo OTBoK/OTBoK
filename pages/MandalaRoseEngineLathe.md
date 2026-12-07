@@ -7,9 +7,9 @@ last_modified: 2026-12-07
 
 ## Overview
 
-<figure class="frame right" style="width: 500px"><a href="../assets/images/wiki/Mandala-Rose-Engine-Lathe.jpg"><img alt="Mandala Rose Engine Lathe Image courtesy Mandala Rose Works" loading="lazy" src="../assets/images/wiki/Mandala-Rose-Engine-Lathe.jpg"/></a><figcaption><strong>Mandala Rose Engine Lathe</strong><br/><small><em>Image courtesy <a href="https://web.archive.org/web/2020/http://www.mandalaroseworks.com/">Mandala Rose Works</a></em></small></figcaption></figure>
+<figure class="frame right" style="width: 500px"><a href="../assets/images/wiki/Mandala-Rose-Engine-Lathe.jpg"><img alt="Mandala Rose Engine Lathe Image courtesy Mandala Rose Works" loading="lazy" src="../assets/images/wiki/Mandala-Rose-Engine-Lathe.jpg"/></a><figcaption><strong>Mandala Rose Engine Lathe</strong><br/><small><em>Image courtesy <a href="https://mandalaroseworks.com/collections/rose-engine">Mandala Rose Works</a></em></small></figcaption></figure>
 
-The [Mandala Rose Engine](https://web.archive.org/web/20200217131101/http://www.mandalaroseworks.com:80/product/rose_engine) is a great way to get started without having to build your own machine. I've spoken to a number of people who own them, and they really like the machine.
+The [Mandala Rose Engine](https://mandalaroseworks.com/collections/rose-engine) is a great way to get started without having to build your own machine. I've spoken to a number of people who own them, and they really like the machine.
 
 It has a few really great features:
 
