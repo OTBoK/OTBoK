@@ -277,21 +277,21 @@ If your intent is to cut [graining](../Graining/) lines, then <90° may be desir
 
 ### Aligning the Cutter
 
-<table class="layout"><tr><td>
+<table class="layout" style="float: right; width: 300px; margin: 0 0 1em 1.5em;"><tr><td>
 <div class="img" style="margin-left: auto; margin-right: auto; width: 125px; text-align: center;"> <img alt="" src="../assets/images/wiki/CutterAlignment2a.png"/> </div>
 </td><td>
 <div class="img" style="margin-left: auto; margin-right: auto; width: 125px; text-align: center;"> <img alt="" src="../assets/images/wiki/CutterAlignment2b.png"/> </div>
-</td></tr><tr><td colspan="2">
+</td></tr><tr><td colspan="2" style="text-align: center;">
 <p><strong>Cutter Aligned too High</strong>
 </p></td></tr><tr><td>
 <div class="img" style="margin-left: auto; margin-right: auto; width: 125px; text-align: center;"> <img alt="" src="../assets/images/wiki/CutterAlignment3a.png"/> </div>
 </td><td>
 <div class="img" style="margin-left: auto; margin-right: auto; width: 125px; text-align: center;"> <img alt="" src="../assets/images/wiki/CutterAlignment3b.png"/> </div>
-</td></tr><tr><td colspan="2">
+</td></tr><tr><td colspan="2" style="text-align: center;">
 <p><strong>Cutter Aligned too Low</strong>
 </p></td></tr><tr><td colspan="2">
 <div class="img" style="margin-left: auto; margin-right: auto; width: 250px; text-align: center;"> <img alt="" src="../assets/images/wiki/CutterAlignment4.png"/> </div>
-</td></tr><tr><td colspan="2">
+</td></tr><tr><td colspan="2" style="text-align: center;">
 <p><strong>Cutter Aligned Properly</strong>
 </p></td></tr></table>
 
