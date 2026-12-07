@@ -53,7 +53,7 @@ This [YouTube video](https://youtu.be/5PHrgVhpDUQ) shows all these things happen
 
 The [MDF Rose Engine](https://rogueturner.com/mdf-rose-engine.html) was designed by Jon Magill, and uses the traditional approach. The first designs did not make pumping motions; however I believe he has added that functionality in later designs. Others have also come up with designs to achieve this in different ways (see also, the YouTube video of [Pat Miller's design](https://youtu.be/36N9HJjr5ug)).
 
-<table class="layout"><tr><td>
+<table class="layout halves"><tr><td>
 <p><strong>Advantages</strong>
 </p></td><td>
 <p><strong>Disadvantages</strong>
@@ -69,12 +69,10 @@ The [MDF Rose Engine](https://rogueturner.com/mdf-rose-engine.html) was designed
 
 ## Richard Coers' Approach
 
-[![](../assets/images/wiki/CoersLathe1.jpg)](../assets/images/wiki/CoersLathe1.jpg)
+<div class="figure-row"><figure class="frame" style="width: 340px"><a href="../assets/images/wiki/CoersLathe1.jpg"><img alt="Richard Coers' Rose Engine Lathe" loading="lazy" src="../assets/images/wiki/CoersLathe1.jpg"/></a></figure><figure class="frame" style="width: 340px"><a href="../assets/images/wiki/CoersLathe2.jpg"><img alt="Richard Coers' Rose Engine Lathe" loading="lazy" src="../assets/images/wiki/CoersLathe2.jpg"/></a></figure></div>
 
-[![](../assets/images/wiki/CoersLathe2.jpg)](../assets/images/wiki/CoersLathe2.jpg)
-
-**Richard Coers' Rose Engine Lathe**
-<small><em>Images courtesy Richard Coers</em></small>
+<p style="text-align: center"><strong>Richard Coers' Rose Engine Lathe</strong><br/>
+<small><em>Images courtesy Richard Coers</em></small></p>
 
 Richard Coers first showed an approach on the [American Association of Woodturners'](https://www.woodturner.org/) [Forum](https://www.aawforum.org/) where a smaller lathe (a midi lathe) is rocked. Fundamentally, the midi lathe becomes the headstock in an ornamental lathe.
 
@@ -89,7 +87,7 @@ Videos of my first rose engine lathe in operation are below.
 * [RoseEngine1](https://youtu.be/s_RHcwzfMLg)
 * [RoseEngine3](https://youtu.be/3PAF1XRYJk4)
 
-<table class="layout"><tr><td>
+<table class="layout halves"><tr><td>
 <p><strong>Advantages</strong>
 </p></td><td>
 <p><strong>Disadvantages</strong>
@@ -116,7 +114,7 @@ He wrote a book about it titled, [Woodturning : Another Dimension](https://www.a
 
 Rod had a YouTube video showing his lathe in action; however I cannot find it anymore. I watch this thing working and think, something must surely be falling apart soon. But, I've corresponded with him, and he assures me the machine is quite stable.
 
-<table class="layout"><tr><td>
+<table class="layout halves"><tr><td>
 <p><strong>Advantages</strong>
 </p></td><td>
 <p><strong>Disadvantages</strong>
@@ -153,7 +151,7 @@ This [YouTube video](https://youtu.be/D7KsfLKJoBk) from cbwim implements such Cl
 
 This [YouTube video](https://youtu.be/KyMAn3FiFIA?si=gVjofhGasYNeSD-Q) from Lignolathe also implements such Cler's approach. That channel has a few other videos worth reviewing if you are going to pursue this path.
 
-<table class="layout"><tr><td>
+<table class="layout halves"><tr><td>
 <p><strong>Advantages</strong>
 </p></td><td>
 <p><strong>Disadvantages</strong>
@@ -205,7 +203,7 @@ These videos show Bill and Dewey's lathes in use:
 
 Paul Paukstelis designed the [LatheEngraver](../LatheEngraver/) as a CNC-style system with the controls based around the very popular OctoPrint system used for years in 3D printing. This is currently available as an option for the ornamental turner wanting to pursue such an approach.
 
-<table class="layout"><tr><td>
+<table class="layout halves"><tr><td>
 <p><strong>Advantages</strong>
 </p></td><td>
 <p><strong>Disadvantages</strong>

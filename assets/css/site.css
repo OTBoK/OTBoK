@@ -295,6 +295,9 @@ aside.boxed > :last-child { margin-bottom: 0; }
 .page-body table.grid td, .page-body table.grid th { border: 1px solid var(--rule); }
 .page-body td > p:first-child { margin-top: 0; }
 .page-body td > p:last-child { margin-bottom: 0; }
+/* Two columns of equal width (Advantages / Disadvantages) */
+.page-body table.halves { display: table; width: 100%; table-layout: fixed; }
+.page-body table.halves td { width: 50%; vertical-align: top; }
 
 /* ---- Formulas (MathML, drawn by the browser itself) --------------------- */
 
