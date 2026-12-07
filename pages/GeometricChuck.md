@@ -11,7 +11,7 @@ last_modified: 2026-12-07
 
 A Geometric Chuck (sometimes called an Epicycloidal Chuck) is used for cutting patterns made up of rolling centres.
 
-<figure class="frame left" style="width: 400px"><a href="../assets/images/wiki/GeometricChuck.jpg"><img alt="Geometric Chuck Image courtesy of Skinner, Inc. www.skinnerinc.com" loading="lazy" src="../assets/images/wiki/GeometricChuck.jpg"/></a><figcaption><strong>Geometric Chuck</strong><br/><small><em>Image courtesy of Skinner, Inc. <a href="https://www.skinnerinc.com">www.skinnerinc.com</a></em></small></figcaption></figure>
+<figure class="frame left" style="width: 400px"><a href="../assets/images/wiki/GeometricChuck.jpg"><img alt="Geometric Chuck Image courtesy of Skinner, Inc." loading="lazy" src="../assets/images/wiki/GeometricChuck.jpg"/></a><figcaption><strong>Geometric Chuck</strong><br/><small><em>Image courtesy of Skinner, Inc.</em></small></figcaption></figure>
 
 ## Additional pictures of this device
 

@@ -7,7 +7,7 @@ last_modified: 2026-12-07
 
 ## Overview
 
-<figure class="frame right" style="width: 500px"><a href="../assets/images/wiki/Holtzapffel-Rose-Engine-Lathe-no-1636-and-Cabinet-of-Accessories2.jpg"><img alt="Holtzapffel Rose Engine Lathe No. 1636 Image courtesy of Skinner, Inc. www.skinnerinc.com" loading="lazy" src="../assets/images/wiki/Holtzapffel-Rose-Engine-Lathe-no-1636-and-Cabinet-of-Accessories2.jpg"/></a><figcaption><strong>Holtzapffel Rose Engine Lathe No. 1636</strong><br/><small><em>Image courtesy of Skinner, Inc. <a href="https://www.skinnerinc.com">www.skinnerinc.com</a></em></small></figcaption></figure>
+<figure class="frame right" style="width: 500px"><a href="../assets/images/wiki/Holtzapffel-Rose-Engine-Lathe-no-1636-and-Cabinet-of-Accessories2.jpg"><img alt="Holtzapffel Rose Engine Lathe No. 1636 Image courtesy of Skinner, Inc." loading="lazy" src="../assets/images/wiki/Holtzapffel-Rose-Engine-Lathe-no-1636-and-Cabinet-of-Accessories2.jpg"/></a><figcaption><strong>Holtzapffel Rose Engine Lathe No. 1636</strong><br/><small><em>Image courtesy of Skinner, Inc.</em></small></figcaption></figure>
 
 The Holtzapffels made 2,557 lathes between 1795 and 1928, but only 15 (or maybe fewer) of them were rose engine lathes. When any of those 15 are in great shape, they are some of the most amazingly beautiful machines you can imagine.
 
