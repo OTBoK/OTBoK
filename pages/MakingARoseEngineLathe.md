@@ -117,7 +117,7 @@ Having got thoroughly immersed in building the Rose Engine, I thought that I wou
 
 Roland Hege and Fred Connell designed and built the **Rambling Rose** specifically to use in demonstrations. They had a list of 10 or so specific, design criteria that constrained their design; things such as it needed to weigh less than 50 pounds in its wooden shipping container.
 
-Roland and Fred published their story and engineering plans for anyone to use to build their own non-commercial rose engine at [OrnamentalRoseEngine.com](http://OrnamentalRoseEngine.com). Fred noted to me that a fair level of metal working skills are required to build a "Rambling Rose" design.
+Roland and Fred published their story and engineering plans for anyone to use to build their own non-commercial rose engine at [OrnamentalRoseEngine.com](http://www.OrnamentalRoseEngine.com/) (an older site that only opens with http, not https, so your browser may warn that it isn't secure). Fred noted to me that a fair level of metal working skills are required to build a "Rambling Rose" design.
 
 Please do note that this is meant to be a portable machine for demos. So, if you are seeking something more permanent, you should look at a different, more robust design.
 

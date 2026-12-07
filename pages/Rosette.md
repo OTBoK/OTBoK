@@ -21,7 +21,7 @@ Additionally, you are provided phasing outcomes which would be difficult to do o
 
 Lastly, each rosette can be phased relative to another rosette, not just the object.
 
-<figure class="frame left" style="width: 250px"><img alt="Rosette with Phasing Holes Image courtesy OrnamentalRoseEngine.com" loading="lazy" src="../assets/images/wiki/Rosette.jpeg"/><figcaption><strong>Rosette with Phasing Holes</strong><br/><em>Image courtesy<br/><a href="http://ornamentalroseengine.com">OrnamentalRoseEngine.com</a></em></figcaption></figure>
+<figure class="frame left" style="width: 250px"><img alt="Rosette with Phasing Holes Image courtesy OrnamentalRoseEngine.com" loading="lazy" src="../assets/images/wiki/Rosette.jpeg"/><figcaption><strong>Rosette with Phasing Holes</strong><br/><em>Image courtesy<br/><a href="http://www.OrnamentalRoseEngine.com/">OrnamentalRoseEngine.com</a></em><br/><small>(http only - not secure)</small></figcaption></figure>
 
 This opens up a whole new set of artistic options for the ornamental turner, AND will give more abilities to stay out of your spouse's way when you retire!
 

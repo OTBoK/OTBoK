@@ -7,7 +7,7 @@ last_modified: 2026-12-07
 
 ## Overview
 
-<figure class="frame right" style="width: 350px"><a href="../assets/images/wiki/Rubber.jpg"><img alt="Rubbers Image courtesy OrnamentalRoseEngine.com" loading="lazy" src="../assets/images/wiki/Rubber.jpg"/></a><figcaption><strong>Rubbers</strong><br/><small><em>Image courtesy <a href="http://ornamentalroseengine.com">OrnamentalRoseEngine.com</a></em></small></figcaption></figure>
+<figure class="frame right" style="width: 350px"><a href="../assets/images/wiki/Rubber.jpg"><img alt="Rubbers Image courtesy OrnamentalRoseEngine.com" loading="lazy" src="../assets/images/wiki/Rubber.jpg"/></a><figcaption><strong>Rubbers</strong><br/><small><em>Image courtesy <a href="http://www.OrnamentalRoseEngine.com/">OrnamentalRoseEngine.com</a> (http only - not secure)</em></small></figcaption></figure>
 
 **Rubbers** (sometimes called *Touches*) are so called as they rub against the rosettes. The terms are interchangeable, but *Touch* is preferred by some.
 

@@ -232,7 +232,7 @@ One common feature in the designs shown to the right is the ability to adjust th
 
 </div>
 
-* Fred Connell & Roland Hege have also outlined directions for making one at [www.OrnamentalRoseEngine.com](https://www.OrnamentalRoseEngine.com).
+* Fred Connell & Roland Hege have also outlined directions for making one at [www.OrnamentalRoseEngine.com](http://www.OrnamentalRoseEngine.com/) (an older site that only opens with http, not https, so your browser may warn that it isn't secure).
 
 ### Some Things to Consider
 

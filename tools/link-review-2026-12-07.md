@@ -63,7 +63,7 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 - [x] https://ia804501.us.archive.org/34/items/sim_scientific-american-supplement_1913-07-05_76_1957/sim_scientific-american-supplement_1913-07-05_76_1957.pdf (ERR URLError: <urlopen error timed out>) - `Undulator` (now archive.org/download/... - the ia/dn storage-server addresses change - with #page=14, Rich)
 - [x] https://kentsupplies.com/beading-and-jewelry-tools/polishing-paste/oil-based-lapping-paste/13-pieces-set-of-20-gram-diamond-lapping-paste-polishing-compound-grits-0.25-to-40-microns.html (503) - `Sharpening` (link removed - Rich: the grades on offer change over time)
 - [x] https://latheengraver.miraheze.org/wiki/Main_Page (ERR URLError: <urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERS) - `LatheEngraver` (works - Rich)
-- [ ] https://www.OrnamentalRoseEngine.com (ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED) - `CuttingFrame`
+- [x] https://www.OrnamentalRoseEngine.com (ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED) - `CuttingFrame` (http only - all four links now http://www.OrnamentalRoseEngine.com/ with a not-secure warning, Rich)
 - [ ] https://www.liming.org/millindex/ (ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED) - `MakingARoseEngineLathe`
 - [ ] https://www.phcfirst.com/ (ERR URLError: <urlopen error timed out>) - `OTAndAuto`
 - [ ] https://www.phcfirst.com/words-in-motion/2016/9/7/a-brief-history-of-automation (ERR URLError: <urlopen error timed out>) - `OTAndAuto`
