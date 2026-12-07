@@ -2,7 +2,7 @@
 title: "Startup Activities"
 permalink: /StartupActivities/
 pmwiki: Main.StartupActivities
-last_modified: 2025-12-01
+last_modified: 2026-12-07
 ---
 
 ---
@@ -49,7 +49,7 @@ An overhead air filtration is also recommended; something like the PowerMatic PM
 
 1. <span class="c-blue"> Ensure Returns are set correctly.  </span> Typical setting is 15,000 for all axes.
 2. <span class="c-blue"> Ensure the axis information is correct for the X &amp; Z axes</span>
-   1. <span class="c-blue"> Distance/360 </span> ([Calculator](https://mdfre2.colvintools.com/MSMCSv3/MSMCS-Config-M3.html))
+   1. <span class="c-blue"> Distance/360 </span> ([Calculator](https://mdfre2.colvintools.com/ELFOSv3/Config-M3.html))
    2. <span class="c-blue"> Leadscrew Left or Right</span>
 3. <span class="c-blue"> Ensure the configurable axes are set correctly </span> (Motor 3 & Motor 4)
    1. <span class="c-blue"> If using a Rosette Phaser/Multiplier, then for M3</span>
@@ -58,7 +58,7 @@ An overhead air filtration is also recommended; something like the PowerMatic PM
    2. <span class="c-blue"> Set as appropriate for M3 and M4</span>
       1. <span class="c-blue"> Axial &amp; Gear Ratio, or</span>
       2. <span class="c-blue"> Linear</span>
-         1. <span class="c-blue"> Distance/360 </span> ([Calculator](https://mdfre2.colvintools.com/MSMCSv3/MSMCS-Config-M3.html))
+         1. <span class="c-blue"> Distance/360 </span> ([Calculator](https://mdfre2.colvintools.com/ELFOSv3/Config-M3.html))
          2. <span class="c-blue"> Leadscrew Left or Right</span>
 
 <span class="c-blue"> If using multiple axes (especially on Sync or MultiSync pages), for all axes but the Spindle:</span>
@@ -125,7 +125,7 @@ To center the headstock's movement (rocking) as shown in the green diagram, foll
 
 <span class="c-blue"> Ensure the amplitude adjuster</span>
 
-1. <span class="c-blue"> Has the amplitude % set correctly </span> ([calculator](https://mdfre2.colvintools.com/MSMCSv3/MDFRE-2.0-Activity-AACalc.html))
+1. <span class="c-blue"> Has the amplitude % set correctly </span> ([calculator](https://mdfre2.colvintools.com/ELFOSv3/Activity-AACalc.html))
 2. <span class="c-blue"> Has the arms vertically aligned</span>
 3. <span class="c-blue"> Is using the correct shape and style of rubber to follow the rosette</span>
 4. <span class="c-blue"> If using only one rosette, ensure the outside vertical arm is held in place, back away from the spindle.</span>
@@ -236,7 +236,7 @@ Based on the cutter you are using, the guidelines are below.
    4. <span class="c-blue"> Is held securely</span>
 2. <span class="c-blue"> Set the universal cutting frame’s rotation.</span>
    1. <span class="c-blue"> Usually, this is 0° from horizontal, but it could be different if desired</span>
-   2. <span class="c-blue"> If not horizontal, ensure the rotation is the correct direction </span> ([calculator for dynamic rosette phasing](https://mdfre2.colvintools.com/MSMCSv3/MDFRE-2.0-Activity-RPMCalc.html))
+   2. <span class="c-blue"> If not horizontal, ensure the rotation is the correct direction </span> ([calculator for dynamic rosette phasing](https://mdfre2.colvintools.com/ELFOSv3/Activity-RPMCalc.html))
 3. <span class="c-blue"> Align the cutter vertically </span> (unless desired to be otherwise)
 4. <span class="c-blue"> Ensure the cutting frame is held securely in the QCTP</span>
 
@@ -271,7 +271,7 @@ If your intent is to cut [graining](../Graining/) lines, then <90° may be desir
 ### Eccentric Cutting Frame
 
 1. <span class="c-blue"> Ensure the cutter has the correct cutting angle </span> (e.g., 60°, 90°, 120°, etc.)
-2. <span class="c-blue"> Ensure the ECF radius is correct </span> ([calculator for pearling](https://mdfre2.colvintools.com/MSMCSv3/MDFRE-2.0-Activity-Pearling.html))
+2. <span class="c-blue"> Ensure the ECF radius is correct </span> ([calculator for pearling](https://mdfre2.colvintools.com/ELFOSv3/Activity-Pearling.html))
 3. <span class="c-blue"> Ensure the ECF is balanced</span>
 4. <span class="c-blue"> If holding the ECF in a drilling spindle, see also notes above</span>
 

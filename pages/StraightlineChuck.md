@@ -2,7 +2,7 @@
 title: "Straightline Chuck"
 permalink: /StraightlineChuck/
 pmwiki: Main.StraightlineChuck
-last_modified: 2024-12-26
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -23,7 +23,7 @@ Current-day ones are commonly built with an [oblique chuck](../ObliqueChuck/) in
 
 * This [YouTube video](https://youtu.be/Ku7XRg5p3KU) from [Frédéric Verschoore](https://www.youtube.com/channel/UCZC4ES7JWuEosscUWmnMhGg) shows a straightline chuck in use. This is around 13:00 minutes into the video, so it is set to jump ahead to that.
 * These YouTube videos from from David Lindow show the straightline chuck on the Lindow-White rose engine lathe.
-  * [Part 1](https://https://youtu.be/qRc_jDJlDf8)
+  * [Part 1](https://youtu.be/qRc_jDJlDf8)
   * [Part 2](https://youtu.be/VEcXep5kjNY)
 
 ## Sources for buying one

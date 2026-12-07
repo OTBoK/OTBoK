@@ -2,7 +2,7 @@
 title: "Books for Ornamental Turners"
 permalink: /Books/
 pmwiki: Main.Books
-last_modified: 2024-02-23
+last_modified: 2026-12-07
 ---
 
 ---
@@ -102,12 +102,12 @@ Where possible, I've included links to electronic publications so you can get ac
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Plumier.png"/></figure></div>
 </td><td>
-<strong>eBooks</strong> (courtesy, <a href="https://arsmathematica.org/plumier/">ArsMathematica.org</a>) <br class="clearboth"/> <a href="https://OrnamentalTurners.com/wiki/Images/plumier-1701-l-art-de-tourner-google-lyon.pdf">1st Edition, 1701 (in French)</a> <br class="clearboth"/> <a href="https://OrnamentalTurners.com/wiki/Images/PLUMIER-1749.pdf">2d Edition, 1749 (in French)</a>
+<strong>eBooks</strong> (courtesy, <a href="https://arsmathematica.org/plumier/">ArsMathematica.org</a>) <br class="clearboth"/> <a href="https://ornamentalturners.com/wiki/images/plumier-1701-l-art-de-tourner-google-lyon.pdf">1st Edition, 1701 (in French)</a> <br class="clearboth"/> <a href="https://arsmathematica.org/plumier/PLUMIER-1749.pdf">2d Edition, 1749 (in French)</a>
 <h3> <strong>L'Art de Tourneur en Perfection</strong></h3>
 <p><strong>Plumier</strong>, Charles, 1701 &amp; 1749
 </p>
 <hr/>
-<strong>eBooks</strong> (courtesy, <a href="https://arsmathematica.org/plumier/">ArsMathematica.org</a>) <br class="clearboth"/> <a href="https://OrnamentalTurners.com/wiki/Images/Images/PLUMIER-1749-EnglishVersionByEnriqueWulff.pdf">2d Edition, (in English)</a>
+<strong>eBooks</strong> (courtesy, <a href="https://arsmathematica.org/plumier/">ArsMathematica.org</a>) <br class="clearboth"/> <a href="https://arsmathematica.org/plumier/PLUMIER-1749-EnglishVersionByEnriqueWulff.pdf">2d Edition, (in English)</a>
 <p><strong>Wulff</strong>, Enrique
 </p>
 <hr/>
@@ -116,7 +116,7 @@ Where possible, I've included links to electronic publications so you can get ac
 <p>This published article relates to the Plumier book:
 </p>
 <ul><li><strong>Patterns Inspired by Charles Plumier’s <u>Manuel du Tourneur</u> </strong> by David Lindow.  Interpretation of historical patterns.  <a href="https://ornamentalturners.org">Ornamental Turners International</a> Newsletter, Volume 29, Special Edition 2 - December, 2022, pg. 19
-</li></ul><p>David M. MacMillan and Rollande Krandall have great web site, <a href="https://www.circuitousroot.com/artifice/machine-shop/ornamental-turning/literature/early/index.htmlf">Circuitous Root</a> which outlines some of these; however, this book is one of the earliest known books on ornamental turning, and like Bergeron, it is still referenced by many.
+</li></ul><p>David M. MacMillan and Rollande Krandall have great web site, <a href="https://www.circuitousroot.com/artifice/machine-shop/ornamental-turning/literature/early/index.html">Circuitous Root</a> which outlines some of these; however, this book is one of the earliest known books on ornamental turning, and like Bergeron, it is still referenced by many.
 </p></td></tr><tr><td colspan="2">
 <hr/>
 <p>

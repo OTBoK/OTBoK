@@ -2,7 +2,7 @@
 title: "Nextion Human Machine Interface"
 permalink: /Nextion/
 pmwiki: Main.Nextion
-last_modified: 2024-02-06
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -19,5 +19,5 @@ An example of the screen developed for the MDF Rose Engine is below:
 
 #### Web Sites
 
-* [3D-printable Enclosure for 4.3" Nextion Display](https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_43)
-* [3D-printable Enclosure for 7" Nextion Display](https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_7i) - The 7" display is recommended
+* [3D-printable Enclosure for 4.3" Nextion Display](https://mdfre2.colvintools.com/3DPrint-ELFOS.html)
+* [3D-printable Enclosure for 7" Nextion Display](https://mdfre2.colvintools.com/3DPrint-ELFOS.html) - The 7" display is recommended

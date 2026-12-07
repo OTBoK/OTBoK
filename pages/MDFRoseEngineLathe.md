@@ -2,7 +2,7 @@
 title: "MDF Rose Engine Lathe"
 permalink: /MDFRoseEngineLathe/
 pmwiki: Main.MDFRoseEngineLathe
-last_modified: 2024-02-11
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -74,7 +74,7 @@ Automation of the spindle drive is also needed. The manuals for the known approa
   * [Volume 1, Part 1: General Instructions and Bill of Materials](https://mdfre2.colvintools.com/Documents/MDF%20RE%202.0%20-%20Instructions,%20Control%20System%20-%20Multiple%20Stepper%20Motors,%20pt%201.pdf)
   * [Volume 1, Part 2: MDF Case](https://mdfre2.colvintools.com/Documents/MDF%20RE%202.0%20-%20Instructions,%20Control%20System%20-%20Multiple%20Stepper%20Motors,%20pt%202.pdf)
   * [Volume 1, Part 3: Electronics](https://mdfre2.colvintools.com/Documents/MDF%20RE%202.0%20-%20Instructions,%20Control%20System%20-%20Multiple%20Stepper%20Motors,%20pt%203.pdf)
-  * [Volume 2: Instructions for Upgrading](https://mdfre2.colvintools.com/MSMCS-Upgrading.html)
+  * [Volume 2: Instructions for Upgrading](https://mdfre2.colvintools.com/MSMCSv2/MSMCS-Upgrading.html)
 
 Some additional information is available about this machine on the [Rose Engine Approaches](../ApproachesForImplementingTheRoseEngineLathesMovement/) page.
 
@@ -110,10 +110,10 @@ The [User Manual](https://mdfre2.colvintools.com/Documents/MDF%20RE%202.0%20-%20
 
 #### Web Sites
 
-* [3D-printable Enclosure for 4.3" Nextion Display](https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_43)
-* [3D-printable Enclosure for 7" Nextion Display](https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_7i) - The 7" display is recommended
+* [3D-printable Enclosure for 4.3" Nextion Display](https://mdfre2.colvintools.com/3DPrint-ELFOS.html)
+* [3D-printable Enclosure for 7" Nextion Display](https://mdfre2.colvintools.com/3DPrint-ELFOS.html) - The 7" display is recommended
 * [ELFOS Code](https://github.com/elfren/RoseEngine_SpindleAndAxis) on GitHub
-* [ELFOS V3 User Manual](https://mdfre2.colvintools.com/MSMCSv3/MSMCS.html)
+* [ELFOS V3 User Manual](https://mdfre2.colvintools.com/ELFOSv3/)
 * [MDF Rose Engine 2.0 Library](https://mdfre2.colvintools.com/)
 
 #### Presentations

@@ -2,7 +2,7 @@
 title: "Amplitude Adjuster"
 permalink: /AmplitudeAdjuster/
 pmwiki: Main.AmplitudeAdjuster
-last_modified: 2024-12-18
+last_modified: 2026-12-07
 ---
 
 ## Overview

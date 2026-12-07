@@ -2,7 +2,7 @@
 title: "ELFOS - a Control System for Multiple Stepper Motors"
 permalink: /ELFOS/
 pmwiki: Main.ELFOS
-last_modified: 2024-05-15
+last_modified: 2026-12-07
 ---
 
 ## Overview
@@ -75,7 +75,7 @@ ELFOS versions are outlined below.
 ## Usage Notes
 
 The
-[ELFOS V3 User Manual](https://mdfre2.colvintools.com/MSMCSv3/MSMCS.html)
+[ELFOS V3 User Manual](https://mdfre2.colvintools.com/ELFOSv3/)
 contains a number of calculators which make some operations easier. Examples of this include:
 
 * Dynamic rosette phasing with lobe multiplication
@@ -111,7 +111,7 @@ The system is comprised of these key components:
 </p>
 
 <table class="grid"><tr><td><strong>Microcontroller</strong></td><td><strong>Comments</strong></td><td><strong>Supports</strong></td><td><strong>Limitations</strong></td></tr>
-<tr><td><strong>Teensy 3.2</strong></td><td>This microcontroller is fundamentally the same as a 3.5</td><td>5 axes</td><td>This microcontroller does not have enough pins to support use of limit switches, a cutoff switch, nor an <a href="https://mdfre2.colvintools.com/MSMCSv3/MSMCS-Config-More-Auxillary-Pin.html">auxiliary pin</a>.  Also, it is no longer being made, so it is relatively hard to find.</td></tr>
+<tr><td><strong>Teensy 3.2</strong></td><td>This microcontroller is fundamentally the same as a 3.5</td><td>5 axes</td><td>This microcontroller does not have enough pins to support use of limit switches, a cutoff switch, nor an <a href="https://mdfre2.colvintools.com/ELFOSv3/Config-More-Auxillary-Pin.html">auxiliary pin</a>.  Also, it is no longer being made, so it is relatively hard to find.</td></tr>
 <tr><td><strong>Teensy 3.5</strong></td><td>This is the standard microcontroller which was used by most</td><td>5 axes</td><td>It is no longer being made, so it is hard to find.</td></tr>
 <tr><td><strong>Teensy 3.6</strong></td><td>This microcontroller is faster than the 3.5</td><td>5 axes</td><td>This microcontroller is more sensitive to voltage spikes than the 3.5.  Also, it is no longer being made, so it is hard to find.</td></tr>
 <tr><td><strong>Teensy 4.1</strong></td><td> </td><td> </td><td>This is not supported by the ELFOS software.  Some key libraries have not been ported to the new computing platform.</td></tr>
@@ -324,8 +324,8 @@ If you pursue making one of these, consider the 7" display options. The larger s
 
 #### Web Sites
 
-* [3D-printable Enclosure for 4.3" Nextion Display](https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_43)
-* [3D-printable Enclosure for 7" Nextion Display](https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_7i) - The 7" display is recommended
+* [3D-printable Enclosure for 4.3" Nextion Display](https://mdfre2.colvintools.com/3DPrint-ELFOS.html)
+* [3D-printable Enclosure for 7" Nextion Display](https://mdfre2.colvintools.com/3DPrint-ELFOS.html) - The 7" display is recommended
 * [ELFOS Code](https://github.com/elfren/RoseEngine_SpindleAndAxis) on GitHub
-* [ELFOS V3 User Manual](https://mdfre2.colvintools.com/MSMCSv3/MSMCS.html)
+* [ELFOS V3 User Manual](https://mdfre2.colvintools.com/ELFOSv3/)
 * [MDF Rose Engine Library](https://mdfre2.colvintools.com/)

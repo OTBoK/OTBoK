@@ -2,26 +2,30 @@
 
 Made 07 December 2026 from the built site at otbok.github.io/OTBoK/ (127 pages, 480 links to other sites). Inside the site every page, picture and PDF loads. Tick items off or delete them as they're settled; this file is in `tools/`, so it isn't published.
 
-## Your own sites - links to fix
+## Your own sites - links to fix (done 07 December 2026)
+
+MSMCSv3 pages -> `ELFOSv3/` (the pages call it the ELFOS V3 manual, and v3 was updated more recently than v4); MSMCS-Upgrading.html -> `MSMCSv2/MSMCS-Upgrading.html`; both Nextion enclosure links -> `3DPrint-ELFOS.html` on mdfre2.colvintools.com (the enclosure files left elfren's repo on 14 November 2026 and are in the library's `3Dprint/`).
 
 - `mdfre2.colvintools.com/MSMCSv3/...` is gone. The MDF-Rose-Engine-Lathe-2.0-Library repo has `MSMCSv2/` (live: MSMCS.html, MDFRE-2.0-Activity-AACalc.html, -Pearling.html, MSMCS-Upgrading.html) and the later `ELFOSv3/` and `ELFOSv4/` (Config-M3.html, Config-More-Auxillary-Pin.html, Activity-RPMCalc.html). Pick which version each link should point at.
 - `github.com/elfren/RoseEngine_SpindleAndAxis/.../Nextion/Enclosure_43` and `Enclosure_7i`: the repo's Nextion folder now holds `5i` and `7i`.
 
-  - [ ] https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_43 (404) - `ELFOS`, `MDFRoseEngineLathe`, `Nextion`
-  - [ ] https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_7i (404) - `ELFOS`, `MDFRoseEngineLathe`, `Nextion`
-  - [ ] https://mdfre2.colvintools.com/MSMCS-Upgrading.html (404) - `MDFRoseEngineLathe`
-  - [ ] https://mdfre2.colvintools.com/MSMCSv3/MDFRE-2.0-Activity-AACalc.html (404) - `StartupActivities`
-  - [ ] https://mdfre2.colvintools.com/MSMCSv3/MDFRE-2.0-Activity-Pearling.html (404) - `StartupActivities`
-  - [ ] https://mdfre2.colvintools.com/MSMCSv3/MDFRE-2.0-Activity-RPMCalc.html (404) - `StartupActivities`
-  - [ ] https://mdfre2.colvintools.com/MSMCSv3/MSMCS-Config-M3.html (404) - `StartupActivities`
-  - [ ] https://mdfre2.colvintools.com/MSMCSv3/MSMCS-Config-More-Auxillary-Pin.html (404) - `ELFOS`
-  - [ ] https://mdfre2.colvintools.com/MSMCSv3/MSMCS.html (404) - `ELFOS`, `MDFRoseEngineLathe`, `index`
+  - [x] https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_43 (404) - `ELFOS`, `MDFRoseEngineLathe`, `Nextion`
+  - [x] https://github.com/elfren/RoseEngine_SpindleAndAxis/tree/master/Nextion/Enclosure_7i (404) - `ELFOS`, `MDFRoseEngineLathe`, `Nextion`
+  - [x] https://mdfre2.colvintools.com/MSMCS-Upgrading.html (404) - `MDFRoseEngineLathe`
+  - [x] https://mdfre2.colvintools.com/MSMCSv3/MDFRE-2.0-Activity-AACalc.html (404) - `StartupActivities`
+  - [x] https://mdfre2.colvintools.com/MSMCSv3/MDFRE-2.0-Activity-Pearling.html (404) - `StartupActivities`
+  - [x] https://mdfre2.colvintools.com/MSMCSv3/MDFRE-2.0-Activity-RPMCalc.html (404) - `StartupActivities`
+  - [x] https://mdfre2.colvintools.com/MSMCSv3/MSMCS-Config-M3.html (404) - `StartupActivities`
+  - [x] https://mdfre2.colvintools.com/MSMCSv3/MSMCS-Config-More-Auxillary-Pin.html (404) - `ELFOS`
+  - [x] https://mdfre2.colvintools.com/MSMCSv3/MSMCS.html (404) - `ELFOS`, `MDFRoseEngineLathe`, `index`
 
-## Typing mistakes in links
+## Typing mistakes in links (done 07 December 2026)
 
-- [ ] https://OrnamentalTurners.com/wiki/Images/Images/PLUMIER-1749-EnglishVersionByEnriqueWulff.pdf - `Books`
-- [ ] https://https://youtu.be/qRc_jDJlDf8 - `StraightlineChuck`
-- [ ] https://www.circuitousroot.com/artifice/machine-shop/ornamental-turning/literature/early/index.htmlf - `Books`
+The two 1749 Plumier PDFs now link to ArsMathematica.org (the source the page already credits); the 1701 one to ornamentalturners.com/wiki/images/ (lower-case "images").
+
+- [x] https://OrnamentalTurners.com/wiki/Images/Images/PLUMIER-1749-EnglishVersionByEnriqueWulff.pdf - `Books`
+- [x] https://https://youtu.be/qRc_jDJlDf8 - `StraightlineChuck`
+- [x] https://www.circuitousroot.com/artifice/machine-shop/ornamental-turning/literature/early/index.htmlf - `Books`
 
 ## Gone (404, or the site no longer exists) - replace, point at the Internet Archive, or remove
 
@@ -33,8 +37,8 @@ Made 07 December 2026 from the built site at otbok.github.io/OTBoK/ (127 pages, 
 - [ ] http://www.otga.org.au (no such site) - `OTOrgs`
 - [ ] http://www.rogueturner.com/root/MDF_Rose_Engine.html (404) - `ApproachesForImplementingTheRoseEngineLathesMovement`, `MDFRoseEngineLathe`
 - [ ] http://www.rogueturner.com/root/Ornamental_Obsessions_files/CuttingFrames-Spring2008.pdf (404) - `CuttingFrame`
-- [ ] https://OrnamentalTurners.com/wiki/Images/PLUMIER-1749.pdf (404) - `Books`
-- [ ] https://OrnamentalTurners.com/wiki/Images/plumier-1701-l-art-de-tourner-google-lyon.pdf (404) - `Books`
+- [x] https://OrnamentalTurners.com/wiki/Images/PLUMIER-1749.pdf (404, now ArsMathematica.org) - `Books`
+- [x] https://OrnamentalTurners.com/wiki/Images/plumier-1701-l-art-de-tourner-google-lyon.pdf (404, fixed: lower-case images) - `Books`
 - [ ] https://accu-finish.com (404) - `Sharpening`
 - [ ] https://en.m.wikipedia.org/wiki/Indicator_distance_amplifying_instrument (404) - `DialIndicator`
 - [ ] https://lindowmachineworksdotcom.files.wordpress.com/2016/05/lindow-white-rose-engine-news-v3n1.pdf (404) - `ArtistsOrnamentallyTurningArt`
