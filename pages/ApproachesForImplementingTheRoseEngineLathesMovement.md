@@ -28,11 +28,7 @@ There are certainly exceptions to these, but these are good starting points for 
 
 ## Traditional Approach
 
-[![](../assets/images/wiki/Rotation.png)](../assets/images/wiki/Rotation.png)
-
-[![](../assets/images/wiki/Rocking.png)](../assets/images/wiki/Rocking.png)
-
-[![](../assets/images/wiki/Pumping.png)](../assets/images/wiki/Pumping.png)
+<div class="figure-stack right" style="width: 300px"><figure class="frame stacked"><a href="../assets/images/wiki/Rotation.png"><img alt="Rotation" loading="lazy" src="../assets/images/wiki/Rotation.png"/></a></figure><figure class="frame stacked"><a href="../assets/images/wiki/Rocking.png"><img alt="Rocking" loading="lazy" src="../assets/images/wiki/Rocking.png"/></a></figure><figure class="frame stacked"><a href="../assets/images/wiki/Pumping.png"><img alt="Pumping" loading="lazy" src="../assets/images/wiki/Pumping.png"/></a></figure></div>
 
 The traditional approach to a rose engine is where the object rotates as on a traditional lathe, whilst also moving:
 
@@ -49,7 +45,7 @@ To make these motions happen requires movement that would not happen easily on a
 
 **<u><a href="../Pumping/">Pumping</a></u>** is lateral movement of the upper shaft in the head stock whilst also rotating. This would be a problem if the shaft were held in bearings, so it is typically held in bushings, or the shaft may float on a layer of oil (e.g., journal bearings).
 
-Whilst all that object movement is happening, a cutter, held in a [cutting frame](../CuttingFrame/) (or [drill spindle](../DrillSpindle/)) is cutting into the object. The cutting frame stays fixed, held in the [quick change tool post](../QuickChangeToolPost/) on a [cross slide]].
+Whilst all that object movement is happening, a cutter, held in a [cutting frame](../CuttingFrame/) (or [drill spindle](../DrillSpindle/)) is cutting into the object. The cutting frame stays fixed, held in the [quick change tool post](../QuickChangeToolPost/) on a [cross slide](../CrossSlide/).
 
 <figure class="frame left" style="width: 300px"><a href="../assets/images/wiki/MDFRoseEngine.jpeg"><img alt="MDF Rose Engine Lathe" loading="lazy" src="../assets/images/wiki/MDFRoseEngine.jpeg"/></a><figcaption><strong>MDF Rose Engine Lathe</strong></figcaption></figure>
 
