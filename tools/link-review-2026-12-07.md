@@ -57,7 +57,7 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 
 - [x] http://ornamentalturners.com/forums/index.php (500) - `CableWeldingJig` (link removed at Rich's request)
 - [x] http://ornamentalturners.com/forums/index.php?forums/the-mdf-rose-engine.22/ (500) - `MDFRoseEngineLathe` (link removed at Rich's request)
-- [ ] http://www.bealltool.com/products/turning/colletchuck.php (308) - `ColletChuck`
+- [x] http://www.bealltool.com/products/turning/colletchuck.php (308) - `ColletChuck` (now https://www.leevalley.com/en-ca/tools/beall-tools - Rich)
 - [ ] http://www.the-sot.com/Matthews.php (ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED) - `Books`
 - [ ] https://escoulen.com/ (ERR URLError: <urlopen error [Errno 54] Connection reset by ) - `Rosette`
 - [ ] https://ia804501.us.archive.org/34/items/sim_scientific-american-supplement_1913-07-05_76_1957/sim_scientific-american-supplement_1913-07-05_76_1957.pdf (ERR URLError: <urlopen error timed out>) - `Undulator`

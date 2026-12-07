@@ -11,7 +11,7 @@ last_modified: 2026-12-07
 
 <figure class="frame right" style="width: 400px"><a href="../assets/images/wiki/Beall-ix-collets.jpg"><img alt="Internally Expanding Collets" loading="lazy" src="../assets/images/wiki/Beall-ix-collets.jpg"/></a><figcaption><strong>Internally Expanding Collets</strong></figcaption></figure>
 
-<small>Images courtesy of <a href="http://www.bealltool.com/products/turning/colletchuck.php">Beall Tool Company</a></small>
+<small>Images courtesy of <a href="https://www.leevalley.com/en-ca/tools/beall-tools">Beall Tool Company</a></small>
 
 A Collet Chuck is particularly useful when an object is transferred between lathes. For example, a part can be started on a "traditional" lathe, held in a collet, and then moved to the rose engine lathe which can also hold the object in a collet. The use of collets to hold objects minimizes the error (runout) with moving to a new lathe.
 
