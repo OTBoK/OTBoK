@@ -55,7 +55,7 @@ Fixed addresses: Bill Ooms (`https://billooms.com/resourceOT.html`), the three R
 
 ## Other errors - check by hand
 
-- [ ] http://ornamentalturners.com/forums/index.php (500) - `CableWeldingJig`
+- [x] http://ornamentalturners.com/forums/index.php (500) - `CableWeldingJig` (link removed at Rich's request)
 - [ ] http://ornamentalturners.com/forums/index.php?forums/the-mdf-rose-engine.22/ (500) - `MDFRoseEngineLathe`
 - [ ] http://www.bealltool.com/products/turning/colletchuck.php (308) - `ColletChuck`
 - [ ] http://www.the-sot.com/Matthews.php (ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED) - `Books`

@@ -9,7 +9,7 @@ last_modified: 2026-12-07
 
 <figure class="frame right" style="width: 200px"><a href="../assets/images/wiki/BeltWelder-2.jpg"><img alt="Cable Welding Jig" loading="lazy" src="../assets/images/wiki/BeltWelder-2.jpg"/></a><figcaption><strong>Cable Welding Jig</strong></figcaption></figure>
 
-A forum user (who goes by "Sherweld") posted directions on the [Ornamental Turners International forum](http://ornamentalturners.com/forums/index.php) for a jig that makes it much easier to weld the cable into a continuous loop. The picture to the right shows the ends being held in this jig, and are shown just before they were melted and joined. Melting the ends to join them is done using a soldering iron.
+A forum user (who goes by "Sherweld") posted directions on the Ornamental Turners International forum for a jig that makes it much easier to weld the cable into a continuous loop. The picture to the right shows the ends being held in this jig, and are shown just before they were melted and joined. Melting the ends to join them is done using a soldering iron.
 
 I made one of these jigs from a scrap piece of walnut and parts I bought at the local hardware store. The metal parts cost less than $10.
 
