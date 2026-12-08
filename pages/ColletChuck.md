@@ -17,8 +17,8 @@ A Collet Chuck is particularly useful when an object is transferred between lath
 
 For example, you can shape an object such as a shaving brush on your "traditional" lathe to the point where you can hold it in a collet. Finish the object there, including all the finish sanding.
 
-* A "traditional" lathe has a 11/4" - 8 thread on the drive, and you will need a collet chuck for that size threads.
-* The Beall I-X Collets are held in a 1/2" collet. The other end is selected based on the object you wish to hold.
+* A "traditional" lathe has a 1 &frac14;" - 8 thread on the drive, and you will need a collet chuck for that size threads.
+* The Beall I-X Collets are held in a &frac12;" collet. The other end is selected based on the object you wish to hold.
 
 Now the ornamental turning can be done on the rose engine lathe by moving the object to that lathe. If you are using an I-X collet, then keep the object on the I-X collet.
 
