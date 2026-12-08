@@ -11,9 +11,18 @@ last_modified: 2026-12-07
 
 The **crescent chuck** (or *dome chuck with two tangential movements*) is similar to a [dome chuck](../DomeChuck/) together with an [oblique chuck](../ObliqueChuck/). John Edwards describes it much better in his book, <cite>Holtzapffel Vol. VI</cite>.
 
-As shown in the crude drawing to the right, the object is held in a chuck which can be moved around and then fixed to a curved surface.  The whole chuck is held in a collet using the round shaft shown on the left.
+As shown in the crude drawing to the right, the fundamental idea is that:
+<ul>
+	<li>the object (the wooden part),</li>
+	<li>is held in a chuck (the brass-colored part),</li>
+	<li>and the chuck is affixed to a curved surface (the steel-colored part),</li>
+	<li>and the curved surface (the steel-colored part) can be rotated in the frame, and</li>
+	<li>the frame is held in a collet using the round shaft shown on the right.</li>
+</ul>
 
 One use for this chuck is to turn a design on a curved surface.
+
+There are variations of this where the curved surface can be 
 
 ## More Information
 
