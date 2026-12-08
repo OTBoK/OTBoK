@@ -25,4 +25,4 @@ One that can be particularly useful for one new to ornamental turning is the [pa
 
 ## Notes on making one
 
-If you opt to make a dome chuck, an eccentric chuck, or an oblique chuck, take a look at [Alisam Engineering](http://www.alisam.com). They make a number of parts that would make the production easier.
+If you opt to make a dome chuck, an [eccentric chuck](../EccentricChuck/), or an oblique chuck, take a look at [Alisam Engineering](http://www.alisam.com). They make a number of parts that would make the production easier.
