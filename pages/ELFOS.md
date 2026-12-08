@@ -107,14 +107,14 @@ The system is comprised of these key components:
 <figure class="frame left" style="width: 200px"><img alt="Teensy Microcontroller" loading="lazy" src="../assets/images/wiki/Teensy35.png"/><figcaption><strong>Teensy Microcontroller</strong></figcaption></figure>
 <p>Ed has also developed a <a href="https://en.wikipedia.org/wiki/Printed_circuit_board">printed circuit board</a> (PCB) for more easily connecting all the electronics needed for the Teensy.  This 5-axis PCB is used by the Teensy to connect to the Nextion display and the stepper motors via drivers.
 </p>
-<p>There are 3 Teensy microcontrollers supported by ELFOS at this time:
+<p>There are Teensy microcontrollers supported by ELFOS at this time:
 </p>
 
 <table class="grid"><tr><td><strong>Microcontroller</strong></td><td><strong>Comments</strong></td><td><strong>Supports</strong></td><td><strong>Limitations</strong></td></tr>
 <tr><td><strong>Teensy 3.2</strong></td><td>This microcontroller is fundamentally the same as a 3.5</td><td>5 axes</td><td>This microcontroller does not have enough pins to support use of limit switches, a cutoff switch, nor an <a href="https://mdfre2.colvintools.com/ELFOSv3/Config-More-Auxillary-Pin.html">auxiliary pin</a>.  Also, it is no longer being made, so it is relatively hard to find.</td></tr>
 <tr><td><strong>Teensy 3.5</strong></td><td>This is the standard microcontroller which was used by most</td><td>5 axes</td><td>It is no longer being made, so it is hard to find.</td></tr>
 <tr><td><strong>Teensy 3.6</strong></td><td>This microcontroller is faster than the 3.5</td><td>5 axes</td><td>This microcontroller is more sensitive to voltage spikes than the 3.5.  Also, it is no longer being made, so it is hard to find.</td></tr>
-<tr><td><strong>Teensy 4.1</strong></td><td> </td><td> </td><td>This is not supported by the ELFOS software.  Some key libraries have not been ported to the new computing platform.</td></tr>
+<tr><td><strong>Teensy 4.1</strong></td><td>Version 3.14 now supports this Teensy</td><td>5 axes</td><td></td></tr>
 </table>
 </td></tr><tr><td>
 
@@ -123,10 +123,14 @@ The system is comprised of these key components:
 </p></td></tr><tr><td colspan="3">
 <p> <span class="c-size" style="font-size: 173%"><strong>3</strong></span>
 </p><figure class="frame right" style="width: 150px"><img alt="DM542T Stepper Driver" loading="lazy" src="../assets/images/wiki/DM542T.png"/><figcaption><strong>DM542T Stepper Driver</strong></figcaption></figure>
-<p>Each stepper motor is connected to a stepper driver.  The one typically used is the StepperOnline DM542T, though there are other options.
+<p>Each stepper motor is connected to a stepper driver.  The one typically used is either:
+<ol>
+<li>StepperOnline DM542T which can accommodate a lot of options with only changes to DIP switch settings.</li>
+<li>Pololu DRV8825 is used by some and has the advantage that it mounts onto the PCB.  However, it does require more work to ensure it is correctly setup or the chip can be overloaded, necessitating replacement.
+</li>
+</ol>
 </p>
-<p>The Pololu DRV8825 is used by some and has the advantage that it mounts onto the PCB.  However, it does require more work to ensure it is correctly setup or the chip can be overloaded, necessitating replacement.
-</p>
+<p>The </p>
 <p>A separate driver is needed for the spindle and for each axis.
 </p></td></tr></table>
 
@@ -182,7 +186,7 @@ When using a Teensy 3.2, a microSD card reader is needed for loading the INI fil
 </p></td><td>
 <p>When using a Teensy 3.2, a microSD card reader is needed for loading the INI file.  This connects via the SPI connections. The Teensy 4.1 is not supported.
 </p></td></tr><tr><td rowspan="2">
-<p><strong><span class="c-size" style="font-size: 120%">3.0.8+</span></strong>
+<p><strong><span class="c-size" style="font-size: 120%">3.0.8</span></strong>
 </p></td><td>
 <p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span>
 </p></td><td>
@@ -193,7 +197,20 @@ When using a Teensy 3.2, a microSD card reader is needed for loading the INI fil
 <p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span>
 </p></td><td rowspan="2">
 <p>The Teensy 3.2 and Teensy 4.1 are not supported.
-</p></td></tr></table>
+</p></td>
+</tr><tr><td rowspan="2">
+<p><strong><span class="c-size" style="font-size: 120%">3.1.4+</span></strong>
+</p></td><td>
+<p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span>
+</p></td><td>
+<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
+</p></td><td>
+<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
+</p></td><td>
+<p><span class="c-red"> <span class="c-size" style="font-size: 120%">✔</span></span>
+</p></td><td rowspan="2">
+<p>The Teensy 3.2 is not supported.
+</tr></table>
 
 ### Displays Supported
 
