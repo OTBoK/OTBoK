@@ -99,7 +99,7 @@ These comments are from Paul N. Hasluck's <cite>The Wood Turner's Handybook</cit
 
 <div class="indent" markdown="1">
 
-To use this chuck, the ring is first pressed on to the jaws moderately tight, so that it holds them firmly. A recess is then turned in the end very slightly smaller than the diameter of the object to be chucked; the ring is then pushed towards the front end, thereby allowing the jaws to open. The work is put into the previously turned recess, and there securely fixed by pushing the ring back till the jaws clip it firmly.
+<i>To use this chuck, the ring is first pressed on to the jaws moderately tight, so that it holds them firmly. A recess is then turned in the end very slightly smaller than the diameter of the object to be chucked; the ring is then pushed towards the front end, thereby allowing the jaws to open. The work is put into the previously turned recess, and there securely fixed by pushing the ring back till the jaws clip it firmly.</i>
 
 </div>
 
