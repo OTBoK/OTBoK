@@ -16,6 +16,7 @@ This site is where we are cataloging our knowledge of ornamental turning, and ad
 * [Armbruster Mark II Rose Engine](ArmbrusterMarkIIRoseEngineLathe/)
 * [Artists Ornamentally Turning Art](ArtistsOrnamentallyTurningArt/)
 * [Automation](Automation/)
+  * [COrnLathe](ApproachesForImplementingTheRoseEngineLathesMovement/#ComputerAssisted)&trade; - Bill Ooms' Computerized Ornamental Lathe
   * [ELFOS](ELFOS/) - Control System for Multiple Stepper Motors
   * [LinuxCNC](LinuxCNC/)
   * [Pololu Tic](PololuTic/) to drive the spindle
