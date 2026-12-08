@@ -194,119 +194,93 @@ The documentation for building the system, along with the components required is
 
 ### Displays Supported
 
-<table class="grid"><tr><td rowspan="2">
-<p><span class="c-white"> <strong>ELFOS</strong><br/><strong>Ver</strong></span>
-</p></td><td rowspan="2">
-<p><span class="c-white"> <strong>Printed</strong><br/><strong>Circuit</strong><br/><strong>Board</strong></span>
-</p></td><td colspan="3">
-<p><span class="c-white"> <strong>Nextion Display Options</strong></span>
-</p></td><td rowspan="2">
-<p><span class="c-white"> <strong>Comments</strong></span>
-</p></td></tr><tr><td>
-<p><span class="c-white"> <strong>4.3”</strong><br/><strong>Enhanced</strong></span>
-</p></td><td>
-<p><span class="c-white"> <strong>5”</strong><br/><strong>Intelligent</strong></span>
-</p></td><td>
-<p><span class="c-white"> <strong>7”</strong><br/><strong>Intelligent</strong></span>
-</p></td></tr><tr><td rowspan="2">
-<p><strong><span class="c-size" style="font-size: 120%">2</span></strong>
-</p></td><td>
-<p>4-axis
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span>
-</p></td><td>
-<p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span>
-</p></td><td rowspan="2">
-<p>Version 2 has been deprecated.  Upgrading to version 3 is recommended.
-</p></td></tr><tr><td>
-<p>5-axis
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span>
-</p></td><td>
-<p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span>
-</p></td></tr><tr><td rowspan="2">
-<p><strong><span class="c-size" style="font-size: 120%">3.0.5</span></strong>
-</p></td><td>
-<p>4-axis
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p>not<br/>recommended
-</p></td><td>
-<p>not<br/>recommended
-</p></td><td rowspan="2">
-<p>When using any of the Nextion Intelligent displays, a 5-axis PCB is recommended.  That board has circuitry to handle the higher voltages used on these displays.  This can particularly be an issue if you are using a Teensy 3.6.
-</p></td></tr><tr><td>
-<p>5-axis
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td></tr><tr><td rowspan="2">
-<p><strong><span class="c-size" style="font-size: 120%">3.0.8+</span></strong>
-</p></td><td>
-<p>4-axis
-</p></td><td>
-<p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span>
-</p></td><td>
-<p>not<br/>recommended
-</p></td><td>
-<p>not<br/>recommended
-</p></td><td rowspan="2">
-<p>Use of the 5-axis PCB is highly recommended for the reasons mentioned above.
-</p></td></tr><tr><td>
-<p>5-axis
-</p></td><td>
-<p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td></tr></table>
+<table class="grid">
+	<tr>
+		<td rowspan="2"><p><span class="c-white"> <strong>ELFOS</strong><br/><strong>Ver</strong></span></p></td>
+		<td rowspan="2"><p><span class="c-white"> <strong>Printed</strong><br/><strong>Circuit</strong><br/><strong>Board</strong></span></p></td>
+		<td colspan="3"><p><span class="c-white"> <strong>Nextion Display Options</strong></span></p></td>
+		<td rowspan="2"><p><span class="c-white"> <strong>Comments</strong></span></p></td>
+	</tr>
+	<tr>
+		<td><p><span class="c-white"> <strong>4.3”</strong><br/><strong>Enhanced</strong></span></p></td>
+		<td><p><span class="c-white"> <strong>5”</strong><br/><strong>Intelligent</strong></span></p></td>
+		<td><p><span class="c-white"> <strong>7”</strong><br/><strong>Intelligent</strong></span></p></td>
+	</tr>
+	<tr>
+		<td rowspan="2"><p><strong><span class="c-size" style="font-size: 120%">2</span></strong></p></td>
+		<td><p>4-axis</p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span></p></td>
+		<td><p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span></p></td>
+		<td rowspan="2"><p>Version 2 has been deprecated.  Upgrading to version 3 is recommended.</p></td>
+	</tr>
+	<tr>
+		<td><p>5-axis</p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span></p></td>
+		<td><p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span></p></td>
+	</tr>
+	<tr>
+		<td rowspan="2"><p><strong><span class="c-size" style="font-size: 120%">3.0.5</span></strong></p></td>
+		<td><p>4-axis</p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p>not<br/>recommended</p></td>
+		<td><p>not<br/>recommended</p></td>
+		<td rowspan="2"><p>When using any of the Nextion Intelligent displays, a 5-axis PCB is recommended.  That board has circuitry to handle the higher voltages used on these displays.  This can particularly be an issue if you are using a Teensy 3.6.</p></td>
+	</tr>
+	<tr>
+		<td><p>5-axis</p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+	</tr>
+	<tr>
+		<td rowspan="2"><p><strong><span class="c-size" style="font-size: 120%">3.0.8+</span></strong></p></td>
+		<td><p>4-axis</p></td>
+		<td><p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span></p></td>
+		<td><p>not<br/>recommended</p></td>
+		<td><p>not<br/>recommended</p></td>
+		<td rowspan="2"><p>Use of the 5-axis PCB is highly recommended for the reasons mentioned above.</p></td>
+	</tr>
+	<tr>
+		<td><p>5-axis</p></td>
+		<td><p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+	</tr>
+</table>
 
 ### Stepper Motor Drivers Supported
 
-<table class="grid"><tr><td rowspan="2">
-<p><span class="c-white"> <strong>ELFOS</strong><br/><strong>Ver</strong></span>
-</p></td><td colspan="2">
-<p><span class="c-white"> <strong>Driver Options</strong></span>
-</p></td><td rowspan="2">
-<p><span class="c-white"> <strong>Comments</strong></span>
-</p></td></tr><tr><td>
-<p><span class="c-white"> <strong>StepperOnline</strong><br/><strong>DM542T</strong><sup><small>1</small></sup></span>
-</p></td><td>
-<p><span class="c-white"> <strong>Pololu</strong><br/><strong>DRV8825<sup><small>2</small></sup></strong></span>
-</p></td></tr><tr><td>
-<p><strong><span class="c-size" style="font-size: 120%">2</span></strong>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p>Version 2 has been deprecated.  Upgrading to version 3 is recommended.
-</p></td></tr><tr><td>
-<p><strong><span class="c-size" style="font-size: 120%">3.0.5</span></strong>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p>Other drivers can also be used, but these have been extensively tested.
-</p></td></tr><tr><td rowspan="2">
-<p><strong><span class="c-size" style="font-size: 120%">3.0.8+</span></strong>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td rowspan="2">
-<p>Other drivers can also be used, but these have been extensively tested.
-</p></td></tr></table>
+<table class="grid">
+	<tr>
+		<td rowspan="2"><p><span class="c-white"> <strong>ELFOS</strong><br/><strong>Ver</strong></span></p></td>
+		<td colspan="2"><p><span class="c-white"> <strong>Driver Options</strong></span></p></td>
+		<td rowspan="2"><p><span class="c-white"> <strong>Comments</strong></span></p></td>
+	</tr>
+	<tr>
+		<td><p><span class="c-white"> <strong>StepperOnline</strong><br/><strong>DM542T</strong><sup><small>1</small></sup></span></p></td>
+		<td><p><span class="c-white"> <strong>Pololu</strong><br/><strong>DRV8825<sup><small>2</small></sup></strong></span></p></td>
+	</tr>
+	<tr>
+		<td><p><strong><span class="c-size" style="font-size: 120%">2</span></strong></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p>Version 2 has been deprecated.  Upgrading to version 3 is recommended.</p></td>
+	</tr>
+	<tr>
+		<td><p><strong><span class="c-size" style="font-size: 120%">3.0.5</span></strong></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p>Other drivers can also be used, but these have been extensively tested.</p></td>
+	</tr>
+	<tr>
+		<td rowspan="2"><p><strong><span class="c-size" style="font-size: 120%">3.0.8+</span></strong></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td rowspan="2"><p>Other drivers can also be used, but these have been extensively tested.</p></td>
+	</tr>
+</table>
 
 **<u>Notes</u>:**
 
