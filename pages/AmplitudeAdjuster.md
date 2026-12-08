@@ -21,13 +21,13 @@ So, the amplitude adjuster extends the capabilities for a given rosette. For exa
 ---
 ### Enhancements to the Standard Amplitude Adjuster
 
-<figure class="frame right" style="width: 200px"><a href="../assets/images/wiki/AA_Dynamic.png"><img alt="Dynamic Amplitude Adjuster on an MDF Rose Engine 2.0" loading="lazy" src="../assets/images/wiki/AA_Dynamic.png"/></a><figcaption><strong>Dynamic Amplitude Adjuster</strong><br class="clearboth"/><strong>on an MDF Rose Engine 2.0</strong></figcaption></figure>
+<figure class="frame right" style="width: 200px"><a href="../assets/images/wiki/AA_Dynamic.png"><img alt="Dynamic Amplitude Adjuster on an MDF Rose Engine 2.0" loading="lazy" src="../assets/images/wiki/AA_Dynamic.png"/></a><figcaption><strong>Dynamic Amplitude Adjuster on an</strong><br class="clearboth"/><strong>MDF Rose Engine 2.0</strong></figcaption></figure>
 
 One enhancement implemented on the MDF Rose Engine 2.0 is a **dynamic amplitude adjuster**. This allows the amount of amplitude adjustment to be dynamically changed as the piece is being cut.
 
-This is used with some other device such as a curvilinear slide.
+This is used in conjunction with some other device such as a curvilinear slide.
 
-There are two use cases, and they apply to the turning of tapered pieces.
+There are at least two use cases, and they apply to the turning of tapered pieces (items which have a different diameter on one end from the other end).
 
 1. The artist desires that the rosette's design stay consistent across the length of the taper. An example of this is to use the puffy-4 rosette to make a square piece, and keep the sides square despite the changing diameter.
 
@@ -45,31 +45,31 @@ The amplitude adjuster which Al Collins implemented on his MADE lathe, is a hori
 
 ## Usage Notes
 
-There are two types of amplitude adjusters : horizontal and vertical. The horizontal one is simpler, but cannot be easily implemented on an MDF Rose Engine due to space constraints, among other reasons. The concepts below apply to that one.
+There are two types of amplitude adjusters : horizontal and vertical. The horizontal one is simpler, but cannot be easily implemented on an MDF Rose Engine due to space constraints, among other reasons. The concepts below apply to the vertical amplitude adjuster.
 
 <figure class="frame right" style="width: 425px"><a href="../assets/images/wiki/AAValues.png"><img alt="Vertical Amplitude Adjustment" loading="lazy" src="../assets/images/wiki/AAValues.png"/></a><figcaption><strong>Vertical Amplitude Adjustment</strong></figcaption></figure>
 
-The chart to the right shows the effects Tom Johanson measured on his vertical amplitude adjuster.
+The chart to the right shows the effects Tom Johanson measured on his vertical amplitude adjuster.  The axes for this chart are explained below.
 
-* Y axis - the vertical distance (in inches) that the amplitude adjuster Rubber (the green part above) is positioned from the spindle axis. In this case, a movement above the spindle axis is a positive number; below is a negative number.
+* Y axis - the vertical distance (in inches) that the amplitude adjuster rubber (the red part shown in the picture above) is positioned from the spindle's axis of rotation. In this case, a movement above the spindle axis is a positive number; below is a negative number.
   * Positive (+) numbers are distances above the spindle axis, away from the headstock pivot point.
   * Zero is positioning the amplitude adjuster Rubber at the spindle axis. At this point, there is no amplitude adjustment (e.g., 100%).
   * Negative (-) numbers are distances below the spindle axis, towards the headstock pivot point.
-* X axis - the effective amplitude (as a % of the rosette's amplitude)
+* X axis - the effective amplitude achieved (as a % of the rosette's amplitude)
 
 Tom's amplitude adjuster is based on a slightly different design than the one I built, but the curve is the same. You can notice that the amplitude adjustment is not a straight line; rather, it is curved.
 
-Ray Simmons noted that a [rubber](../Rubber/) with a large radius effectively works as an amplitude adjuster by smoothing out the ups and down of the lobes.
+Aside:  Ray Simmons noted that a [rubber](../Rubber/) with a large radius effectively works as an amplitude adjuster by smoothing out the ups and down of the lobes.
 
 ## How it works
 
-An amplitude adjuster is a lever. By adjusting the pivot point (fulcrum), the effect of the rosette is amplified (usually in a negative way).
+An amplitude adjuster is a lever. By adjusting the pivot point (fulcrum), the effect of the rosette is amplified (usually to reduce the amplification).
 
 ### Vertical Amplitude Adjusters with Vertical AA Rubber Movement
 
 <figure class="frame right" style="width: 350px"><a href="../assets/images/wiki/AACalc.png"><img alt="" loading="lazy" src="../assets/images/wiki/AACalc.png"/></a></figure>
 
-The calculation for how the length of each of these segments of the lever's arms changes the movement is:
+The calculation for how the length of each of these segments of the lever's arms changes the amplification is:
 
 <dl class="symbols">
   <dt>HLAL</dt><dd>Headstock Lever Arm Length</dd>
@@ -104,7 +104,7 @@ or
 </math>
 </div>
 
-Based on those equations, the **AA Lever Arm** must not be at the axis of the headstock's rotation (i.e., the AA Lever Arm Length ≠ Headstock Lever Arm Length).
+Based on those equations, the **AA Lever Arm** must not be attached to the headstock at the axis of the headstock's rotation (i.e., the AA Lever Arm Length ≠ Headstock Lever Arm Length).
 
 ### Vertical Amplitude Adjusters with Horizontal AA Rubber Movement
 
@@ -119,12 +119,12 @@ Jean-Claude Charpignon developed this type of AA for his fixed tool machine.
 Some lessons learnt include:
 
 1. The pivot point for the amplitude adjuster's lever arm must not be the axis of rotation for the headstock (i.e., Headstock Lever Arm Length must be different from the AA Lever Arm Length).
-2. The rosette rubber shapes are easy to model in Fusion 360 and 3D print.
+2. The rosette rubber shapes are easy to model in a 3D CAD program (e.g., Fusion 360), and then 3D print.
 3. A 3D-printed rosette rubber works well.
 
 #### Dynamic Amplitude Adjusters
 
-1. When implementing a dynamic amplitude adjuster, add one or more limit switches. The AA is implemented on the side of the machine away from the operator, so limit switches can help ensure the movement of the rubber does not crash against the limits of movement.
+1. When implementing a dynamic amplitude adjuster, add one or more limit switches. The AA is usually implemented on the side of the machine away from the operator, so limit switches can help ensure the movement of the rubber does not crash against the limits of movement.
 
 ---
 
