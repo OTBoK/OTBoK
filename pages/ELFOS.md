@@ -185,7 +185,7 @@ When using a Teensy 3.2, a microSD card reader is needed for loading the INI fil
 <p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span>
 </p></td><td>
 <p>When using a Teensy 3.2, a microSD card reader is needed for loading the INI file.  This connects via the SPI connections. The Teensy 4.1 is not supported.
-</p></td></tr><tr><td rowspan="2">
+</p></td></tr><tr><td rowspan="1">
 <p><strong><span class="c-size" style="font-size: 120%">3.0.8</span></strong>
 </p></td><td>
 <p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span>
@@ -198,7 +198,7 @@ When using a Teensy 3.2, a microSD card reader is needed for loading the INI fil
 </p></td><td rowspan="2">
 <p>The Teensy 3.2 and Teensy 4.1 are not supported.
 </p></td>
-</tr><tr><td rowspan="2">
+</tr><tr><td rowspan="1">
 <p><strong><span class="c-size" style="font-size: 120%">3.1.4+</span></strong>
 </p></td><td>
 <p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span>
