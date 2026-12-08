@@ -130,7 +130,6 @@ The system is comprised of these key components:
 </li>
 </ol>
 </p>
-<p>The </p>
 <p>A separate driver is needed for the spindle and for each axis.
 </p></td></tr></table>
 
