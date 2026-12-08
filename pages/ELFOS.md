@@ -188,7 +188,7 @@ The documentation for building the system, along with the components required is
 		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
 		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
 		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
-		<td><p>The Teensy 3.2 is not supported.</td>
+		<td><p>The Teensy 3.2 is not supported.</p></td>
 	</tr>
 </table>
 
