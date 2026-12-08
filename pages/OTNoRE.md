@@ -22,7 +22,7 @@ last_modified: 2024-02-05
 </li><li><a href="../RoseChuck/">Rose Chuck</a>
 </li></ul></td></tr></table>
 
-## Beall Pen Wizard
+## Beall Pen Wizard {#Beall}
 
 <figure class="frame right" style="width: 400px"><a href="../assets/images/wiki/BeallPenWizard.png"><img alt="Beall Pen Wizard" loading="lazy" src="../assets/images/wiki/BeallPenWizard.png"/></a><figcaption><strong>Beall Pen Wizard</strong></figcaption></figure>
 
@@ -42,7 +42,7 @@ This machine combines an [Indexing Wheel](../IndexingWheel/), with a [Reciprocra
 
 Alas, Mr. Beall has retired and closed up shop. I understand that Lee Valley has taken over his product lines, so the Pen Wizard may be available from Lee Valley.
 
-## Flute Master's Spiral Master
+## Flute Master's Spiral Master {#FluteMaster}
 
 <figure class="frame right" style="width: 400px"><a href="../assets/images/wiki/SpiralMaster.jpg"><img alt="Spiral Master" loading="lazy" src="../assets/images/wiki/SpiralMaster.jpg"/></a><figcaption><strong>Spiral Master</strong></figcaption></figure>
 
@@ -60,7 +60,7 @@ This jig combines an [Indexing Wheel](../IndexingWheel/), with a [Spiral Apparat
 
 * This YouTube video, [Spiral Master II](https://youtu.be/f92K4zpoDk4), shows it in action.
 
-## JaHo Ornamental Turning Device
+## JaHo Ornamental Turning Device {#JaHo}
 
 <figure class="frame right" style="width: 400px"><a href="../assets/images/wiki/JaHoOrnamentalTurningDevice.jpg"><img alt="JaHo Ornamental Turning Device" loading="lazy" src="../assets/images/wiki/JaHoOrnamentalTurningDevice.jpg"/></a><figcaption><strong>JaHo Ornamental Turning Device</strong></figcaption></figure>
 
@@ -70,7 +70,7 @@ I've not used this device.
 
 * This YouTube video, [JaHo: ornamental turning device for woodturners](https://youtu.be/3AHOfuIBP8I), shows how to use the JaHo Ornamental Turning Device.
 
-## NOVA Ornamental Turner
+## NOVA Ornamental Turner {#Nova}
 
 <figure class="frame right" style="width: 400px"><a href="../assets/images/wiki/NOVAOrnamentalTurner.jpg"><img alt="NOVA Ornamental Turner" loading="lazy" src="../assets/images/wiki/NOVAOrnamentalTurner.jpg"/></a><figcaption><strong>NOVA Ornamental Turner</strong></figcaption></figure>
 
@@ -81,7 +81,7 @@ I've not used this device.
 * This YouTube video, [NOVA OT unit -- End cutting action](https://youtu.be/e8mrP4KJIi0), shows it in action, cutting on the end of an object.
 * This YouTube video, [NOVA OT unit -- Side cutting action](https://youtu.be/iiaCnPI3s9M), shows it in action, cutting on the side of an object.
 
-## Sorby RS3000 Ornamental Turning Device
+## Sorby RS3000 Ornamental Turning Device {#SorbyRS3000}
 
 <figure class="frame right" style="width: 400px"><a href="../assets/images/wiki/Sorby-RS3000.png"><img alt="Patent No. 5,435,215, Figure 4" loading="lazy" src="../assets/images/wiki/Sorby-RS3000.png"/></a><figcaption><strong>Patent No. 5,435,215, Figure 4</strong></figcaption></figure>
 

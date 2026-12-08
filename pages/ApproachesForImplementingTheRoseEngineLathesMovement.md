@@ -26,7 +26,7 @@ There are a number of approaches that could be taken to achieve ornamental turni
 
 There are certainly exceptions to these, but these are good starting points for discussion.
 
-## Traditional Approach
+## Traditional Approach {#Traditional}
 
 <div class="figure-stack right" style="width: 300px"><figure class="frame stacked"><a href="../assets/images/wiki/Rotation.png"><img alt="Rotation" loading="lazy" src="../assets/images/wiki/Rotation.png"/></a></figure><figure class="frame stacked"><a href="../assets/images/wiki/Rocking.png"><img alt="Rocking" loading="lazy" src="../assets/images/wiki/Rocking.png"/></a></figure><figure class="frame stacked"><a href="../assets/images/wiki/Pumping.png"><img alt="Pumping" loading="lazy" src="../assets/images/wiki/Pumping.png"/></a></figure></div>
 
@@ -67,7 +67,7 @@ The [MDF Rose Engine](https://rogueturner.com/mdf-rose-engine.html) was designed
 </li><li>Error introduction can be minimized by holding the chuck in the lathe via a Morse taper adapter (held in held into place with a draw bar) or a <a href="../ColletChuck/">collet chuck</a>.
 </li></ul></li></ol></td></tr></table>
 
-## Richard Coers' Approach
+## Richard Coers' Approach {#Coers}
 
 <div class="figure-row"><figure class="frame" style="width: 340px"><a href="../assets/images/wiki/CoersLathe1.jpg"><img alt="Richard Coers' Rose Engine Lathe" loading="lazy" src="../assets/images/wiki/CoersLathe1.jpg"/></a></figure><figure class="frame" style="width: 340px"><a href="../assets/images/wiki/CoersLathe2.jpg"><img alt="Richard Coers' Rose Engine Lathe" loading="lazy" src="../assets/images/wiki/CoersLathe2.jpg"/></a></figure></div>
 
@@ -104,7 +104,7 @@ Videos of my first rose engine lathe in operation are below.
 
 <span class="c-red"> <strong><u>Update</u></strong> :  I have abandoned this approach, and built an MDF rose engine lathe.  There are a number of reasons, but suffice it to say, the user community for MDF lathes makes the change worthwhile.</span>
 
-## Rod Tallack's Approach
+## Rod Tallack's Approach {#Tallack}
 
 <figure class="frame right" style="width: 350px"><a href="../assets/images/wiki/RodTallack.jpg"><img alt="Rod Tallack" loading="lazy" src="../assets/images/wiki/RodTallack.jpg"/></a><figcaption>Rod Tallack</figcaption></figure>
 
@@ -125,7 +125,7 @@ Rod had a YouTube video showing his lathe in action; however I cannot find it an
 </li><li>There are limits to what can be made on this system.
 </li></ol></td></tr></table>
 
-## Paul Cler's Approach
+## Paul Cler's Approach {#PaulCler}
 
 <figure class="frame right" style="width: 600px"><a href="../assets/images/wiki/PaulClerLatheAnnoted.jpg"><img alt="Paul Cler Lathe" loading="lazy" src="../assets/images/wiki/PaulClerLatheAnnoted.jpg"/></a><figcaption><strong>Paul Cler Lathe</strong></figcaption></figure>
 
@@ -167,7 +167,7 @@ This [YouTube video](https://youtu.be/KyMAn3FiFIA?si=gVjofhGasYNeSD-Q) from Lign
 
 There is a good article where this approach was taken: "Elementary Geometric Turning" by Roger Malcomson and George Popplewell. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 146, Spring, 2022, pg. 5
 
-## Computer-Assisted Approach
+## Computer-Assisted Approach {#ComputerAssisted}
 
 <figure class="frame right" style="width: 500px"><a href="../assets/images/wiki/COrnLatheGOverall.jpg"><img alt="COrnLathe™" loading="lazy" src="../assets/images/wiki/COrnLatheGOverall.jpg"/></a><figcaption><strong>COrnLathe™</strong></figcaption></figure>
 
