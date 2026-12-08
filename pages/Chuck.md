@@ -21,7 +21,7 @@ Other chucks are outlined in this Encyclopedia.
 
 Historically, chucks would sometimes get used together. For example, a [dome chuck](../DomeChuck/) might be combined with an [oblique chuck](../ObliqueChuck/) to give the needed cutting profile. That is why is common now to see the simple chucks are often built into other chucks.
 
-One that can be a particularly useful for one new to ornamental turning is the Paper Chuck. It can be used to help visualize the design that will be cut into the wood. This is especially useful for understanding how the shape changes as the cutter is moved away from (or towards) the axis of rotation.
+One that can be a particularly useful for one new to ornamental turning is the [paper chuck](../PaperChuck/). It can be used to help visualize the design that will be cut into the wood. This is especially useful for understanding how the shape changes as the cutter is moved away from (or towards) the axis of rotation.
 
 ## Notes on making one
 
