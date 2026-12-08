@@ -19,8 +19,9 @@ An Amplitude Adjuster is used to reduce or increase the amplitude of the Rosette
 So, the amplitude adjuster extends the capabilities for a given rosette. For example, if you use an amplitude adjuster, then you will not have to buy a new 24-lobe rosette with a different amplitude for each operation, when you only want to adjust the amplitude.
 
 ---
+### Enhancements to the Standard Amplitude Adjuster
 
-<figure class="frame left" style="width: 200px"><a href="../assets/images/wiki/AA_Dynamic.png"><img alt="Dynamic Amplitude Adjuster on an MDF Rose Engine 2.0" loading="lazy" src="../assets/images/wiki/AA_Dynamic.png"/></a><figcaption><strong>Dynamic Amplitude Adjuster</strong><br class="clearboth"/><strong>on an MDF Rose Engine 2.0</strong></figcaption></figure>
+<figure class="frame right" style="width: 200px"><a href="../assets/images/wiki/AA_Dynamic.png"><img alt="Dynamic Amplitude Adjuster on an MDF Rose Engine 2.0" loading="lazy" src="../assets/images/wiki/AA_Dynamic.png"/></a><figcaption><strong>Dynamic Amplitude Adjuster</strong><br class="clearboth"/><strong>on an MDF Rose Engine 2.0</strong></figcaption></figure>
 
 One enhancement implemented on the MDF Rose Engine 2.0 is a **dynamic amplitude adjuster**. This allows the amount of amplitude adjustment to be dynamically changed as the piece is being cut.
 
