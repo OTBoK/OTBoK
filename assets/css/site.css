@@ -210,7 +210,12 @@ a { color: var(--link); }
   clear: both;
 }
 .page-body h3 { font-size: 1.35rem; color: var(--heading); margin-top: 1.4em; }
-.page-body h4 { font-size: 1.15rem; color: var(--heading); }
+.page-body h4 {                             /* bold, so it stands out from the text */
+  font-size: 1.15rem;
+  color: var(--heading);
+  font-weight: bold;
+  -webkit-text-stroke: 0.03em currentColor;
+}
 .page-body h2:first-child { border-top: 0; padding-top: 0; margin-top: 0; }
 
 .page-body img { max-width: 100%; height: auto; }
