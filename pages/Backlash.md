@@ -21,7 +21,7 @@ There are these approaches which work well.
 </li><li>Move the cutter past the point where you want to start the next pass
 </li><li>Move the cutter along the X axis into the position where the cutting can happen.  This will absorb backlash in the X axis of movement.
 </li><li>Move the cutter along the Z axis into the position where the cutting will begin.  This will absorb backlash in the Z axis of movement.
-</li></ol><p>If your machine has a great amount of backlash, movement on steps 1 and 2 may need to be greater.
+</li></ol><p>If your machine has a great amount of backlash, movement on steps 2 and 4 may need to be greater.
 </p></td><td>
 <div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 100; text-align: center;"> <img alt="" src="../assets/images/wiki/Backlash02.png"/></div>
 </td></tr><tr><td>
@@ -32,7 +32,7 @@ There are these approaches which work well.
 </li><li>Move the cutter past the point where you want to start the next pass
 </li><li>Move the cutter along the Z axis into the position where the cutting will begin.  This will absorb backlash in the Z axis of movement.
 </li><li>Move the cutter along the X axis into the position where the cutting can happen.  This will absorb backlash in the X axis of movement.
-</li></ol><p>If your machine has a great amount of backlash, movement on steps 1 and 2 may need to be greater.
+</li></ol><p>If your machine has a great amount of backlash, movement on steps 2 and 3 may need to be greater.
 </p></td><td>
 <div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 100; text-align: center;"> <img alt="" src="../assets/images/wiki/Backlash01.png"/></div>
 </td></tr><tr><td>
@@ -44,7 +44,7 @@ There are these approaches which work well.
 </li><li>Move the cutter along the X axis into the position where the cutting will begin.  This will absorb backlash in the X axis of movement.
 </li></ol><p>Note:  The movement of the cutter in the waste block will  will absorb backlash in the Z axis of movement.
 </p>
-<p>If your machine has a great amount of backlash, movement on steps 1 and 2 may need to be greater.
+<p>If your machine has a great amount of backlash, movement on step 2 may need to be greater.
 </p></td><td>
 <div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 100; text-align: center;"> <img alt="" src="../assets/images/wiki/Backlash03.png"/></div>
 </td></tr></table>
@@ -55,7 +55,7 @@ There are these approaches which work well.
 
 Where a slide is driven by a [stepper motor](../StepperMotor/), the controller can make up for the backlash itself. This is called **backlash compensation**: each time the slide changes direction, the controller first turns the motor an extra amount - the backlash - before the move begins. The slack is taken up straight away, and the slide moves as if it were not there. [LinuxCNC](../LinuxCNC/), for example, has a backlash setting for each axis.
 
-This matters a great deal on a [rose engine](../RoseEngineLathe/) driven by motors. Rocking or pumping reverses the slide twice for every lobe, so a 12-lobe pattern reverses it 24 times each turn. Without compensation, each lobe is cut slightly flat on one side, and the waves come out uneven.
+This matters a great deal on a [rose engine](../RoseEngineLathe/) driven by motors. When using a software-defined rosette, rocking or pumping reverses the slide twice for every lobe, so a 12-lobe pattern reverses it 24 times each turn. Without compensation, each lobe is cut slightly flat on one side, and the waves come out uneven.
 
 <table class="layout"><tr><td>
 <div class="img imgonly"> <img alt="" src="../assets/images/wiki/HoltzA12_NoBacklash.jpeg" width="250px"/></div>
