@@ -146,71 +146,51 @@ The documentation for building the system, along with the components required is
 
 ### Microcontrollers Supported
 
-<table class="grid"><tr><td rowspan="2">
-<p><span class="c-white"> <strong>ELFOS</strong><br/><strong>Ver</strong></span>
-</p></td><td colspan="4">
-<p><span class="c-white"> <strong>Microcontroller</strong></span>
-</p></td><td rowspan="2">
-<p><span class="c-white"> <strong>Comments</strong></span>
-</p></td></tr><tr><td>
-<p><span class="c-white"> <strong>Teensy 3.2</strong></span>
-</p></td><td>
-<p><span class="c-white"> <strong>Teensy 3.5</strong></span>
-</p></td><td>
-<p><span class="c-white"> <strong>Teensy 3.6<sup><small>3</small></sup></strong></span>
-</p></td><td>
-<p><span class="c-white"> <strong>Teensy 4.1<sup><small>4</small></sup></strong></span>
-</p></td></tr><tr><td>
-<p><strong><span class="c-size" style="font-size: 120%">2</span></strong>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span>
-</p></td><td>
-<p>Version 2 has been deprecated.  Upgrading to version 3 is recommended.
-When using a Teensy 3.2, a microSD card reader is needed for loading the INI file.  This connects via the SPI connections.
-</p></td></tr><tr><td>
-<p><strong><span class="c-size" style="font-size: 120%">3.0.5</span></strong>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span>
-</p></td><td>
-<p>When using a Teensy 3.2, a microSD card reader is needed for loading the INI file.  This connects via the SPI connections. The Teensy 4.1 is not supported.
-</p></td></tr><tr><td rowspan="1">
-<p><strong><span class="c-size" style="font-size: 120%">3.0.8</span></strong>
-</p></td><td>
-<p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span>
-</p></td><td rowspan="2">
-<p>The Teensy 3.2 and Teensy 4.1 are not supported.
-</p></td>
-</tr><tr><td rowspan="1">
-<p><strong><span class="c-size" style="font-size: 120%">3.1.4+</span></strong>
-</p></td><td>
-<p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span>
-</p></td><td>
-<p><span class="c-red"> <span class="c-size" style="font-size: 120%">✔</span></span>
-</p></td><td rowspan="2">
-<p>The Teensy 3.2 is not supported.
-</tr></table>
+<table class="grid">
+	<tr>
+		<td rowspan="2"><p><span class="c-white"> <strong>ELFOS</strong><br/><strong>Ver</strong></span></p></td>
+		<td colspan="4"><p><span class="c-white"> <strong>Microcontroller</strong></span></p></td>
+		<td rowspan="2"><p><span class="c-white"> <strong>Comments</strong></span></p></td>
+	</tr>
+	<tr>
+		<td><p><span class="c-white"> <strong>Teensy 3.2</strong></span></p></td>
+		<td><p><span class="c-white"> <strong>Teensy 3.5</strong></span></p></td>
+		<td><p><span class="c-white"> <strong>Teensy 3.6<sup><small>3</small></sup></strong></span></p></td>
+		<td><p><span class="c-white"> <strong>Teensy 4.1<sup><small>4</small></sup></strong></span></p></td>
+	</tr>
+	<tr>
+		<td><p><strong><span class="c-size" style="font-size: 120%">2</span></strong></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span></p></td>
+		<td><p>Version 2 has been deprecated.  Upgrading to version 3 is recommended.  When using a Teensy 3.2, a microSD card reader is needed for loading the INI file.  This connects via the SPI connections.</p></td>
+	</tr>
+	<tr>
+		<td><p><strong><span class="c-size" style="font-size: 120%">3.0.5</span></strong></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span></p></td>
+		<td><p>When using a Teensy 3.2, a microSD card reader is needed for loading the INI file.  This connects via the SPI connections. The Teensy 4.1 is not supported.</p></td>
+	</tr>
+	<tr>
+		<td><p><strong><span class="c-size" style="font-size: 120%">3.0.8</span></strong></p></td>
+		<td><p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span></p></td>
+		<td><p>The Teensy 3.2 and Teensy 4.1 are not supported.</p></td>
+	</tr>
+	<tr>
+		<td><p><strong><span class="c-size" style="font-size: 120%">3.1.4+</span></strong></p></td>
+		<td><p><span class="c-red"> <span class="c-size" style="font-size: 120%">⨯</span></span></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p><span class="c-green"> <span class="c-size" style="font-size: 144%">✔</span></span></p></td>
+		<td><p>The Teensy 3.2 is not supported.</td>
+	</tr>
+</table>
 
 ### Displays Supported
 
