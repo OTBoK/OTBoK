@@ -80,7 +80,7 @@ With barleycorn designs, it is very traditional that the circles should touch. S
 
 Bill Ooms put together a spreadsheet for making the calculations. This and more are available on [his web site](https://www.billooms.com/cornlathe/index.html).
 
-This web-based calculator is also available on the MDF Rose Engine 2.0 manual for ELFOS: [Turk's head calculator](https://mdfre2.colvintools.com/ELFOSv3/Activity-TurksHead.html).
+This web-based calculator is also available on the MDF Rose Engine 2.0 manual for ELFOS: [Turk's head calculator](https://elfos.colvintools.com/Activity-TurksHead.html).
 
 <table class="layout"><tr><td>
 <p><span class="c-size" style="font-size: 120%"><em>Figure 5</em></span><br class="clearboth"/>

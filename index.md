@@ -100,7 +100,7 @@ This site is where we are cataloging our knowledge of ornamental turning, and ad
   * Using an [ECF on Round Surfaces](ECFOnRoundSurfaces/)
 * Eccentric Steady Rest - *see [Eccentric Chuck](EccentricChuck/)*
 * [ELFOS](ELFOS/) - Control System for Multiple Stepper Motors
-  * [ELFOS v3 User Manual](https://mdfre2.colvintools.com/ELFOSv3/) (link to that web site)
+  * [ELFOS v3 User Manual](https://elfos.colvintools.com/) (link to that web site)
 * [Ellipse Chuck](EllipseChuck/)
 * Ellipse Cutting Frame - *see [Elliptical Cutting Frame](EllipticalCuttingFrame/)*
 * Elliptical Chuck - *see [Ellipse Chuck](EllipseChuck/)*

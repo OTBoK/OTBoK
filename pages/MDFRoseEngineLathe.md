@@ -113,7 +113,7 @@ The [User Manual](https://mdfre2.colvintools.com/Documents/MDF%20RE%202.0%20-%20
 * [3D-printable Enclosure for 4.3" Nextion Display](https://mdfre2.colvintools.com/3DPrint-ELFOS.html)
 * [3D-printable Enclosure for 7" Nextion Display](https://mdfre2.colvintools.com/3DPrint-ELFOS.html) - The 7" display is recommended
 * [ELFOS Code](https://github.com/elfren/RoseEngine_SpindleAndAxis) on GitHub
-* [ELFOS V3 User Manual](https://mdfre2.colvintools.com/ELFOSv3/)
+* [ELFOS V3 User Manual](https://elfos.colvintools.com/)
 * [MDF Rose Engine 2.0 Library](https://mdfre2.colvintools.com/)
 
 #### Presentations
