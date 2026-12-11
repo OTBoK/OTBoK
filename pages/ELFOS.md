@@ -2,7 +2,7 @@
 title: "ELFOS - a Control System for Multiple Stepper Motors"
 permalink: /ELFOS/
 pmwiki: Main.ELFOS
-last_modified: 2026-12-07
+last_modified: 2026-12-11
 ---
 
 ## Overview
@@ -107,14 +107,14 @@ The system is comprised of these key components:
 <figure class="frame left" style="width: 200px"><img alt="Teensy Microcontroller" loading="lazy" src="../assets/images/wiki/Teensy35.png"/><figcaption><strong>Teensy Microcontroller</strong></figcaption></figure>
 <p>Ed has also developed a <a href="https://en.wikipedia.org/wiki/Printed_circuit_board">printed circuit board</a> (PCB) for more easily connecting all the electronics needed for the Teensy.  This 5-axis PCB is used by the Teensy to connect to the Nextion display and the stepper motors via drivers.
 </p>
-<p>There are Teensy microcontrollers supported by ELFOS at this time:
+<p>These Teensy microcontrollers are supported by ELFOS:
 </p>
 
 <table class="grid"><tr><td><strong>Microcontroller</strong></td><td><strong>Comments</strong></td><td><strong>Supports</strong></td><td><strong>Limitations</strong></td></tr>
-<tr><td><strong>Teensy 3.2</strong></td><td>This microcontroller is fundamentally the same as a 3.5</td><td>5 axes</td><td>This microcontroller does not have enough pins to support use of limit switches, a cutoff switch, nor an <a href="https://elfos.colvintools.com/Config-More-Auxillary-Pin.html">auxiliary pin</a>.  Also, it is no longer being made, so it is relatively hard to find.</td></tr>
+<tr><td><strong>Teensy 3.2</strong></td><td>This microcontroller is fundamentally the same as a 3.5</td><td>5 axes</td><td>This microcontroller does not have enough pins to support use of limit switches, a cutoff switch, nor an <a href="https://elfos.colvintools.com/Config-More-Auxillary-Pin.html">auxiliary pin</a>.  It can only run ELFOS up to version 3.0.5.  Also, it is no longer being made, so it is relatively hard to find.</td></tr>
 <tr><td><strong>Teensy 3.5</strong></td><td>This is the standard microcontroller which was used by most</td><td>5 axes</td><td>It is no longer being made, so it is hard to find.</td></tr>
 <tr><td><strong>Teensy 3.6</strong></td><td>This microcontroller is faster than the 3.5</td><td>5 axes</td><td>This microcontroller is more sensitive to voltage spikes than the 3.5.  Also, it is no longer being made, so it is hard to find.</td></tr>
-<tr><td><strong>Teensy 4.1</strong></td><td>Version 3.14 now supports this Teensy</td><td>5 axes</td><td></td></tr>
+<tr><td><strong>Teensy 4.1</strong></td><td>Supported from ELFOS version 3.1.4</td><td>5 axes</td><td></td></tr>
 </table>
 </td></tr><tr><td>
 
@@ -148,7 +148,7 @@ The documentation for building the system, along with the components required is
 1. The [StepperOnline DM542T](https://www.omc-stepperonline.com/digital-stepper-driver-1-0-4-2a-20-50vdc-for-nema-17-23-24-stepper-motor-dm542t) requires less re-configuration as options or connections change. However, it also requires more space than the on-board Pololu DRV8825s.
 2. The [Pololu DRV8825](https://www.pololu.com/product/2133) mounts onto the printed circuit board (PCB). However, it does require more work to ensure it is correctly setup or the chip can be overloaded, necessitating replacement.
 3. The Teensy 3.6 is faster than the 3.5; however that extra speed is really not needed. Additionally, the pins on the Teensy 3.6 are more sensitive to over voltages than the Teensy 3.5. This voltage sensitivity can be more problematic when using a Nextion Intelligent display as these use higher voltages for communications than the Nextion Enhanced displays (5V vs 3.3V).
-4. The Teensy 4.1 is not supported at this time by the code library used with ELFOS.
+4. ELFOS version 3.1.4 (December 2026) runs on a Teensy 3.5, 3.6 or 4.1, and is the first version to support the Teensy 4.1. A Teensy 3.2 stays on version 3.0.5. The [Upgrading ELFOS](https://elfos.colvintools.com/Upgrading.html) page has the files for each.
 
 If you pursue making one of these, consider the 7" display options. The larger screen is much nicer to use than the 4.3" display, though it does take up more space.
 
