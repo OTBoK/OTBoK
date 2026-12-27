@@ -30,9 +30,3 @@ Because the work's axis is at a right angle to the spindle, the side-to-side mov
 ## Holding the work
 
 The chuck accepts 5C collets. Al's idea was that these could hold round spuds on boxes, expanding chucks, or any other jig or fixture one could come up with. (See also [Collet Chuck](../ColletChuck/).)
-
-## More Information
-
-#### Books and Papers
-
-* <cite>[Holtzapffel, Volume VI](../Books/)</cite>, 2013, by John Edwards. Part 3, Chapter 2 (starting on pg. 423) covers special dome chucks, which are useful background on holding work at an angle to the spindle.
