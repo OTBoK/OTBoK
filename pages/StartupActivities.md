@@ -2,7 +2,7 @@
 title: "Startup Activities"
 permalink: /StartupActivities/
 pmwiki: Main.StartupActivities
-last_modified: 2026-12-07
+last_modified: 2026-12-27
 ---
 
 ---
@@ -125,7 +125,7 @@ To center the headstock's movement (rocking) as shown in the green diagram, foll
 
 <span class="c-blue"> Ensure the amplitude adjuster</span>
 
-1. <span class="c-blue"> Has the amplitude % set correctly </span> ([calculator](https://elfos.colvintools.com/Activity-AACalc.html))
+1. <span class="c-blue"> Has the amplitude % set correctly </span> ([calculator](../AmplitudeAdjusterCalculator/))
 2. <span class="c-blue"> Has the arms vertically aligned</span>
 3. <span class="c-blue"> Is using the correct shape and style of rubber to follow the rosette</span>
 4. <span class="c-blue"> If using only one rosette, ensure the outside vertical arm is held in place, back away from the spindle.</span>

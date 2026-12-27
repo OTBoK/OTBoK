@@ -2,7 +2,7 @@
 title: "Amplitude Adjuster"
 permalink: /AmplitudeAdjuster/
 pmwiki: Main.AmplitudeAdjuster
-last_modified: 2026-12-07
+last_modified: 2026-12-27
 ---
 
 ## Overview
@@ -103,6 +103,8 @@ or
   </mrow>
 </math>
 </div>
+
+The [Amplitude Adjuster Calculator](../AmplitudeAdjusterCalculator/) does this for you, either way round.
 
 Based on those equations, the **AA Lever Arm** must not be attached to the headstock at the axis of the headstock's rotation (i.e., the AA Lever Arm Length ≠ Headstock Lever Arm Length).
 

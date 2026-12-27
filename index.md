@@ -13,6 +13,7 @@ This site is where we are cataloging our knowledge of ornamental turning, and ad
 
 * [Acorn Box with Screw Lid](AcornBoxWithScrewLid/)
 * [Amplitude Adjuster](AmplitudeAdjuster/)
+  * [Amplitude Adjuster Calculator](AmplitudeAdjusterCalculator/)
 * [Armbruster Mark II Rose Engine](ArmbrusterMarkIIRoseEngineLathe/)
 * [Artists Ornamentally Turning Art](ArtistsOrnamentallyTurningArt/)
 * [Automation](Automation/)
