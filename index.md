@@ -36,6 +36,7 @@ This site is where we are cataloging our knowledge of ornamental turning, and ad
 * Boules de Canton - *see [Nested Spheres](NestedSpheres/)*
 * [Boxes](Boxes/)
   * [Acorn Box with Screw Lid](AcornBoxWithScrewLid/)
+* [Bracelet Chuck](BraceletChuck/)
 * [Brocade Machine](BrocadeMachine/)
 
 ## C
@@ -47,6 +48,7 @@ This site is where we are cataloging our knowledge of ornamental turning, and ad
 * [Chuck](Chuck/)
   * [Barrel Chuck](BarrelChuck/)
   * [Bezel Chuck](BezelChuck/)
+  * [Bracelet Chuck](BraceletChuck/)
   * [Collet Chuck](ColletChuck/)
   * [Crescent Chuck](CrescentChuck/)
   * [Dome Chuck](DomeChuck/)
