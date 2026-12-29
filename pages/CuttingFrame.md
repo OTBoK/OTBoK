@@ -438,5 +438,5 @@ Ed French developed a UCF which can be 3D-printed. The files needed are on his [
 #### Presentations
 
 * Eddie Bell gave [this presentation](https://youtu.be/HPz9tA3WHOY) about variations on the Gorst du Plessis finials at the 2018 Ornamental Turners International Symposium. This is a nice presentation about the effect fly cutter shapes can have on the object shape.
-* Fred Armbruster gave a presentation to [The Society of Ornamental Turners](https://www.the-sot.org/) (The SOT) about ultra small diameter fluting cutters used as a cutting frame.
+* On 28 November 2026, Fred Armbruster gave a presentation to [The Society of Ornamental Turners](https://www.the-sot.org/) (The SOT) about ultra small diameter fluting cutters used as a cutting frame.
 * Richard Vanstrum gave a demonstration to the club about his cutting frames and shaped cutters. The recording for this video is in the [Ornamental Turners Int'l (OTI)](https://ornamentalturners.org/) member meeting videos, June 2023.
