@@ -13,7 +13,7 @@ The cutting frame is similar to a circular saw or a router in the way it works: 
 
 For use, it is usually held in a quick change tool post (QCTP), and the QCTP bolted to an cross slide (much like a metal lathe's tooling is held in the compound rest).
 
-There are many varieties of cutting frames, but the first 4 listed below are the most used today:
+There are many varieties of cutting frames, but the first 4 listed below, along with the eccentric cutting frame, are the most used today:
 
 * **horizontal cutting frame** (HCF) - where the cutting head spins horizontally along a vertical axis. This is the one which is shown in the upper picture on the right.
 * **vertical cutting frame** (VCF) - where the cutting head spins vertically along a horizontal axis.
