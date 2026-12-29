@@ -2,7 +2,7 @@
 title: "Cutting Frame"
 permalink: /CuttingFrame/
 pmwiki: Main.CuttingFrame
-last_modified: 2026-12-07
+last_modified: 2026-12-29
 ---
 
 ## Overview
@@ -110,29 +110,13 @@ If you make your own, you will need belting for it (that is the orange stuff in 
 
 ## Usage Notes
 
-<table class="layout"><tr><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 125px; text-align: center;"> <a href="../assets/images/wiki/CutterAlignment2a.png"><img alt="" src="../assets/images/wiki/CutterAlignment2a.png"/></a></div>
-</td><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 125px; text-align: center;"> <a href="../assets/images/wiki/CutterAlignment2b.png"><img alt="" src="../assets/images/wiki/CutterAlignment2b.png"/></a></div>
-</td></tr><tr><td colspan="2">
-<p><strong>Cutter Aligned too High</strong>
-</p></td></tr><tr><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 125px; text-align: center;"> <a href="../assets/images/wiki/CutterAlignment3a.png"><img alt="" src="../assets/images/wiki/CutterAlignment3a.png"/></a></div>
-</td><td>
-<div class="img" style="margin-left: auto; margin-right: auto; width: 125px; text-align: center;"> <a href="../assets/images/wiki/CutterAlignment3b.png"><img alt="" src="../assets/images/wiki/CutterAlignment3b.png"/></a> </div>
-</td></tr><tr><td colspan="2">
-<p><strong>Cutter Aligned too Low</strong>
-</p></td></tr><tr><td colspan="2">
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 250px; text-align: center;"> <a href="../assets/images/wiki/CutterAlignment4.png"><img alt="" src="../assets/images/wiki/CutterAlignment4.png"/></a></div>
-</td></tr><tr><td colspan="2">
-<p><strong>Cutter Aligned Properly</strong>
-</p></td></tr></table>
+<div class="figure-stack right" style="width: 270px"><figure class="frame stacked"><div style="display: flex; gap: 6px"><a href="../assets/images/wiki/CutterAlignment2a.png"><img alt="Cutter Aligned too High, cutting on the left-hand side" loading="lazy" src="../assets/images/wiki/CutterAlignment2a.png"/></a><a href="../assets/images/wiki/CutterAlignment2b.png"><img alt="Cutter Aligned too High, cutting on the right-hand side" loading="lazy" src="../assets/images/wiki/CutterAlignment2b.png"/></a></div><figcaption><strong>Cutter Aligned too High</strong></figcaption></figure><figure class="frame stacked"><div style="display: flex; gap: 6px"><a href="../assets/images/wiki/CutterAlignment3a.png"><img alt="Cutter Aligned too Low, cutting on the left-hand side" loading="lazy" src="../assets/images/wiki/CutterAlignment3a.png"/></a><a href="../assets/images/wiki/CutterAlignment3b.png"><img alt="Cutter Aligned too Low, cutting on the right-hand side" loading="lazy" src="../assets/images/wiki/CutterAlignment3b.png"/></a></div><figcaption><strong>Cutter Aligned too Low</strong></figcaption></figure><figure class="frame stacked"><a href="../assets/images/wiki/CutterAlignment4.png"><img alt="Cutter Aligned Properly" loading="lazy" src="../assets/images/wiki/CutterAlignment4.png"/></a><figcaption><strong>Cutter Aligned Properly</strong></figcaption></figure></div>
 
 The cutter needs to be aligned on the centerline of the spindle as shown in the picture to the right. This can be achieved by moving the cutting frame (or drill spindle) up or down in the quick-change tool post.
 
-You can test the cutter's alignment on the end of a piece and see how it matches up with the images of cuts to the left.
+You can test the cutter's alignment on the end of a piece and see how it matches up with the images of cuts to the right.
 
-* <cite>When the cutter is aligned too high</cite> in the quick-change tool post, it will create a pattern as shown in the first row of pictures to the left.
+* <cite>When the cutter is aligned too high</cite> in the quick-change tool post, it will create a pattern as shown in the first row of pictures to the right.
 * <cite>When the cutter is aligned too low</cite> in the quick-change tool post, it will create a pattern as shown in the second row of pictures.
 * <cite>When the cutter is aligned properly</cite>, it will create a pattern as shown in the third row.
 
