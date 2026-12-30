@@ -20,4 +20,4 @@ A lattice pattern is a pattern of overlapping rosette profiles in a rectangular 
 #### Presentations
 
 * [Plumier Fall Gathering 2022: Lattice Patterns on the Rose Engine](https://youtu.be/8LxWpoQvrjs?si=Ml6UHU1fft6IyWWe), by Frank Dorion and Christian Lindow. March, 2023. Frank and Christian present eccentric chuck lattice patterns done on the rose engine with instructions for both square and hex patterns.
-* [Lattice Patterns in Ornamental Turning](https://OrnamentalTurners.com/wiki/images/SOT%20-%20Lattice%20Patterns%20red.pdf), by Frank Dorion. September, 2023. This presentation was given by Frank to the Society of Ornamental Turners, and overviews the process quite well.
+* [Lattice Patterns in Ornamental Turning](../assets/files/Presentation-Lattice-Patterns-Dorion.pdf), by Frank Dorion. September, 2023. This presentation was given by Frank to the Society of Ornamental Turners, and overviews the process quite well.

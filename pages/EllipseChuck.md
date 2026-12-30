@@ -41,7 +41,7 @@ Dale Winburn developed an ellipse / oval chuck which can be 3D-printed. The file
 
 * <cite>[Ovalturning](http://www.volmer---ovaldrehen.de/Ovalturning2A.pdf)</cite> by Johannes Volmer. This 60-page document covers the topic in great depth.
 * <cite>The Rose Engine Lathe</cite>, by Norman Tweddle. This book has some great examples of this tool in use.
-* Paul Pryibil secured a patent, #94,130 on 24 August 1869 for an "Improvement in Machine for Turning Ovals". The patent can be [read here](https://OrnamentalTurners.com/wiki/images/PryibilOvalChuck.pdf).
+* Paul Pryibil secured a patent, #94,130 on 24 August 1869 for an "Improvement in Machine for Turning Ovals". The patent can be [read here](../assets/files/Patent-94130-PryibilOvalChuck.pdf).
 
 #### Web Sites
 

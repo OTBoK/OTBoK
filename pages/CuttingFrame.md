@@ -2,7 +2,7 @@
 title: "Cutting Frame"
 permalink: /CuttingFrame/
 pmwiki: Main.CuttingFrame
-last_modified: 2026-12-29
+last_modified: 2026-12-30
 ---
 
 ## Overview
@@ -235,7 +235,8 @@ Ed French developed a UCF which can be 3D-printed. The files needed are on his [
 ## Sources for buying one
 
 * Dr. Fred Armbruster - Instagram - [otbirch](https://www.instagram.com/otbirch/), or eMail [otdeity@gmail.com](mailto:otdeity@gmail.com)
-* [Lindow Rose Engine, LLC](https://lindowroseengine.com//)
+* [Lindow Rose Engine, LLC](https://lindowroseengine.com/)
+* [Mandala Rose Works](https://mandalaroseworks.com/) - The one Wade makes has the motor attached to it, so no overhead drive is needed.
 
 <a id="cutters"></a>
 

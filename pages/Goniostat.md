@@ -23,11 +23,11 @@ Lukin designed the Goniostat to the left, and published it in 1894.
 
 Drawings for the one designed by Mike Fallows are below.
 
-* [Page 1](https://OrnamentalTurners.com/wiki/images/Goneostat001.pdf)
-* [Page 2](https://OrnamentalTurners.com/wiki/images/Goneostat002.pdf)
-* [Page 3](https://OrnamentalTurners.com/wiki/images/Goneostat003.pdf)
-* [Page 4](https://OrnamentalTurners.com/wiki/images/Goneostat004.pdf)
-* [Page 5](https://OrnamentalTurners.com/wiki/images/Goneostat005.pdf)
+* [Page 1](../assets/files/Goniostat-Drawing-001.pdf)
+* [Page 2](../assets/files/Goniostat-Drawing-002.pdf)
+* [Page 3](../assets/files/Goniostat-Drawing-003.pdf)
+* [Page 4](../assets/files/Goniostat-Drawing-004.pdf)
+* [Page 5](../assets/files/Goniostat-Drawing-005.pdf)
 
 ## Sources for buying one
 

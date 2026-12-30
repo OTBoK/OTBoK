@@ -15,10 +15,10 @@ These instructions were created by David Lindow and updated by Brad Davis.
 
 #### Books and Papers
 
-* "[Acorn Box with Screw Lid](https://OrnamentalTurners.com/wiki/images/Acorn%20Box%20with%20Screw%20Lid%20-%20Seminar%20Version.pdf)" by David Lindow. Instructions for this project.
-* "[Acorn Box with Screw Lid - Extra Pages](https://OrnamentalTurners.com/wiki/images/Acorn%20Box%20with%20Screw%20Lid%20-%20Extra.pdf)" by (unknown). Extra pages for the instructions for this project.
+* "[Acorn Box with Screw Lid](../assets/files/Acorn-Box-with-Screw-Lid-Seminar-Version.pdf)" by David Lindow. Instructions for this project.
+* "[Acorn Box with Screw Lid - Extra Pages](../assets/files/Acorn-Box-with-Screw-Lid-Extra.pdf)" by (unknown). Extra pages for the instructions for this project.
 
 #### Presentations
 
-* [**Threaded Acorn Box 101**](https://OrnamentalTurners.com/wiki/images/Acorn%20Box%20with%20Screw%20Lid%20-%20AAW%20Presentation.pdf) by Brad Davis. Presentation for the AAW.
+* [**Threaded Acorn Box 101**](../assets/files/Acorn-Box-with-Screw-Lid-AAW-Presentation.pdf) by Brad Davis. Presentation for the AAW.
 * Brad Davis gave a demonstration to the club about his dome chuck in use making an acorn box. The recording for this video is in the [Ornamental Turners Int'l (OTI)](https://ornamentalturners.org/) member meeting videos, April 2023.

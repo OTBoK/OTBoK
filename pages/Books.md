@@ -104,7 +104,7 @@ Where possible, I've included links to electronic publications so you can get ac
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Plumier.png"/></figure></div>
 </td><td>
-<div class="ebook"><strong>eBooks</strong> (courtesy, <a href="https://arsmathematica.org/plumier/">ArsMathematica.org</a>)<br/><a href="https://ornamentalturners.com/wiki/images/plumier-1701-l-art-de-tourner-google-lyon.pdf">1st Edition, 1701 (in French)</a><br/><a href="https://arsmathematica.org/plumier/PLUMIER-1749.pdf">2d Edition, 1749 (in French)</a></div>
+<div class="ebook"><strong>eBooks</strong> (courtesy, <a href="https://arsmathematica.org/plumier/">ArsMathematica.org</a>)<br/><a href="../assets/files/Book-LArtDeTourner-1701-Plumier.pdf">1st Edition, 1701 (in French)</a><br/><a href="https://arsmathematica.org/plumier/PLUMIER-1749.pdf">2d Edition, 1749 (in French)</a></div>
 
 <h3> <strong>L'Art de Tourneur en Perfection</strong></h3>
 <p><strong>Plumier</strong>, Charles, 1701 &amp; 1749
@@ -327,7 +327,7 @@ I purchased a used (but very good quality) copy for $14.00.
 </p></td></tr><tr><td>
 <div class="img imgonly"><figure class="frame left" style="width: 200px"><img alt="" loading="lazy" src="../assets/images/wiki/Lethiecq.png"/></figure></div>
 </td><td>
-<div class="ebook"><strong>eBook</strong><br/><a href="https://OrnamentalTurners.com/wiki/images/Lethiecq%20-%20Tour%20de%20Force%20Wood%20Turning.pdf">Copy from web site</a></div>
+<div class="ebook"><strong>eBook</strong><br/><a href="../assets/files/Book-TourDeForceWoodTurning-Lethiecq.pdf">Copy from web site</a></div>
 
 <h3> <strong>Tour de Force Wood Turning</strong></h3>
 <p><strong>Lethiecq</strong>, Claude, 2013<br/>320 pages
@@ -336,7 +336,7 @@ I purchased a used (but very good quality) copy for $14.00.
 </p>
 <div class="indent"><em>Had I not read David Springett's book <cite>Woodturning Wizardry</cite> back in 1993, this book would never have been written. So it is only fair that it is my turn to dedicate this book to him.</em>
 <br/><br/><em>But even as I write this I am still not sure if I should be angry or grateful to him for having started this whole adventure.</em>
-</div><p>What is wonderful is that he documented his work and the techniques he used, and he made it freely available. I snagged <a href="https://OrnamentalTurners.com/wiki/images/Lethiecq%20-%20Tour%20de%20Force%20Wood%20Turning.pdf">a copy of the complete document</a> for this site just to be sure it is not lost.
+</div><p>What is wonderful is that he documented his work and the techniques he used, and he made it freely available. I snagged <a href="../assets/files/Book-TourDeForceWoodTurning-Lethiecq.pdf">a copy of the complete document</a> for this site just to be sure it is not lost.
 </p>
 <p>This <a href="https://youtu.be/Xw1rs-DKdAs">YouTube video</a> shows Claude talking about the Chinese nested spheres he makes. It was recorded at the 2010 AAW symposium.
 </p></td></tr><tr><td colspan="2">

@@ -35,4 +35,4 @@ John Calver sent an idea in to the *[Rose Engine News](https://lindowroseengine.
 
 #### Other
 
-* [Armbruster Mark II Crossing Plate Table](https://OrnamentalTurners.com/wiki/images/Armbruster-Crossing-Plate.jpg).
+* [Armbruster Mark II Crossing Plate Table](../assets/images/wiki/Armbruster-Crossing-Plate.jpg).

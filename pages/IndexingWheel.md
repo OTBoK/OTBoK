@@ -11,7 +11,7 @@ last_modified: 2026-12-07
 
 Indexing wheels (also known as an division plates or a indexing plates) get used for a number of operations on the rose engine. As with traditional lathes, indexing wheels are used for cuts which need to be at set angles around the circle : say, every 15°.
 
-A common use for indexing wheels in ornamental turning is for phasing. Phasing is changing the relationship between the rosette and the object being turned. For example, to make a [basket weave pattern](https://OrnamentalTurners.com/wiki/images/BasketWeave.jpg):
+A common use for indexing wheels in ornamental turning is for phasing. Phasing is changing the relationship between the rosette and the object being turned. For example, to make a [basket weave pattern](../assets/images/wiki/BasketWeave.jpg):
 
 1. the ornamental turner cuts a pattern on the object, one complete revolution.
 2. the ornamental turner then rotates the object some pre-determined direction and number of degrees (say, 15° clockwise)
@@ -25,7 +25,7 @@ Indexing wheels like the yellow one shown to the right can be made with 3D print
 
 #### Published Articles
 
-* "[Phasing Fundamentals](https://OrnamentalTurners.com/wiki/images/AW-23-3-Phasing-Fundamentals.pdf)" by Jon Magill describes phasing in better details. [American Association of Woodturners](https://woodturner.org//)' magazine, *American Woodturner*, Fall 2008, pg 62.
+* "[Phasing Fundamentals](../assets/files/Article-AW-23-3-Phasing-Fundamentals.pdf)" by Jon Magill describes phasing in better details. [American Association of Woodturners](https://woodturner.org//)' magazine, *American Woodturner*, Fall 2008, pg 62.
 
 #### Books
 

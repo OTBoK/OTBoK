@@ -47,11 +47,11 @@ For more information, see the article about [Guilloché](../Guilloche/).
 <figure class="frame right" style="width: 100px"><img alt="" loading="lazy" src="../assets/images/wiki/Logo---The-Santa-Fe-Symposium.png"/></figure>
 
 * The [Santa Fe Symposium](http://www.santafesymposium.org) is an annual conference for jewelry makers, and often has topics around ornamental turning and especially guilloché. These include a bit of history and are great reads. Some of note include:
-  * [Art, History and Processes of Guilloché Engraving](https://OrnamentalTurners.com/wiki/images/Poirier%20G%20Phil%20-%202015%20-%20Art,%20History%20and%20Processes%20of%20Guilloche%20Engraving.pdf) by G. Phil Poirier, 2015
-  * [The Parts and Processes of a Rose Engine in the Modern Shop](https://OrnamentalTurners.com/wiki/images/Poirier%20G%20Phil%20-%202016%20-%20The%20Parts%20and%20Processes%20of%20a%20Rose%20Engine%20in%20the%20Modern%20Shop.pdf) by G. Phil Poirier, 2016
-  * [The Straightline Engraving Machine](https://OrnamentalTurners.com/wiki/images/Poirier%20G%20Phil%20-%202018%20-%20The%20Straightline%20Engraving%20Machine.pdf) by G. Phil Poirier, 2018
-  * [Guilloché From Watch Dials to Fantastic Creations](https://OrnamentalTurners.com/wiki/images/Shevlin%20Calina%20-%202018%20-%20Guilloche%20From%20Watch%20Dials%20to%20Fantastic%20Creations.pdf) by Calina Shevlin, 2018
-  * [The Ornamental Lathe](https://OrnamentalTurners.com/wiki/images/Poirier%20G%20Phil%20-%202019%20-%20The%20Ornamental%20Lathe.pdf) by G. Phil Poirier, 2019
+  * [Art, History and Processes of Guilloché Engraving](../assets/files/Article-Art-History-and-Processes-of-Guilloche-Engraving-Poirier-2015.pdf) by G. Phil Poirier, 2015
+  * [The Parts and Processes of a Rose Engine in the Modern Shop](../assets/files/Article-The-Parts-and-Processes-of-a-Rose-Engine-in-the-Modern-Shop-Poirier-2016.pdf) by G. Phil Poirier, 2016
+  * [The Straightline Engraving Machine](../assets/files/Article-The-Straightline-Engraving-Machine-Poirier-2018.pdf) by G. Phil Poirier, 2018
+  * [Guilloché From Watch Dials to Fantastic Creations](../assets/files/Article-Guilloche-From-Watch-Dials-to-Fantastic-Creations-Shevlin-2018.pdf) by Calina Shevlin, 2018
+  * [The Ornamental Lathe](../assets/files/Article-The-Ornamental-Lathe-Poirier-2019.pdf) by G. Phil Poirier, 2019
 
 #### Presentations
 

@@ -67,7 +67,7 @@ Norman Tweddle noted in his book, <cite>The Rose Engine Lathe</cite>, that the r
 <figure class="frame right" style="width: 100px"><img alt="" loading="lazy" src="../assets/images/wiki/Logo---The-Santa-Fe-Symposium.png"/></figure>
 
 * [The Santa Fe Symposium](http://www.santafesymposium.org) is an annual conference for jewelry makers, and often has topics around ornamental turning and especially guilloché. These include a bit of history and are great reads. One of note includes:
-  * [The Parts and Processes of a Rose Engine in the Modern Shop](https://OrnamentalTurners.com/wiki/images/Poirier%20G%20Phil%20-%202016%20-%20The%20Parts%20and%20Processes%20of%20a%20Rose%20Engine%20in%20the%20Modern%20Shop.pdf) by G. Phil Poirier, 2016. Pages 483-484 show a great overview of the effect on a rubber's radius vs. the shape of the rosette.
+  * [The Parts and Processes of a Rose Engine in the Modern Shop](../assets/files/Article-The-Parts-and-Processes-of-a-Rose-Engine-in-the-Modern-Shop-Poirier-2016.pdf) by G. Phil Poirier, 2016. Pages 483-484 show a great overview of the effect on a rubber's radius vs. the shape of the rosette.
 
 #### Presentations
 

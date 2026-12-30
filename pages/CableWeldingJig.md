@@ -44,16 +44,16 @@ With this version, you need to swap out the cable holders, based on the cable yo
 
 <table class="layout"><tr><td>
 <p>These are the 3D-printed parts shown in the picture above
-</p><ul><li><a href="https://OrnamentalTurners.com/wiki/3DPrint/BeltWeldingJig-Base.stl">Base.stl</a> (shown in black)
-</li><li><a href="https://OrnamentalTurners.com/wiki/3DPrint/BeltWeldingJig-Base-Slider.stl">Base-Slider.stl</a> (shown in black)
-</li><li><a href="https://OrnamentalTurners.com/wiki/3DPrint/BeltWeldingJig-Base-Spring%20Back.stl">Base-Spring Back.stl</a> (shown in black)
+</p><ul><li><a href="../assets/files/BeltWeldingJig-Base.stl">Base.stl</a> (shown in black)
+</li><li><a href="../assets/files/BeltWeldingJig-Base-Slider.stl">Base-Slider.stl</a> (shown in black)
+</li><li><a href="../assets/files/BeltWeldingJig-Base-Spring-Back.stl">Base-Spring Back.stl</a> (shown in black)
 </li><li>For cables with metric sizes; 2 of each are needed
-<ul><li><a href="https://OrnamentalTurners.com/wiki/3DPrint/BeltWeldingJig-MetricCables-Bottom.stl">MetricCables-Bottom.stl</a> (shown in <span class="c-blue">blue</span>)
-</li><li><a href="https://OrnamentalTurners.com/wiki/3DPrint/BeltWeldingJig-MetricCables-Cap.stl">MetricCables-Cap.stl</a> (shown in <span class="c-blue">blue</span>)
+<ul><li><a href="../assets/files/BeltWeldingJig-MetricCables-Bottom.stl">MetricCables-Bottom.stl</a> (shown in <span class="c-blue">blue</span>)
+</li><li><a href="../assets/files/BeltWeldingJig-MetricCables-Cap.stl">MetricCables-Cap.stl</a> (shown in <span class="c-blue">blue</span>)
 </li></ul></li><li>For cables with imperial sizes; 2 of each are needed
-<ul><li><a href="https://OrnamentalTurners.com/wiki/3DPrint/BeltWeldingJig-ImperialCables-Bottom.stl">ImperialCables-Bottom.stl</a> (shown in <span class="c-red">red</span>)
-</li><li><a href="https://OrnamentalTurners.com/wiki/3DPrint/BeltWeldingJig-ImperialCables-Cap.stl">ImperialCables-Cap.stl</a> (shown in <span class="c-red">red</span>)
-</li></ul></li><li><a href="https://OrnamentalTurners.com/wiki/3DPrint/BeltWeldingJig-HoldOpenKey.stl">HoldOpenKey.stl</a> (shown in black) - the hole in this can have a string attached to it and the other end of that string attached to the Base-Spring Back.
+<ul><li><a href="../assets/files/BeltWeldingJig-ImperialCables-Bottom.stl">ImperialCables-Bottom.stl</a> (shown in <span class="c-red">red</span>)
+</li><li><a href="../assets/files/BeltWeldingJig-ImperialCables-Cap.stl">ImperialCables-Cap.stl</a> (shown in <span class="c-red">red</span>)
+</li></ul></li><li><a href="../assets/files/BeltWeldingJig-HoldOpenKey.stl">HoldOpenKey.stl</a> (shown in black) - the hole in this can have a string attached to it and the other end of that string attached to the Base-Spring Back.
 </li></ul></td><td>
 <p>You will also need these parts:
 </p><ul><li>Carriage bolt, ¼”-20 x 3 ½” long - 1 needed:  This holds the cable holders to the base.

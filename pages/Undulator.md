@@ -47,7 +47,7 @@ The whole topic is clouded a bit as A.S. Rogers also semi-concurrently published
 
 <div class="indent" markdown="1">
 
-Thank you to Jon Magill for this summary, and also for providing this [summary of those documents](https://OrnamentalTurners.com/wiki/images/Undulator-Collected%20Parts.pdf).
+Thank you to Jon Magill for this summary, and also for providing this [summary of those documents](../assets/files/Article-Undulator-Collected-Parts.pdf).
 
 </div>
 
