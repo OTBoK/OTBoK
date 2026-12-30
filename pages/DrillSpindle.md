@@ -52,15 +52,11 @@ Ed French developed a drill spindle which can be mostly 3D-printed. The files ne
 
 ## Specifications and Replacement Parts for Commonly Available Drill Spindles
 
-<table class="layout"><tr><td colspan="3">
-<h4> <strong>Jack Zimmel's Drill Spindle</strong></h4>
-</td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Bearings</strong>
-</p></td><td>
-<p>6001-RZ - Sealed ball bearing: 12mm ID, 28mm OD, 8mm thick
-</p></td></tr></table>
+#### Jack Zimmel's Drill Spindle
+
+<table class="specs">
+<tr><th>Bearings</th><td>6001-RZ - Sealed ball bearing: 12mm ID, 28mm OD, 8mm thick</td></tr>
+</table>
 
 ## More Information
 

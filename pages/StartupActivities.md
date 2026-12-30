@@ -77,16 +77,9 @@ An overhead air filtration is also recommended; something like the PowerMatic PM
 
 ## Center the Headstock
 
-<table class="layout"><tr><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 200px; text-align: center; height: 200px;"> <img alt="" src="../assets/images/wiki/Centering1a.png"/></div>
-<p><span class="darkgreen"> <strong>Headstock Rocking is Set Properly</strong></span>
-</p></td><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 200px; text-align: center; height: 200px;"> <img alt="" src="../assets/images/wiki/Centering1b.png"/></div>
-<p><span class="c-red"> <strong>Headstock Rocking is Skewed to the Near Side</strong></span>
-</p></td><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 200px; text-align: center; height: 200px;"> <img alt="" src="../assets/images/wiki/Centering1c.png"/></div>
-<p><span class="c-red"> <strong>Headstock Rocking is Skewed to the Far Side</strong></span>
-</p></td></tr></table>
+<div class="figure-row"><figure class="frame" style="width: 240px"><img alt=" Headstock Rocking is Set Properly" loading="lazy" src="../assets/images/wiki/Centering1a.png"/><figcaption><span class="darkgreen"> <strong>Headstock Rocking is Set Properly</strong></span></figcaption></figure>
+<figure class="frame" style="width: 240px"><img alt=" Headstock Rocking is Skewed to the Near Side" loading="lazy" src="../assets/images/wiki/Centering1b.png"/><figcaption><span class="c-red"> <strong>Headstock Rocking is Skewed to the Near Side</strong></span></figcaption></figure>
+<figure class="frame" style="width: 240px"><img alt=" Headstock Rocking is Skewed to the Far Side" loading="lazy" src="../assets/images/wiki/Centering1c.png"/><figcaption><span class="c-red"> <strong>Headstock Rocking is Skewed to the Far Side</strong></span></figcaption></figure></div>
 
 <u><strong>Note</strong>:</u> This step is only critical if you need to ensure the uniformity in a box's inside and outside surfaces. If you are not needing to do that, you may certainly skip to the next step, but this is a good idea regardless.
 
@@ -98,20 +91,23 @@ These instructions are for the MDF Rose Engine; if you are using a different mac
 
 To center the headstock's movement (rocking) as shown in the green diagram, follow the steps below. There are other methods, but this is my favorite and the easiest.
 
-<table class="layout"><tr><td>
+<div class="step">
 <figure class="frame right" style="width: 200px"><img alt="Centering Block in Use" loading="lazy" src="../assets/images/wiki/Centering3.png"/><figcaption><strong>Centering Block in Use</strong></figcaption></figure>
 <ol><li><span class="c-blue"> Lock the headstock into a center position</span>
 <ol style="list-style: lower-alpha;"><li> <span class="c-blue"> Drop the centering block into the space between the headstock and the base, on the far side of the headstock. </span>
 </li><li> <span class="c-blue"> Then lightly hold the headstock against the block and drop the fading wedge down to hold the headstock in place.</span>
-</li></ol></li></ol></td></tr><tr><td>
+</li></ol></li></ol>
+</div>
+<div class="step">
 <figure class="frame right" style="width: 75px"><img alt="Rubber Alignment" loading="lazy" src="../assets/images/wiki/Centering2.png"/><figcaption><strong>Rubber Alignment</strong></figcaption></figure>
-<ol><li value="2"> <span class="c-blue"> Set the rubber in place.</span>
+<ol start="2"><li> <span class="c-blue"> Set the rubber in place.</span>
 <ol style="list-style: lower-alpha;"><li> <span class="c-blue"> Rotate the spindle until the rubber can be set to be at the midpoint of the rosette's overall amplitude.</span>
 </li><li> <span class="c-blue"> Move the rubber forward to the halfway point and lock it down.</span>
 </li></ol></li><li><span class="c-blue"> Unlock the headstock</span>
 <ol style="list-style: lower-alpha;"><li> <span class="c-blue"> Raise the fading wedge and lock it into place</span>
 </li><li> <span class="c-blue"> Remove the centering block</span>
-</li></ol></li></ol></td></tr></table>
+</li></ol></li></ol>
+</div>
 
 ## Rosettes
 
@@ -277,23 +273,7 @@ If your intent is to cut [graining](../Graining/) lines, then <90° may be desir
 
 ### Aligning the Cutter
 
-<table class="layout" style="float: right; width: 300px; margin: 0 0 1em 1.5em;"><tr><td>
-<div class="img" style="margin-left: auto; margin-right: auto; width: 125px; text-align: center;"> <img alt="" src="../assets/images/wiki/CutterAlignment2a.png"/> </div>
-</td><td>
-<div class="img" style="margin-left: auto; margin-right: auto; width: 125px; text-align: center;"> <img alt="" src="../assets/images/wiki/CutterAlignment2b.png"/> </div>
-</td></tr><tr><td colspan="2" style="text-align: center;">
-<p><strong>Cutter Aligned too High</strong>
-</p></td></tr><tr><td>
-<div class="img" style="margin-left: auto; margin-right: auto; width: 125px; text-align: center;"> <img alt="" src="../assets/images/wiki/CutterAlignment3a.png"/> </div>
-</td><td>
-<div class="img" style="margin-left: auto; margin-right: auto; width: 125px; text-align: center;"> <img alt="" src="../assets/images/wiki/CutterAlignment3b.png"/> </div>
-</td></tr><tr><td colspan="2" style="text-align: center;">
-<p><strong>Cutter Aligned too Low</strong>
-</p></td></tr><tr><td colspan="2">
-<div class="img" style="margin-left: auto; margin-right: auto; width: 250px; text-align: center;"> <img alt="" src="../assets/images/wiki/CutterAlignment4.png"/> </div>
-</td></tr><tr><td colspan="2" style="text-align: center;">
-<p><strong>Cutter Aligned Properly</strong>
-</p></td></tr></table>
+<div class="figure-stack right" style="width: 270px"><figure class="frame stacked"><div style="display: flex; gap: 6px"><a href="../assets/images/wiki/CutterAlignment2a.png"><img alt="Cutter Aligned too High, cutting on the left-hand side" loading="lazy" src="../assets/images/wiki/CutterAlignment2a.png"/></a><a href="../assets/images/wiki/CutterAlignment2b.png"><img alt="Cutter Aligned too High, cutting on the right-hand side" loading="lazy" src="../assets/images/wiki/CutterAlignment2b.png"/></a></div><figcaption><strong>Cutter Aligned too High</strong></figcaption></figure><figure class="frame stacked"><div style="display: flex; gap: 6px"><a href="../assets/images/wiki/CutterAlignment3a.png"><img alt="Cutter Aligned too Low, cutting on the left-hand side" loading="lazy" src="../assets/images/wiki/CutterAlignment3a.png"/></a><a href="../assets/images/wiki/CutterAlignment3b.png"><img alt="Cutter Aligned too Low, cutting on the right-hand side" loading="lazy" src="../assets/images/wiki/CutterAlignment3b.png"/></a></div><figcaption><strong>Cutter Aligned too Low</strong></figcaption></figure><figure class="frame stacked"><a href="../assets/images/wiki/CutterAlignment4.png"><img alt="Cutter Aligned Properly" loading="lazy" src="../assets/images/wiki/CutterAlignment4.png"/></a><figcaption><strong>Cutter Aligned Properly</strong></figcaption></figure></div>
 
 The cutter needs to be aligned on the centerline of the spindle as shown in the picture to the right. This can be achieved by moving the cutting frame (or drill spindle) up or down in the quick-change tool post.
 

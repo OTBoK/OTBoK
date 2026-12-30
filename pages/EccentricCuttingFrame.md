@@ -19,17 +19,13 @@ The Eccentric Cutting Frame is a variation of the fly cutter, but the cutter's b
 
 One pattern often produced with an ECF is a [barleycorn](../Barleycorn/). Another is a Turk's Head.
 
-<table class="layout"><tr><td colspan="2">
-<figure class="frame center" style="width: 325px"><a href="../assets/images/wiki/ECF-Historical.png"><img alt="Historical ECF" loading="lazy" src="../assets/images/wiki/ECF-Historical.png"/></a><figcaption><strong>Historical ECF</strong></figcaption></figure>
-</td></tr><tr><td>
-<figure class="frame left"><a href="../assets/images/wiki/ECF-CurrentSm.png"><img alt="Small ECF" loading="lazy" src="../assets/images/wiki/ECF-CurrentSm.png"/></a><figcaption><strong>Small ECF</strong></figcaption></figure>
-</td><td>
-<figure class="frame left"><a href="../assets/images/wiki/EccentricCuttingFrame.png"><img alt="Large ECF" loading="lazy" src="../assets/images/wiki/EccentricCuttingFrame.png"/></a><figcaption><strong>Large ECF</strong></figcaption></figure>
-</td></tr><tr><td colspan="2">
-<p><small>Images courtesy <a href="https://lindowroseengine.com/">Lindow Machine Works</a></small>
-</p></td></tr></table>
+<div class="figure-row beside"><figure class="frame" style="width: 290px"><a href="../assets/images/wiki/ECF-Historical.png"><img alt="Historical ECF" loading="lazy" src="../assets/images/wiki/ECF-Historical.png"/></a><figcaption><strong>Historical ECF</strong></figcaption></figure>
+<figure class="frame" style="width: 150px"><a href="../assets/images/wiki/ECF-CurrentSm.png"><img alt="Small ECF" loading="lazy" src="../assets/images/wiki/ECF-CurrentSm.png"/></a><figcaption><strong>Small ECF</strong></figcaption></figure>
+<figure class="frame" style="width: 215px"><a href="../assets/images/wiki/EccentricCuttingFrame.png"><img alt="Large ECF" loading="lazy" src="../assets/images/wiki/EccentricCuttingFrame.png"/></a><figcaption><strong>Large ECF</strong></figcaption></figure></div>
 
-Historical ECFs are held in a tool holder by the long shaft. Newer versions (as shown in the Small ECF and Large ECF pictures to the left) are held in a collet inserted into a [drill spindle](../DrillSpindle/). In both cases, they are usually rotated using an [overhead drive](../OverheadDrive/).
+<p class="row-caption"><small>Images courtesy <a href="https://lindowroseengine.com/">Lindow Machine Works</a></small></p>
+
+Historical ECFs are held in a tool holder by the long shaft. Newer versions (as shown in the Small ECF and Large ECF pictures above) are held in a collet inserted into a [drill spindle](../DrillSpindle/). In both cases, they are usually rotated using an [overhead drive](../OverheadDrive/).
 
 There is also a hand-operated version of this tool, which is called by some a [Pearling Tool](../PearlingTool/).
 

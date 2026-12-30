@@ -23,14 +23,9 @@ A typical paper chuck is designed to hold an index card (e.g., 4" x 6"), and [Li
 
 <figure class="frame center"><a href="../assets/images/wiki/PaperChuck3.jpg"><img alt="Paper Chuck - Simple, Yet Effective" loading="lazy" src="../assets/images/wiki/PaperChuck3.jpg"/></a><figcaption><strong>Paper Chuck - Simple, Yet Effective</strong></figcaption></figure>
 
-<table class="layout"><tr><td>
-<div class="img"><a href="../assets/images/wiki/PaperChuck-Pumping3.jpg"><img alt="" src="../assets/images/wiki/PaperChuck-Pumping3.jpg"/></a><br/><strong>Paper Chuck showing side pattern</strong></div>
-</td><td>
-<div class="img imgonly"><a href="../assets/images/wiki/PaperChuck-Pumping2.jpg"><img alt="" src="../assets/images/wiki/PaperChuck-Pumping2.jpg"/></a></div>
-</td></tr><tr><td>
-<div class="img imgonly"><a href="../assets/images/wiki/PaperChuck-Pumping1.jpg"><img alt="" src="../assets/images/wiki/PaperChuck-Pumping1.jpg"/></a></div>
-<p><strong>Paper Chuck using an Acrylic Cylinder</strong>
-</p></td></tr></table>
+<div class="figure-row"><figure class="frame" style="width: 340px"><a href="../assets/images/wiki/PaperChuck-Pumping3.jpg"><img alt="Paper Chuck showing side pattern" loading="lazy" src="../assets/images/wiki/PaperChuck-Pumping3.jpg"/></a><figcaption><strong>Paper Chuck showing side pattern</strong></figcaption></figure>
+<figure class="frame" style="width: 340px"><a href="../assets/images/wiki/PaperChuck-Pumping2.jpg"><img alt="Paper chuck set up for pumping" loading="lazy" src="../assets/images/wiki/PaperChuck-Pumping2.jpg"/></a></figure>
+<figure class="frame" style="width: 340px"><a href="../assets/images/wiki/PaperChuck-Pumping1.jpg"><img alt="Paper Chuck using an Acrylic Cylinder" loading="lazy" src="../assets/images/wiki/PaperChuck-Pumping1.jpg"/></a><figcaption><strong>Paper Chuck using an Acrylic Cylinder</strong></figcaption></figure></div>
 
 ## Sources for buying one
 

@@ -116,34 +116,26 @@ Bill made his from brass, but I used cold rolled steel. Mine doesn't look as nic
 
 ### Cutter Notes
 
-<table class="grid"><tr><td>
-<p><strong>Cutter<br/>Rod<br/>Diameter</strong>
-</p></td><td>
-<p><strong>Comments</strong>
-</p></td></tr><tr><td>
-<p><sup>1</sup>/<sub>8</sub>"
-</p></td><td>
-<ul><li>Some turners prefer a ⅛" rod for the cutters.  This is the size cutters Wade Wendorf puts into his cutting frames.
+<table class="grid">
+<tr><th>Cutter<br/>Rod<br/>Diameter</th><th>Comments</th></tr>
+<tr><th><sup>1</sup>/<sub>8</sub>"</th><td><ul><li>Some turners prefer a ⅛" rod for the cutters.  This is the size cutters Wade Wendorf puts into his cutting frames.
 </li><li>Drill a #30 (0.1285") thru hole to make changing the cutter easier.
 </li><li>Use #6-32 set screws to retain the cutter.
 <ul><li>Drill the hole for tapping using a #36 drill, giving 75% coverage.
-</li></ul></li></ul></td></tr><tr><td>
-<p><sup>3</sup>/<sub>16</sub>"
-</p></td><td>
-<ul><li>I have always preferred to use <sup>3</sup>/<sub>16</sub>" rod for the cutters.
+</li></ul></li></ul></td></tr>
+<tr><th><sup>3</sup>/<sub>16</sub>"</th><td><ul><li>I have always preferred to use <sup>3</sup>/<sub>16</sub>" rod for the cutters.
 </li><li>Drill a #12 (0.1890") thru hole to make changing the cutter easier.
 </li><li>Use #8-32 set screws to retain the cutter.
 <ul><li>Drill the hole for tapping using a #29 drill, giving 75% coverage.
-</li></ul></li></ul></td></tr><tr><td>
-<p>6 mm
-</p></td><td>
-<ul><li>Ed French recommends using 6 mm rod for the cutters.
+</li></ul></li></ul></td></tr>
+<tr><th>6 mm</th><td><ul><li>Ed French recommends using 6 mm rod for the cutters.
 <ul><li>Collet reducers can be used to hold smaller cutters in the cutting frame.  Amana Tool makes <a href="https://www.amanatool.com/products/router-bits/router-bit-parts-accessories/high-precision-router-collet-reducers.html?rb_diameter=3968&amp;rb_shank=2987">this one</a> for holding ⅛" bits.
 </li><li>Pre-sharpened cutters are available from sites like Amazon and Alibaba.  Look for bits with ends which have a 0.2mm diameter.
 </li></ul></li><li>Drill a B sized (0.2380" / 6.0432 mm) thru hole to make changing the cutter easier.
 </li><li>Use #8-32 set screws to retain the cutter.
 <ul><li>Drill the hole for tapping using a #29 drill, giving 75% coverage.
-</li></ul></li></ul></td></tr></table>
+</li></ul></li></ul></td></tr>
+</table>
 
 ### Cutter Head Extension Arms
 
@@ -161,12 +153,5 @@ I am also looking to make this piece from steel.
 
 There are basically two options here :
 
-<table class="layout"><tr><td>
-<p>For a horizontal cutting frame (HCF) or vertical cutting frame (VCF), use a quick change tool holder.
-</p></td><td>
-<figure class="frame right" style="width: 600px"><img alt="Image courtesy LittleMachineShop.com" loading="lazy" src="../assets/images/wiki/QCToolHolder.png"/><figcaption><em>Image courtesy <a href="https://littlemachineshop.com">LittleMachineShop.com</a></em></figcaption></figure>
-</td><td>
-<p>For a universal cutting frame (UCF), use a boring tool holder.
-</p></td><td>
-<figure class="frame right" style="width: 600px"><img alt="Image courtesy LittleMachineShop.com" loading="lazy" src="../assets/images/wiki/QCBoringBarHolder.png"/><figcaption><em>Image courtesy <a href="https://littlemachineshop.com">LittleMachineShop.com</a></em></figcaption></figure>
-</td></tr></table>
+<div class="figure-row"><figure class="frame" style="width: 400px"><a href="../assets/images/wiki/QCToolHolder.png"><img alt="Quick change tool holder" loading="lazy" src="../assets/images/wiki/QCToolHolder.png"/></a><figcaption>For a horizontal cutting frame (HCF) or vertical cutting frame (VCF), use a quick change tool holder.<br/><small><em>Image courtesy <a href="https://littlemachineshop.com">LittleMachineShop.com</a></em></small></figcaption></figure>
+<figure class="frame" style="width: 400px"><a href="../assets/images/wiki/QCBoringBarHolder.png"><img alt="Boring tool holder" loading="lazy" src="../assets/images/wiki/QCBoringBarHolder.png"/></a><figcaption>For a universal cutting frame (UCF), use a boring tool holder.<br/><small><em>Image courtesy <a href="https://littlemachineshop.com">LittleMachineShop.com</a></em></small></figcaption></figure></div>

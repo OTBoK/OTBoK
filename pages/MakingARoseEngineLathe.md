@@ -15,11 +15,8 @@ The lathes below are shown in order of popularity based on commentary from users
 
 The [MDF Rose Engine Lathe](../MDFRoseEngineLathe/)  is oftentimes how people get started in this craft / hobby. This machine may look pretty basic, but don't be fooled. There are some very awesome aspects to this machine.
 
-<table class="layout halves"><tr><td>
-<p><strong>Advantages</strong>
-</p></td><td>
-<p><strong>Disadvantages</strong>
-</p></td></tr><tr><td>
+<div class="two-cols"><div>
+<p><strong>Advantages</strong></p>
 <ol><li>Watching Jon Magill demonstrate the MDF rose engine is awesome.  This is what pushed me from <em>"what is this all about?"</em> to <em>"Wow, I'm gonna pursue that hobby !"</em>
 </li><li>The MDF rose engine is widely used.  There are loads of people who can help a new person get started.
 </li><li>The community of users is continuously evolving the machine's abilities and developing add-on devices which allow for innovative approaches to the artwork. (This is a really big advantage!)
@@ -28,12 +25,16 @@ The [MDF Rose Engine Lathe](../MDFRoseEngineLathe/)  is oftentimes how people ge
 </li><li>Having the rosettes on the outboard end of the spindle accommodates easily changing them for whatever you are making.  You can affix two, and it is doubtful you would need more than two at any one time.
 </li><li>With the MDF Rose Engine lathe 2.0 design, there is a rear column to hold the rubber.  This allows for the same effect as cutting from the far side of the spindle, but with the added ability to see what is happening.
 </li><li>If you are considering whether you want to pursue this hobby, this can be a great way to get started.  The design is well documented, and easy to follow.  also, the investment is not high, and the parts can be resold if the artist choses to abandon this craft.
-</li></ol></td><td>
+</li></ol>
+</div>
+<div>
+<p><strong>Disadvantages</strong></p>
 <ol><li>Depending on what the artist wants to do, the design may have to be started on a traditional lathe and moved to an ornamental lathe (or vice versa).
 <ul><li>These movements allow for the introduction of error, though the amount of error could be small enough that it won't matter.
 </li><li><strong><u>Note</u>:</strong> This was resolved in the MDF Rose Engine Lathe 2.0 design as it uses a spindle with a Morse taper.
 </li></ul></li><li>If you are wanting to pursue <a href="../FixedToolTurning/">fixed tool work</a> or <a href="../Guilloche/">guilloché</a>, the MDF Rose Engine lathe is probably not the right tool.
-</li></ol></td></tr></table>
+</li></ol>
+</div></div>
 
 <figure class="frame right" style="width: 500px"><a href="../assets/images/wiki/COrnLatheGOverall.jpg"><img alt="COrnLathe™ Image courtesy Bill Ooms" loading="lazy" src="../assets/images/wiki/COrnLatheGOverall.jpg"/></a><figcaption><strong>COrnLathe™</strong><br/><small><em>Image courtesy Bill Ooms</em></small></figcaption></figure>
 
@@ -57,15 +58,18 @@ In my correspondence with Bill and Dewey, both have stated that they prefer the 
 
 Dewey Garrett published these videos showing the use of his custom-built LinuxCNC-driven lathe in use. Dewey does masterful work, and these are great examples of his lathe in action.
 
-<table class="layout"><tr><td>
+<div class="two-cols"><div>
 <ul><li><a href="https://youtu.be/n2BBjQopArE">Ornamental Turning -- Box Decorated, LinuxCNC</a>
 </li><li><a href="https://youtu.be/9A_YlKrPDuc">Ornamental Turning -- Profile Probing</a>
 </li><li><a href="https://youtu.be/xpG183qcMyc">Ornamental Turning A Spindle With LinuxCNC</a>
-</li></ul></td><td>
+</li></ul>
+</div>
+<div>
 <ul><li><a href="https://youtu.be/BPGsMDM_UPU">Ornamental Turning Emulator Using LinuxCNC</a>
 </li><li><a href="https://youtu.be/3AmL36gEhSk">Pi Box Ornamental Turning</a>
 </li><li><a href="https://youtu.be/kJRV0IT0tro">Thread Milling With LinuxCNC On Ornamental Turning Emulator</a>
-</li></ul></td></tr></table>
+</li></ul>
+</div></div>
 
 Bill Ooms documented the building of his Computerized ORNamental Lathe (COrnLathe™) on his web site. That site has a load of great information, and I won't take the time to repeat it here as Bill has done such a great job. Bill is to be greatly commended for freely sharing three things :
 

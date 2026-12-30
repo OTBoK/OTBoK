@@ -96,26 +96,24 @@ The remaining figures for Pattern 1 illustrate some simple variations. The first
 
 <span class="c-size" style="font-size: 120%"><strong>Table 1 Pattern 1 Parameters</strong></span>
 
-<table class="grid"><tr><td><strong>Figure</strong></td><td><strong>Pattern</strong></td><td><strong>Mode</strong></td><td><strong>Rock</strong></td><td><strong>Rings</strong></td><td><strong>Recip</strong></td><td><strong>Radii</strong></td><td><strong>Other</strong></td></tr>
-<tr><td>1</td><td>1</td><td>Rock</td><td>12</td><td>18</td><td> </td><td> </td><td> </td></tr>
-<tr><td>2</td><td>1</td><td>Recip</td><td> </td><td> </td><td>18</td><td>12</td><td> </td></tr>
-<tr><td>3</td><td>1</td><td>Rock</td><td>12</td><td>14</td><td> </td><td> </td><td> </td></tr>
-<tr><td>4</td><td>1</td><td>Recip</td><td> </td><td> </td><td>14</td><td>12</td><td> </td></tr>
-<tr><td>5</td><td>1</td><td>Rock</td><td>12</td><td>6</td><td> </td><td> </td><td> </td></tr>
-<tr><td>6</td><td>1</td><td>Recip</td><td> </td><td> </td><td>6</td><td>12</td><td> </td></tr>
-<tr><td>7</td><td>1</td><td>Rock</td><td>12</td><td>6</td><td> </td><td> </td><td>Amp = 125%</td></tr>
-<tr><td>8</td><td>1</td><td>Recip</td><td> </td><td> </td><td>6</td><td>12</td><td>Amp = 125%</td></tr>
+<table class="grid">
+<tr><th>Figure</th><th>Pattern</th><th>Mode</th><th>Rock</th><th>Rings</th><th>Recip</th><th>Radii</th><th>Other</th></tr>
+<tr><td>1</td><td>1</td><td>Rock</td><td>12</td><td>18</td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td>1</td><td>Recip</td><td></td><td></td><td>18</td><td>12</td><td></td></tr>
+<tr><td>3</td><td>1</td><td>Rock</td><td>12</td><td>14</td><td></td><td></td><td></td></tr>
+<tr><td>4</td><td>1</td><td>Recip</td><td></td><td></td><td>14</td><td>12</td><td></td></tr>
+<tr><td>5</td><td>1</td><td>Rock</td><td>12</td><td>6</td><td></td><td></td><td></td></tr>
+<tr><td>6</td><td>1</td><td>Recip</td><td></td><td></td><td>6</td><td>12</td><td></td></tr>
+<tr><td>7</td><td>1</td><td>Rock</td><td>12</td><td>6</td><td></td><td></td><td>Amp = 125%</td></tr>
+<tr><td>8</td><td>1</td><td>Recip</td><td></td><td></td><td>6</td><td>12</td><td>Amp = 125%</td></tr>
 </table>
 
-<table class="grid"><tr><td><strong><span class="c-size" style="font-size: 144%">Rocking</span></strong></td><td><strong><span class="c-size" style="font-size: 144%">Reciprocation</span></strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-1.png"><img alt="" src="../assets/images/wiki/Figure-1.png"/></a></td><td><a href="../assets/images/wiki/Figure-2.png"><img alt="" src="../assets/images/wiki/Figure-2.png"/></a></td></tr>
-<tr><td><strong>Figure 1</strong></td><td><strong>Figure 2</strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-3.png"><img alt="" src="../assets/images/wiki/Figure-3.png"/></a></td><td><a href="../assets/images/wiki/Figure-4.png"><img alt="" src="../assets/images/wiki/Figure-4.png"/></a></td></tr>
-<tr><td><strong>Figure 3</strong></td><td><strong>Figure 4</strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-5.png"><img alt="" src="../assets/images/wiki/Figure-5.png"/></a></td><td><a href="../assets/images/wiki/Figure-6.png"><img alt="" src="../assets/images/wiki/Figure-6.png"/></a></td></tr>
-<tr><td><strong>Figure 5</strong></td><td><strong>Figure 6</strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-7.png"><img alt="" src="../assets/images/wiki/Figure-7.png"/></a></td><td><a href="../assets/images/wiki/Figure-8.png"><img alt="" src="../assets/images/wiki/Figure-8.png"/></a></td></tr>
-<tr><td><strong>Figure 7</strong></td><td><strong>Figure 8</strong></td></tr>
+<table class="grid pair">
+<tr><th>Rocking</th><th>Reciprocation</th></tr>
+<tr><td><a href="../assets/images/wiki/Figure-1.png"><img alt="Figure 1" loading="lazy" src="../assets/images/wiki/Figure-1.png"/></a><br/><strong>Figure 1</strong></td><td><a href="../assets/images/wiki/Figure-2.png"><img alt="Figure 2" loading="lazy" src="../assets/images/wiki/Figure-2.png"/></a><br/><strong>Figure 2</strong></td></tr>
+<tr><td><a href="../assets/images/wiki/Figure-3.png"><img alt="Figure 3" loading="lazy" src="../assets/images/wiki/Figure-3.png"/></a><br/><strong>Figure 3</strong></td><td><a href="../assets/images/wiki/Figure-4.png"><img alt="Figure 4" loading="lazy" src="../assets/images/wiki/Figure-4.png"/></a><br/><strong>Figure 4</strong></td></tr>
+<tr><td><a href="../assets/images/wiki/Figure-5.png"><img alt="Figure 5" loading="lazy" src="../assets/images/wiki/Figure-5.png"/></a><br/><strong>Figure 5</strong></td><td><a href="../assets/images/wiki/Figure-6.png"><img alt="Figure 6" loading="lazy" src="../assets/images/wiki/Figure-6.png"/></a><br/><strong>Figure 6</strong></td></tr>
+<tr><td><a href="../assets/images/wiki/Figure-7.png"><img alt="Figure 7" loading="lazy" src="../assets/images/wiki/Figure-7.png"/></a><br/><strong>Figure 7</strong></td><td><a href="../assets/images/wiki/Figure-8.png"><img alt="Figure 8" loading="lazy" src="../assets/images/wiki/Figure-8.png"/></a><br/><strong>Figure 8</strong></td></tr>
 </table>
 
 ### Pattern 2 (Tangent Series to Series Contact)
@@ -128,18 +126,18 @@ Pattern 2 is an example where lines can be omitted in some repeating manner. Whe
 
 <span class="c-size" style="font-size: 120%"><strong>Table 2 Pattern 2 Parameters</strong></span>
 
-<table class="grid"><tr><td><strong>Figure</strong></td><td><strong>Pattern</strong></td><td><strong>Mode</strong></td><td><strong>Rock</strong></td><td><strong>Rings</strong></td><td><strong>Recip</strong></td><td><strong>Radii</strong></td><td><strong>Other</strong></td></tr>
-<tr><td>9</td><td>2</td><td>Rock</td><td>12</td><td>6</td><td> </td><td> </td><td>K = 2</td></tr>
-<tr><td>10</td><td>2</td><td>Recip</td><td> </td><td> </td><td>6</td><td>12</td><td>K = 2</td></tr>
-<tr><td>11</td><td>2</td><td>Rock</td><td>12</td><td>6</td><td> </td><td> </td><td>Helix = -1, K = 2</td></tr>
-<tr><td>12</td><td>2</td><td>Recip</td><td> </td><td> </td><td>6</td><td>12</td><td>Helix = -1, K = 2</td></tr>
+<table class="grid">
+<tr><th>Figure</th><th>Pattern</th><th>Mode</th><th>Rock</th><th>Rings</th><th>Recip</th><th>Radii</th><th>Other</th></tr>
+<tr><td>9</td><td>2</td><td>Rock</td><td>12</td><td>6</td><td></td><td></td><td>K = 2</td></tr>
+<tr><td>10</td><td>2</td><td>Recip</td><td></td><td></td><td>6</td><td>12</td><td>K = 2</td></tr>
+<tr><td>11</td><td>2</td><td>Rock</td><td>12</td><td>6</td><td></td><td></td><td>Helix = -1, K = 2</td></tr>
+<tr><td>12</td><td>2</td><td>Recip</td><td></td><td></td><td>6</td><td>12</td><td>Helix = -1, K = 2</td></tr>
 </table>
 
-<table class="grid"><tr><td><strong><span class="c-size" style="font-size: 144%">Rocking</span></strong></td><td><strong><span class="c-size" style="font-size: 144%">Reciprocation</span></strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-9.png"><img alt="" src="../assets/images/wiki/Figure-9.png"/></a></td><td><a href="../assets/images/wiki/Figure-10.png"><img alt="" src="../assets/images/wiki/Figure-10.png"/></a></td></tr>
-<tr><td><strong>Figure 9</strong></td><td><strong>Figure 10</strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-11.png"><img alt="" src="../assets/images/wiki/Figure-11.png"/></a></td><td><a href="../assets/images/wiki/Figure-12.png"><img alt="" src="../assets/images/wiki/Figure-12.png"/></a></td></tr>
-<tr><td><strong>Figure 11</strong></td><td><strong>Figure 12</strong></td></tr>
+<table class="grid pair">
+<tr><th>Rocking</th><th>Reciprocation</th></tr>
+<tr><td><a href="../assets/images/wiki/Figure-9.png"><img alt="Figure 9" loading="lazy" src="../assets/images/wiki/Figure-9.png"/></a><br/><strong>Figure 9</strong></td><td><a href="../assets/images/wiki/Figure-10.png"><img alt="Figure 10" loading="lazy" src="../assets/images/wiki/Figure-10.png"/></a><br/><strong>Figure 10</strong></td></tr>
+<tr><td><a href="../assets/images/wiki/Figure-11.png"><img alt="Figure 11" loading="lazy" src="../assets/images/wiki/Figure-11.png"/></a><br/><strong>Figure 11</strong></td><td><a href="../assets/images/wiki/Figure-12.png"><img alt="Figure 12" loading="lazy" src="../assets/images/wiki/Figure-12.png"/></a><br/><strong>Figure 12</strong></td></tr>
 </table>
 
 ### Pattern 3 (Basket weave with Sublines-Sine Proportions)
@@ -150,14 +148,15 @@ The reciprocation Figure has an irregular edge. Adding a simple circle border di
 
 <span class="c-size" style="font-size: 120%"><strong>Table 3 Pattern 3 Parameters</strong></span>
 
-<table class="grid"><tr><td><strong>Figure</strong></td><td><strong>Pattern</strong></td><td><strong>Mode</strong></td><td><strong>Rock</strong></td><td><strong>Rings</strong></td><td><strong>Recip</strong></td><td><strong>Radii</strong></td><td><strong>Other</strong></td></tr>
-<tr><td>13</td><td>3</td><td>Rock</td><td>12</td><td>6</td><td> </td><td> </td><td>Subspaces = 3</td></tr>
-<tr><td>14</td><td>3</td><td>Recip</td><td> </td><td> </td><td>6</td><td>12</td><td>Subspaces = 3</td></tr>
+<table class="grid">
+<tr><th>Figure</th><th>Pattern</th><th>Mode</th><th>Rock</th><th>Rings</th><th>Recip</th><th>Radii</th><th>Other</th></tr>
+<tr><td>13</td><td>3</td><td>Rock</td><td>12</td><td>6</td><td></td><td></td><td>Subspaces = 3</td></tr>
+<tr><td>14</td><td>3</td><td>Recip</td><td></td><td></td><td>6</td><td>12</td><td>Subspaces = 3</td></tr>
 </table>
 
-<table class="grid"><tr><td><strong><span class="c-size" style="font-size: 144%">Rocking</span></strong></td><td><strong><span class="c-size" style="font-size: 144%">Reciprocation</span></strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-13.png"><img alt="" src="../assets/images/wiki/Figure-13.png"/></a></td><td><a href="../assets/images/wiki/Figure-14.png"><img alt="" src="../assets/images/wiki/Figure-14.png"/></a></td></tr>
-<tr><td><strong>Figure 13</strong></td><td><strong>Figure 14</strong></td></tr>
+<table class="grid pair">
+<tr><th>Rocking</th><th>Reciprocation</th></tr>
+<tr><td><a href="../assets/images/wiki/Figure-13.png"><img alt="Figure 13" loading="lazy" src="../assets/images/wiki/Figure-13.png"/></a><br/><strong>Figure 13</strong></td><td><a href="../assets/images/wiki/Figure-14.png"><img alt="Figure 14" loading="lazy" src="../assets/images/wiki/Figure-14.png"/></a><br/><strong>Figure 14</strong></td></tr>
 </table>
 
 ### Pattern 4 (Basket weave with Sublines-Linear Proportions)
@@ -166,14 +165,15 @@ Like pattern 3, pattern 4 is also a variation of pattern 1. The difference betwe
 
 <span class="c-size" style="font-size: 120%"><strong>Table 4 Pattern 4 Parameters</strong></span>
 
-<table class="grid"><tr><td><strong>Figure</strong></td><td><strong>Pattern</strong></td><td><strong>Mode</strong></td><td><strong>Rock</strong></td><td><strong>Rings</strong></td><td><strong>Recip</strong></td><td><strong>Radii</strong></td><td><strong>Other</strong></td></tr>
-<tr><td>15</td><td>4</td><td>Rock</td><td>12</td><td>6</td><td> </td><td> </td><td>Subspaces = 3</td></tr>
-<tr><td>16</td><td>4</td><td>Recip</td><td> </td><td> </td><td>6</td><td>12</td><td>Subspaces = 3</td></tr>
+<table class="grid">
+<tr><th>Figure</th><th>Pattern</th><th>Mode</th><th>Rock</th><th>Rings</th><th>Recip</th><th>Radii</th><th>Other</th></tr>
+<tr><td>15</td><td>4</td><td>Rock</td><td>12</td><td>6</td><td></td><td></td><td>Subspaces = 3</td></tr>
+<tr><td>16</td><td>4</td><td>Recip</td><td></td><td></td><td>6</td><td>12</td><td>Subspaces = 3</td></tr>
 </table>
 
-<table class="grid"><tr><td><strong><span class="c-size" style="font-size: 144%">Rocking</span></strong></td><td><strong><span class="c-size" style="font-size: 144%">Reciprocation</span></strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-15.png"><img alt="" src="../assets/images/wiki/Figure-15.png"/></a></td><td><a href="../assets/images/wiki/Figure-16.png"><img alt="" src="../assets/images/wiki/Figure-16.png"/></a></td></tr>
-<tr><td><strong>Figure 15</strong></td><td><strong>Figure 16</strong></td></tr>
+<table class="grid pair">
+<tr><th>Rocking</th><th>Reciprocation</th></tr>
+<tr><td><a href="../assets/images/wiki/Figure-15.png"><img alt="Figure 15" loading="lazy" src="../assets/images/wiki/Figure-15.png"/></a><br/><strong>Figure 15</strong></td><td><a href="../assets/images/wiki/Figure-16.png"><img alt="Figure 16" loading="lazy" src="../assets/images/wiki/Figure-16.png"/></a><br/><strong>Figure 16</strong></td></tr>
 </table>
 
 ### Pattern 5 (Double Line Basketweave)
@@ -184,18 +184,18 @@ Both the rocking and reciprocation variations have a three-dimensional illusion.
 
 <span class="c-size" style="font-size: 120%"><strong>Table 5 Pattern 5 Parameters</strong></span>
 
-<table class="grid"><tr><td><strong>Figure</strong></td><td><strong>Pattern</strong></td><td><strong>Mode</strong></td><td><strong>Rock</strong></td><td><strong>Rings</strong></td><td><strong>Recip</strong></td><td><strong>Radii</strong></td><td><strong>Other</strong></td></tr>
-<tr><td>17</td><td>5</td><td>Rock</td><td>12</td><td>6</td><td> </td><td> </td><td>Line Space = 1.0 amp</td></tr>
-<tr><td>18</td><td>5</td><td>Recip</td><td> </td><td> </td><td>6</td><td>12</td><td>Line Space = 1.0 amp</td></tr>
-<tr><td>19</td><td>5</td><td>Rock</td><td>12</td><td>6</td><td> </td><td> </td><td>Line Space = 1.0amp, Pattern Space = 1.0amp</td></tr>
-<tr><td>20</td><td>5</td><td>Recip</td><td> </td><td> </td><td>6</td><td>12</td><td>Line Space = 1.0amp, Pattern Space = 1.0amp</td></tr>
+<table class="grid">
+<tr><th>Figure</th><th>Pattern</th><th>Mode</th><th>Rock</th><th>Rings</th><th>Recip</th><th>Radii</th><th>Other</th></tr>
+<tr><td>17</td><td>5</td><td>Rock</td><td>12</td><td>6</td><td></td><td></td><td>Line Space = 1.0 amp</td></tr>
+<tr><td>18</td><td>5</td><td>Recip</td><td></td><td></td><td>6</td><td>12</td><td>Line Space = 1.0 amp</td></tr>
+<tr><td>19</td><td>5</td><td>Rock</td><td>12</td><td>6</td><td></td><td></td><td>Line Space = 1.0amp, Pattern Space = 1.0amp</td></tr>
+<tr><td>20</td><td>5</td><td>Recip</td><td></td><td></td><td>6</td><td>12</td><td>Line Space = 1.0amp, Pattern Space = 1.0amp</td></tr>
 </table>
 
-<table class="grid"><tr><td><strong><span class="c-size" style="font-size: 144%">Rocking</span></strong></td><td><strong><span class="c-size" style="font-size: 144%">Reciprocation</span></strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-17.png"><img alt="" src="../assets/images/wiki/Figure-17.png"/></a></td><td><a href="../assets/images/wiki/Figure-18.png"><img alt="" src="../assets/images/wiki/Figure-18.png"/></a></td></tr>
-<tr><td><strong>Figure 17</strong></td><td><strong>Figure 18</strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-19.png"><img alt="" src="../assets/images/wiki/Figure-19.png"/></a></td><td><a href="../assets/images/wiki/Figure-20.png"><img alt="" src="../assets/images/wiki/Figure-20.png"/></a></td></tr>
-<tr><td><strong>Figure 19</strong></td><td><strong>Figure 20</strong></td></tr>
+<table class="grid pair">
+<tr><th>Rocking</th><th>Reciprocation</th></tr>
+<tr><td><a href="../assets/images/wiki/Figure-17.png"><img alt="Figure 17" loading="lazy" src="../assets/images/wiki/Figure-17.png"/></a><br/><strong>Figure 17</strong></td><td><a href="../assets/images/wiki/Figure-18.png"><img alt="Figure 18" loading="lazy" src="../assets/images/wiki/Figure-18.png"/></a><br/><strong>Figure 18</strong></td></tr>
+<tr><td><a href="../assets/images/wiki/Figure-19.png"><img alt="Figure 19" loading="lazy" src="../assets/images/wiki/Figure-19.png"/></a><br/><strong>Figure 19</strong></td><td><a href="../assets/images/wiki/Figure-20.png"><img alt="Figure 20" loading="lazy" src="../assets/images/wiki/Figure-20.png"/></a><br/><strong>Figure 20</strong></td></tr>
 </table>
 
 ### Pattern 6 (Barley Corn Like by Double Pass)
@@ -204,14 +204,15 @@ Pattern 6 is Pattern 1 repeated with the wave starts phased 180 pattern degrees.
 
 <span class="c-size" style="font-size: 120%"><strong>Table 6 Pattern 6 Parameters</strong></span>
 
-<table class="grid"><tr><td><strong>Figure</strong></td><td><strong>Pattern</strong></td><td><strong>Mode</strong></td><td><strong>Rock</strong></td><td><strong>Rings</strong></td><td><strong>Recip</strong></td><td><strong>Radii</strong></td><td><strong>Other</strong></td></tr>
-<tr><td>21</td><td>6</td><td>Rock</td><td>12</td><td>6</td><td> </td><td> </td><td> </td></tr>
-<tr><td>22</td><td>6</td><td>Recip</td><td> </td><td> </td><td>6</td><td>12</td><td> </td></tr>
+<table class="grid">
+<tr><th>Figure</th><th>Pattern</th><th>Mode</th><th>Rock</th><th>Rings</th><th>Recip</th><th>Radii</th><th>Other</th></tr>
+<tr><td>21</td><td>6</td><td>Rock</td><td>12</td><td>6</td><td></td><td></td><td></td></tr>
+<tr><td>22</td><td>6</td><td>Recip</td><td></td><td></td><td>6</td><td>12</td><td></td></tr>
 </table>
 
-<table class="grid"><tr><td><strong><span class="c-size" style="font-size: 144%">Rocking</span></strong></td><td><strong><span class="c-size" style="font-size: 144%">Reciprocation</span></strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-21.png"><img alt="" src="../assets/images/wiki/Figure-21.png"/></a></td><td><a href="../assets/images/wiki/Figure-22.png"><img alt="" src="../assets/images/wiki/Figure-22.png"/></a></td></tr>
-<tr><td><strong>Figure 21</strong></td><td><strong>Figure 22</strong></td></tr>
+<table class="grid pair">
+<tr><th>Rocking</th><th>Reciprocation</th></tr>
+<tr><td><a href="../assets/images/wiki/Figure-21.png"><img alt="Figure 21" loading="lazy" src="../assets/images/wiki/Figure-21.png"/></a><br/><strong>Figure 21</strong></td><td><a href="../assets/images/wiki/Figure-22.png"><img alt="Figure 22" loading="lazy" src="../assets/images/wiki/Figure-22.png"/></a><br/><strong>Figure 22</strong></td></tr>
 </table>
 
 ### Pattern 7 (Chevron Appearance from Equal Phasing Between Rows and Reverse)
@@ -220,18 +221,18 @@ This pattern is a set number of equal phase adjustments between waves followed b
 
 <span class="c-size" style="font-size: 120%"><strong>Table 7 Pattern 7 Parameters</strong></span>
 
-<table class="grid"><tr><td><strong>Figure</strong></td><td><strong>Pattern</strong></td><td><strong>Mode</strong></td><td><strong>Rock</strong></td><td><strong>Rings</strong></td><td><strong>Recip</strong></td><td><strong>Radii</strong></td><td><strong>Other</strong></td></tr>
-<tr><td>23</td><td>7</td><td>Rock</td><td>12</td><td>14</td><td> </td><td> </td><td>Group = 6, Phase = .4WL/Ring</td></tr>
-<tr><td>24</td><td>7</td><td>Recip</td><td> </td><td> </td><td>14</td><td>12</td><td>Group = 6, Phase = 4WL/Radii</td></tr>
-<tr><td>25</td><td>7</td><td>Rock</td><td>12</td><td>14</td><td> </td><td> </td><td>Group = 6, Phase = 7/12WL/Ring</td></tr>
-<tr><td>26</td><td>7</td><td>Recip</td><td> </td><td> </td><td>6</td><td>12</td><td>Group = 6, Phase = 7/12 WL/Radii</td></tr>
+<table class="grid">
+<tr><th>Figure</th><th>Pattern</th><th>Mode</th><th>Rock</th><th>Rings</th><th>Recip</th><th>Radii</th><th>Other</th></tr>
+<tr><td>23</td><td>7</td><td>Rock</td><td>12</td><td>14</td><td></td><td></td><td>Group = 6, Phase = .4WL/Ring</td></tr>
+<tr><td>24</td><td>7</td><td>Recip</td><td></td><td></td><td>14</td><td>12</td><td>Group = 6, Phase = 4WL/Radii</td></tr>
+<tr><td>25</td><td>7</td><td>Rock</td><td>12</td><td>14</td><td></td><td></td><td>Group = 6, Phase = 7/12WL/Ring</td></tr>
+<tr><td>26</td><td>7</td><td>Recip</td><td></td><td></td><td>6</td><td>12</td><td>Group = 6, Phase = 7/12 WL/Radii</td></tr>
 </table>
 
-<table class="grid"><tr><td><strong><span class="c-size" style="font-size: 144%">Rocking</span></strong></td><td><strong><span class="c-size" style="font-size: 144%">Reciprocation</span></strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-23.png"><img alt="" src="../assets/images/wiki/Figure-23.png"/></a></td><td><a href="../assets/images/wiki/Figure-24.png"><img alt="" src="../assets/images/wiki/Figure-24.png"/></a></td></tr>
-<tr><td><strong>Figure 23</strong></td><td><strong>Figure 24</strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-25.png"><img alt="" src="../assets/images/wiki/Figure-25.png"/></a></td><td><a href="../assets/images/wiki/Figure-26.png"><img alt="" src="../assets/images/wiki/Figure-26.png"/></a></td></tr>
-<tr><td><strong>Figure 25</strong></td><td><strong>Figure 26</strong></td></tr>
+<table class="grid pair">
+<tr><th>Rocking</th><th>Reciprocation</th></tr>
+<tr><td><a href="../assets/images/wiki/Figure-23.png"><img alt="Figure 23" loading="lazy" src="../assets/images/wiki/Figure-23.png"/></a><br/><strong>Figure 23</strong></td><td><a href="../assets/images/wiki/Figure-24.png"><img alt="Figure 24" loading="lazy" src="../assets/images/wiki/Figure-24.png"/></a><br/><strong>Figure 24</strong></td></tr>
+<tr><td><a href="../assets/images/wiki/Figure-25.png"><img alt="Figure 25" loading="lazy" src="../assets/images/wiki/Figure-25.png"/></a><br/><strong>Figure 25</strong></td><td><a href="../assets/images/wiki/Figure-26.png"><img alt="Figure 26" loading="lazy" src="../assets/images/wiki/Figure-26.png"/></a><br/><strong>Figure 26</strong></td></tr>
 </table>
 
 ### Pattern 8 (Moiré Appearance from Sine Function Based Phasing Between Rows and Reverse)
@@ -240,18 +241,18 @@ As before with Patterns 3 and 4, there are several bases to adjust positions bet
 
 <span class="c-size" style="font-size: 120%"><strong>Table 8 Pattern 8 Parameters</strong></span>
 
-<table class="grid"><tr><td><strong>Figure</strong></td><td><strong>Pattern</strong></td><td><strong>Mode</strong></td><td><strong>Rock</strong></td><td><strong>Rings</strong></td><td><strong>Recip</strong></td><td><strong>Radii</strong></td><td><strong>Other</strong></td></tr>
-<tr><td>27</td><td>8</td><td>Rock</td><td>12</td><td>14</td><td> </td><td> </td><td>Group = 6, Phase = .4WL/Ring (average)</td></tr>
-<tr><td>28</td><td>8</td><td>Recip</td><td> </td><td> </td><td>6</td><td>12</td><td>Group = 6, Phase = .4WL/Radii (average)</td></tr>
-<tr><td>29</td><td>8</td><td>Rock</td><td>12</td><td>14</td><td> </td><td> </td><td>Group = 6, Phase = 7/12 WL/ring (average)</td></tr>
-<tr><td>30</td><td>8</td><td>Recip</td><td> </td><td> </td><td>6</td><td>12</td><td>Group = 6, Phase = 7/12WL/Radii (average)</td></tr>
+<table class="grid">
+<tr><th>Figure</th><th>Pattern</th><th>Mode</th><th>Rock</th><th>Rings</th><th>Recip</th><th>Radii</th><th>Other</th></tr>
+<tr><td>27</td><td>8</td><td>Rock</td><td>12</td><td>14</td><td></td><td></td><td>Group = 6, Phase = .4WL/Ring (average)</td></tr>
+<tr><td>28</td><td>8</td><td>Recip</td><td></td><td></td><td>6</td><td>12</td><td>Group = 6, Phase = .4WL/Radii (average)</td></tr>
+<tr><td>29</td><td>8</td><td>Rock</td><td>12</td><td>14</td><td></td><td></td><td>Group = 6, Phase = 7/12 WL/ring (average)</td></tr>
+<tr><td>30</td><td>8</td><td>Recip</td><td></td><td></td><td>6</td><td>12</td><td>Group = 6, Phase = 7/12WL/Radii (average)</td></tr>
 </table>
 
-<table class="grid"><tr><td><strong><span class="c-size" style="font-size: 144%">Rocking</span></strong></td><td><strong><span class="c-size" style="font-size: 144%">Reciprocation</span></strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-27.png"><img alt="" src="../assets/images/wiki/Figure-27.png"/></a></td><td><a href="../assets/images/wiki/Figure-28.png"><img alt="" src="../assets/images/wiki/Figure-28.png"/></a></td></tr>
-<tr><td><strong>Figure 27</strong></td><td><strong>Figure 28</strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-29.png"><img alt="" src="../assets/images/wiki/Figure-29.png"/></a></td><td><a href="../assets/images/wiki/Figure-30.png"><img alt="" src="../assets/images/wiki/Figure-30.png"/></a></td></tr>
-<tr><td><strong>Figure 29</strong></td><td><strong>Figure 30</strong></td></tr>
+<table class="grid pair">
+<tr><th>Rocking</th><th>Reciprocation</th></tr>
+<tr><td><a href="../assets/images/wiki/Figure-27.png"><img alt="Figure 27" loading="lazy" src="../assets/images/wiki/Figure-27.png"/></a><br/><strong>Figure 27</strong></td><td><a href="../assets/images/wiki/Figure-28.png"><img alt="Figure 28" loading="lazy" src="../assets/images/wiki/Figure-28.png"/></a><br/><strong>Figure 28</strong></td></tr>
+<tr><td><a href="../assets/images/wiki/Figure-29.png"><img alt="Figure 29" loading="lazy" src="../assets/images/wiki/Figure-29.png"/></a><br/><strong>Figure 29</strong></td><td><a href="../assets/images/wiki/Figure-30.png"><img alt="Figure 30" loading="lazy" src="../assets/images/wiki/Figure-30.png"/></a><br/><strong>Figure 30</strong></td></tr>
 </table>
 
 ### Pattern 9 (Stacked Waves)
@@ -262,30 +263,27 @@ The final variation is two changes to the baseline figure; increasing amplitude 
 
 <span class="c-size" style="font-size: 120%"><strong>Table 9 Pattern 9 Parameters</strong></span>
 
-<table class="grid"><tr><td><strong>Figure</strong></td><td><strong>Pattern</strong></td><td><strong>Mode</strong></td><td><strong>Rock</strong></td><td><strong>Rings</strong></td><td><strong>Recip</strong></td><td><strong>Radii</strong></td><td><strong>Other</strong></td></tr>
-<tr><td>31</td><td>9</td><td>Rock</td><td>12</td><td>6</td><td> </td><td> </td><td> </td></tr>
-<tr><td>32</td><td>9</td><td>Recip</td><td> </td><td> </td><td>6</td><td>12</td><td> </td></tr>
-<tr><td>33</td><td>9</td><td>Rock</td><td>12</td><td>6</td><td> </td><td> </td><td>Amp = 125%</td></tr>
-<tr><td>34</td><td>9</td><td>Recip</td><td> </td><td> </td><td>6</td><td>12</td><td>Amp = 125%</td></tr>
-<tr><td>35</td><td>9</td><td>Rock</td><td>12</td><td>6</td><td> </td><td> </td><td>Phase = 360 Deg Total</td></tr>
-<tr><td>36</td><td>9</td><td>Recip</td><td> </td><td> </td><td>6</td><td>12</td><td>Phase = 360 Deg Total</td></tr>
-<tr><td>37</td><td>9</td><td>Rock</td><td>12</td><td>6</td><td> </td><td> </td><td>Amp = 125%, Phase = 360 Deg Total</td></tr>
-<tr><td>38</td><td>9</td><td>Recip</td><td> </td><td> </td><td>6</td><td>12</td><td>Amp = 125%, Phase = 360 Deg Total</td></tr>
-<tr><td>39</td><td>9</td><td>Rock</td><td>12</td><td>3</td><td> </td><td> </td><td>Amp = 150%, Phase = 360 Deg Total</td></tr>
-<tr><td>40</td><td>9</td><td>Recip</td><td> </td><td> </td><td>3</td><td>12</td><td>Ampl = 150%, Phase= 360 Deg Total</td></tr>
+<table class="grid">
+<tr><th>Figure</th><th>Pattern</th><th>Mode</th><th>Rock</th><th>Rings</th><th>Recip</th><th>Radii</th><th>Other</th></tr>
+<tr><td>31</td><td>9</td><td>Rock</td><td>12</td><td>6</td><td></td><td></td><td></td></tr>
+<tr><td>32</td><td>9</td><td>Recip</td><td></td><td></td><td>6</td><td>12</td><td></td></tr>
+<tr><td>33</td><td>9</td><td>Rock</td><td>12</td><td>6</td><td></td><td></td><td>Amp = 125%</td></tr>
+<tr><td>34</td><td>9</td><td>Recip</td><td></td><td></td><td>6</td><td>12</td><td>Amp = 125%</td></tr>
+<tr><td>35</td><td>9</td><td>Rock</td><td>12</td><td>6</td><td></td><td></td><td>Phase = 360 Deg Total</td></tr>
+<tr><td>36</td><td>9</td><td>Recip</td><td></td><td></td><td>6</td><td>12</td><td>Phase = 360 Deg Total</td></tr>
+<tr><td>37</td><td>9</td><td>Rock</td><td>12</td><td>6</td><td></td><td></td><td>Amp = 125%, Phase = 360 Deg Total</td></tr>
+<tr><td>38</td><td>9</td><td>Recip</td><td></td><td></td><td>6</td><td>12</td><td>Amp = 125%, Phase = 360 Deg Total</td></tr>
+<tr><td>39</td><td>9</td><td>Rock</td><td>12</td><td>3</td><td></td><td></td><td>Amp = 150%, Phase = 360 Deg Total</td></tr>
+<tr><td>40</td><td>9</td><td>Recip</td><td></td><td></td><td>3</td><td>12</td><td>Ampl = 150%, Phase= 360 Deg Total</td></tr>
 </table>
 
-<table class="grid"><tr><td><strong><span class="c-size" style="font-size: 144%">Rocking</span></strong></td><td><strong><span class="c-size" style="font-size: 144%">Reciprocation</span></strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-31.png"><img alt="" src="../assets/images/wiki/Figure-31.png"/></a></td><td><a href="../assets/images/wiki/Figure-32.png"><img alt="" src="../assets/images/wiki/Figure-32.png"/></a></td></tr>
-<tr><td><strong>Figure 31</strong></td><td><strong>Figure 32</strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-33.png"><img alt="" src="../assets/images/wiki/Figure-33.png"/></a></td><td><a href="../assets/images/wiki/Figure-34.png"><img alt="" src="../assets/images/wiki/Figure-34.png"/></a></td></tr>
-<tr><td><strong>Figure 33</strong></td><td><strong>Figure 34</strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-35.png"><img alt="" src="../assets/images/wiki/Figure-35.png"/></a></td><td><a href="../assets/images/wiki/Figure-36.png"><img alt="" src="../assets/images/wiki/Figure-36.png"/></a></td></tr>
-<tr><td><strong>Figure 35</strong></td><td><strong>Figure 36</strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-37.png"><img alt="" src="../assets/images/wiki/Figure-37.png"/></a></td><td><a href="../assets/images/wiki/Figure-38.png"><img alt="" src="../assets/images/wiki/Figure-38.png"/></a></td></tr>
-<tr><td><strong>Figure 37</strong></td><td><strong>Figure 38</strong></td></tr>
-<tr><td><a href="../assets/images/wiki/Figure-39.png"><img alt="" src="../assets/images/wiki/Figure-39.png"/></a></td><td><a href="../assets/images/wiki/Figure-40.png"><img alt="" src="../assets/images/wiki/Figure-40.png"/></a></td></tr>
-<tr><td><strong>Figure 39</strong></td><td><strong>Figure 40</strong></td></tr>
+<table class="grid pair">
+<tr><th>Rocking</th><th>Reciprocation</th></tr>
+<tr><td><a href="../assets/images/wiki/Figure-31.png"><img alt="Figure 31" loading="lazy" src="../assets/images/wiki/Figure-31.png"/></a><br/><strong>Figure 31</strong></td><td><a href="../assets/images/wiki/Figure-32.png"><img alt="Figure 32" loading="lazy" src="../assets/images/wiki/Figure-32.png"/></a><br/><strong>Figure 32</strong></td></tr>
+<tr><td><a href="../assets/images/wiki/Figure-33.png"><img alt="Figure 33" loading="lazy" src="../assets/images/wiki/Figure-33.png"/></a><br/><strong>Figure 33</strong></td><td><a href="../assets/images/wiki/Figure-34.png"><img alt="Figure 34" loading="lazy" src="../assets/images/wiki/Figure-34.png"/></a><br/><strong>Figure 34</strong></td></tr>
+<tr><td><a href="../assets/images/wiki/Figure-35.png"><img alt="Figure 35" loading="lazy" src="../assets/images/wiki/Figure-35.png"/></a><br/><strong>Figure 35</strong></td><td><a href="../assets/images/wiki/Figure-36.png"><img alt="Figure 36" loading="lazy" src="../assets/images/wiki/Figure-36.png"/></a><br/><strong>Figure 36</strong></td></tr>
+<tr><td><a href="../assets/images/wiki/Figure-37.png"><img alt="Figure 37" loading="lazy" src="../assets/images/wiki/Figure-37.png"/></a><br/><strong>Figure 37</strong></td><td><a href="../assets/images/wiki/Figure-38.png"><img alt="Figure 38" loading="lazy" src="../assets/images/wiki/Figure-38.png"/></a><br/><strong>Figure 38</strong></td></tr>
+<tr><td><a href="../assets/images/wiki/Figure-39.png"><img alt="Figure 39" loading="lazy" src="../assets/images/wiki/Figure-39.png"/></a><br/><strong>Figure 39</strong></td><td><a href="../assets/images/wiki/Figure-40.png"><img alt="Figure 40" loading="lazy" src="../assets/images/wiki/Figure-40.png"/></a><br/><strong>Figure 40</strong></td></tr>
 </table>
 
 ### Conclusions

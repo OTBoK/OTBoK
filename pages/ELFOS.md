@@ -20,52 +20,11 @@ This system was developed to
 
 ELFOS versions are outlined below.
 
-<table class="grid"><tr><td>
-<p><span class="c-white"> <strong>Version</strong></span>
-</p></td><td>
-<p><span class="c-white"> <strong>Spindle</strong></span>
-</p></td><td>
-<p><span class="c-white"> <strong>X Axis</strong></span>
-</p></td><td>
-<p><span class="c-white"> <strong>Y Axis</strong></span>
-</p></td><td>
-<p><span class="c-white"> <strong>B Axis</strong></span>
-</p></td><td>
-<p><span class="c-white"> <strong>M3 Axis</strong><sup><small>1</small></sup></span>
-</p></td><td>
-<p><span class="c-white"> <strong>M4 Axis</strong><sup><small>2</small></sup></span>
-</p></td><td>
-<p><span class="c-white"> <strong>Comments</strong></span>
-</p></td></tr><tr><td>
-<p><strong><span class="c-size" style="font-size: 120%">2</span></strong>
-</p></td><td>
-<p><strong><span class="c-size" style="font-size: 144%">✓</span></strong>
-</p></td><td>
-<p><strong><span class="c-size" style="font-size: 144%">✓</span></strong>
-</p></td><td>
-<p><strong><span class="c-size" style="font-size: 144%">✓</span></strong>
-</p></td><td>
-<p><strong><span class="c-size" style="font-size: 144%">✓</span></strong>
-</p></td><td>
-</td><td>
-</td><td>
-<p>Version 2 has been deprecated.  Upgrading to version 3 is recommended.
-</p></td></tr><tr><td>
-<p><strong><span class="c-size" style="font-size: 120%">3</span></strong>
-</p></td><td>
-<p><strong><span class="c-size" style="font-size: 144%">✓</span></strong>
-</p></td><td>
-<p><strong><span class="c-size" style="font-size: 144%">✓</span></strong>
-</p></td><td>
-<p><strong><span class="c-size" style="font-size: 144%">✓</span></strong>
-</p></td><td>
-</td><td>
-<p><strong><span class="c-size" style="font-size: 144%">✓</span></strong>
-</p></td><td>
-<p><strong><span class="c-size" style="font-size: 144%">✓</span></strong>
-</p></td><td>
-<p> 
-</p></td></tr></table>
+<table class="grid">
+<tr><th>Version</th><th>Spindle</th><th>X Axis</th><th>Y Axis</th><th>B Axis</th><th>M3 Axis<sup><small>1</small></sup></th><th>M4 Axis<sup><small>2</small></sup></th><th>Comments</th></tr>
+<tr><td><strong>2</strong></td><td><strong>✓</strong></td><td><strong>✓</strong></td><td><strong>✓</strong></td><td><strong>✓</strong></td><td></td><td></td><td>Version 2 has been deprecated.  Upgrading to version 3 is recommended.</td></tr>
+<tr><td><strong>3</strong></td><td><strong>✓</strong></td><td><strong>✓</strong></td><td><strong>✓</strong></td><td></td><td><strong>✓</strong></td><td><strong>✓</strong></td><td></td></tr>
+</table>
 
 **<u>Notes</u>:**
 
@@ -89,19 +48,22 @@ The on-line manual also includes instructions for topics like
 
 The system is comprised of these key components:
 
-<table class="layout"><tr><td colspan="3">
-<p> <span class="c-size" style="font-size: 173%"><strong>1</strong></span>
-</p><figure class="frame right" style="width: 300px"><img alt="Nextion Human Machine Interface in 3D-Printed Case" loading="lazy" src="../assets/images/wiki/NextionInCase.png"/><figcaption><strong>Nextion Human Machine Interface<br class="clearboth"/>in 3D-Printed Case</strong></figcaption></figure>
+### 1. Nextion Display
+{: style="clear: both"}
+
+<div>
+<figure class="frame right" style="width: 300px"><img alt="Nextion Human Machine Interface in 3D-Printed Case" loading="lazy" src="../assets/images/wiki/NextionInCase.png"/><figcaption><strong>Nextion Human Machine Interface<br/>in 3D-Printed Case</strong></figcaption></figure>
 <p>A <a href="../Nextion/">Nextion Human Machine Interface</a> touch screen which is the manner by which the artist interacts with the system.  Ed's software includes the screen configurations for the Nextion display.
 </p>
 <p>This display is often-times many feet away from the rest of the system, tethered by a single cable.  Ed has developed a 3D-printed case for both the 4.3" and the 7" displays, and the 3D printing designs are on his GitHub page.
-</p></td></tr><tr><td>
+</p>
+</div>
 
-</td><td>
-<p> 
-</p></td></tr><tr><td colspan="3">
-<p> <span class="c-size" style="font-size: 173%"><strong>2</strong></span>
-</p><figure class="frame right" style="width: 200px"><img alt="Teensy Microcontroller on 5-axis PCB" loading="lazy" src="../assets/images/wiki/TeensyOnPCBv3.png"/><figcaption><strong>Teensy Microcontroller <br class="clearboth"/>on 5-axis PCB</strong></figcaption></figure>
+### 2. Teensy Microcontroller
+{: style="clear: both"}
+
+<div>
+<figure class="frame right" style="width: 200px"><img alt="Teensy Microcontroller on 5-axis PCB" loading="lazy" src="../assets/images/wiki/TeensyOnPCBv3.png"/><figcaption><strong>Teensy Microcontroller <br/>on 5-axis PCB</strong></figcaption></figure>
 <p>A <a href="../TeensyMicrocontroller/">Teensy Microcontroller</a> is used to perform the actions selected by the user on the Nextion display.  It performed the real-time computation to synchronize all the movement on the selected axes (AKA, stepper motors).  Ed's software includes all the programming necessary for this.
 </p>
 <figure class="frame left" style="width: 200px"><img alt="Teensy Microcontroller" loading="lazy" src="../assets/images/wiki/Teensy35.png"/><figcaption><strong>Teensy Microcontroller</strong></figcaption></figure>
@@ -109,20 +71,21 @@ The system is comprised of these key components:
 </p>
 <p>These Teensy microcontrollers are supported by ELFOS:
 </p>
+</div>
 
-<table class="grid"><tr><td><strong>Microcontroller</strong></td><td><strong>Comments</strong></td><td><strong>Supports</strong></td><td><strong>Limitations</strong></td></tr>
-<tr><td><strong>Teensy 3.2</strong></td><td>This microcontroller is fundamentally the same as a 3.5</td><td>5 axes</td><td>This microcontroller does not have enough pins to support use of limit switches, a cutoff switch, nor an <a href="https://elfos.colvintools.com/Config-More-Auxillary-Pin.html">auxiliary pin</a>.  It can only run ELFOS up to version 3.0.5.  Also, it is no longer being made, so it is relatively hard to find.</td></tr>
-<tr><td><strong>Teensy 3.5</strong></td><td>This is the standard microcontroller which was used by most</td><td>5 axes</td><td>It is no longer being made, so it is hard to find.</td></tr>
-<tr><td><strong>Teensy 3.6</strong></td><td>This microcontroller is faster than the 3.5</td><td>5 axes</td><td>This microcontroller is more sensitive to voltage spikes than the 3.5.  Also, it is no longer being made, so it is hard to find.</td></tr>
-<tr><td><strong>Teensy 4.1</strong></td><td>Supported from ELFOS version 3.1.4</td><td>5 axes</td><td></td></tr>
+<table class="grid">
+<tr><th>Microcontroller</th><th>Comments</th><th>Supports</th><th>Limitations</th></tr>
+<tr><th>Teensy 3.2</th><td>This microcontroller is fundamentally the same as a 3.5</td><td>5 axes</td><td>This microcontroller does not have enough pins to support use of limit switches, a cutoff switch, nor an <a href="https://elfos.colvintools.com/Config-More-Auxillary-Pin.html">auxiliary pin</a>.  It can only run ELFOS up to version 3.0.5.  Also, it is no longer being made, so it is relatively hard to find.</td></tr>
+<tr><th>Teensy 3.5</th><td>This is the standard microcontroller which was used by most</td><td>5 axes</td><td>It is no longer being made, so it is hard to find.</td></tr>
+<tr><th>Teensy 3.6</th><td>This microcontroller is faster than the 3.5</td><td>5 axes</td><td>This microcontroller is more sensitive to voltage spikes than the 3.5.  Also, it is no longer being made, so it is hard to find.</td></tr>
+<tr><th>Teensy 4.1</th><td>Supported from ELFOS version 3.1.4</td><td>5 axes</td><td></td></tr>
 </table>
-</td></tr><tr><td>
 
-</td><td>
-<p> 
-</p></td></tr><tr><td colspan="3">
-<p> <span class="c-size" style="font-size: 173%"><strong>3</strong></span>
-</p><figure class="frame right" style="width: 150px"><img alt="DM542T Stepper Driver" loading="lazy" src="../assets/images/wiki/DM542T.png"/><figcaption><strong>DM542T Stepper Driver</strong></figcaption></figure>
+### 3. Stepper Drivers
+{: style="clear: both"}
+
+<div>
+<figure class="frame right" style="width: 150px"><img alt="DM542T Stepper Driver" loading="lazy" src="../assets/images/wiki/DM542T.png"/><figcaption><strong>DM542T Stepper Driver</strong></figcaption></figure>
 <p>Each stepper motor is connected to a stepper driver.  The one typically used is either:
 <ol>
 <li>StepperOnline DM542T which can accommodate a lot of options with only changes to DIP switch settings.</li>
@@ -131,7 +94,8 @@ The system is comprised of these key components:
 </ol>
 </p>
 <p>A separate driver is needed for the spindle and for each axis.
-</p></td></tr></table>
+</p>
+</div>
 
 ## Notes on making one
 

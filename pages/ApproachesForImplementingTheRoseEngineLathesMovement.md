@@ -11,18 +11,21 @@ There are a number of approaches that could be taken to achieve ornamental turni
 
 ### Index of Approaches
 
-<table class="layout"><tr><td>
-<p><strong>Object</strong> moves (rocks or pumps &amp; rotates<br/><strong>Cutter</strong> stays fixed
+<div class="two-cols"><div>
+<p><strong>Object</strong> moves (rocks or pumps) &amp; rotates<br/><strong>Cutter</strong> stays fixed
 </p>
 <ul><li><a href="#Traditional">Traditional Approach</a>
 </li><li><a href="#Coers">Richard Coers' Approach</a>
 </li><li><a href="#Tallack">Rod Tallack's Approach</a>
-</li></ul></td><td>
-<p><strong>Cutter</strong> moves (rocks or pumps<br/><strong>Objects</strong> stays fixed &amp; rotates
+</li></ul>
+</div>
+<div>
+<p><strong>Cutter</strong> moves (rocks or pumps)<br/><strong>Object</strong> stays fixed &amp; rotates
 </p>
 <ul><li><a href="#PaulCler">Paul Cler's Approach</a>
 </li><li><a href="#ComputerAssisted">Computer-assisted Approach</a>
-</li></ul></td></tr></table>
+</li></ul>
+</div></div>
 
 There are certainly exceptions to these, but these are good starting points for discussion.
 
@@ -53,19 +56,20 @@ This [YouTube video](https://youtu.be/5PHrgVhpDUQ) shows all these things happen
 
 The [MDF Rose Engine](https://rogueturner.com/mdf-rose-engine.html) was designed by Jon Magill, and uses the traditional approach. The first designs did not make pumping motions; however I believe he has added that functionality in later designs. Others have also come up with designs to achieve this in different ways (see also, the YouTube video of [Pat Miller's design](https://youtu.be/36N9HJjr5ug)).
 
-<table class="layout halves"><tr><td>
-<p><strong>Advantages</strong>
-</p></td><td>
-<p><strong>Disadvantages</strong>
-</p></td></tr><tr><td>
+<div class="two-cols"><div>
+<p><strong>Advantages</strong></p>
 <ol><li>This style of machine is widely used, and there are loads more people who can help a new person get started.
 </li><li>If you are considering whether you want to pursue this hobby, this can be a great way to get started.  The design is well documented, and easy to follow.  also, the investment is not high, and the parts can be resold if the artist choses to abandon this craft.
-</li></ol></td><td>
+</li></ol>
+</div>
+<div>
+<p><strong>Disadvantages</strong></p>
 <ol><li>Depending on what the artist wants to do, the design may have to be started on a traditional lathe (or finished there), and moved to an ornamental lathe.
 <ul><li>These movements allow for the introduction of error.
 </li><li>The amount of error could be small enough that it won't matter.
 </li><li>Error introduction can be minimized by holding the chuck in the lathe via a Morse taper adapter (held in held into place with a draw bar) or a <a href="../ColletChuck/">collet chuck</a>.
-</li></ul></li></ol></td></tr></table>
+</li></ul></li></ol>
+</div></div>
 
 ## Richard Coers' Approach {#Coers}
 
@@ -87,20 +91,21 @@ Videos of my first rose engine lathe in operation are below.
 * [RoseEngine1](https://youtu.be/s_RHcwzfMLg)
 * [RoseEngine3](https://youtu.be/3PAF1XRYJk4)
 
-<table class="layout halves"><tr><td>
-<p><strong>Advantages</strong>
-</p></td><td>
-<p><strong>Disadvantages</strong>
-</p></td></tr><tr><td>
+<div class="two-cols"><div>
+<p><strong>Advantages</strong></p>
 <ol><li>If you are considering whether you want to pursue this hobby, this is a way to get started. The investment is not high.
 </li><li>This approach reuses older machines (which you may have sitting around, taking up space, or just something on which you stub your foot).
-</li></ol></td><td>
+</li></ol>
+</div>
+<div>
+<p><strong>Disadvantages</strong></p>
 <ol><li>The midi lathe is <strong><u><em>much heavier</em></u></strong> than a typical rose engine lathe's headstock, and needs quite a bit of work to stabilize it's motion.  This is a pretty significant design consideration.
 </li><li>This lathe cannot be modified to accommodate a pumping motion.
 </li><li>This lathe also takes up quite a bit of space; far more than many other options.
 </li><li>Each of these machines is a one-off, and the craftsman or craftswoman who wants one will have to build their own.
 </li><li>There is not a large community of people to help if you get into problems.  (The ornamental turning community is pretty small already, but one-offs like this provide for an even smaller community.)
-</li></ol></td></tr></table>
+</li></ol>
+</div></div>
 
 <span class="c-red"> <strong><u>Update</u></strong> :  I have abandoned this approach, and built an MDF rose engine lathe.  There are a number of reasons, but suffice it to say, the user community for MDF lathes makes the change worthwhile.</span>
 
@@ -114,16 +119,17 @@ He wrote a book about it titled, [Woodturning : Another Dimension](https://www.a
 
 Rod had a YouTube video showing his lathe in action; however I cannot find it anymore. I watch this thing working and think, something must surely be falling apart soon. But, I've corresponded with him, and he assures me the machine is quite stable.
 
-<table class="layout halves"><tr><td>
-<p><strong>Advantages</strong>
-</p></td><td>
-<p><strong>Disadvantages</strong>
-</p></td></tr><tr><td>
+<div class="two-cols"><div>
+<p><strong>Advantages</strong></p>
 <ol><li>The system is really fast, compared to more traditional means.  I read that his system could make a new object in 45 minutes !
-</li></ol></td><td>
+</li></ol>
+</div>
+<div>
+<p><strong>Disadvantages</strong></p>
 <ol><li>The machine is a one-off, and the artist who wants one will have to build his own (or contract it through a machine shop).
 </li><li>There are limits to what can be made on this system.
-</li></ol></td></tr></table>
+</li></ol>
+</div></div>
 
 ## Paul Cler's Approach {#PaulCler}
 
@@ -151,19 +157,20 @@ This [YouTube video](https://youtu.be/D7KsfLKJoBk) from cbwim implements such Cl
 
 This [YouTube video](https://youtu.be/KyMAn3FiFIA?si=gVjofhGasYNeSD-Q) from Lignolathe also implements such Cler's approach. That channel has a few other videos worth reviewing if you are going to pursue this path.
 
-<table class="layout halves"><tr><td>
-<p><strong>Advantages</strong>
-</p></td><td>
-<p><strong>Disadvantages</strong>
-</p></td></tr><tr><td>
+<div class="two-cols"><div>
+<p><strong>Advantages</strong></p>
 <ol><li>Adding a Paul Cler type chassis to a traditional lathe will allow the ornamental turner to :
 <ul><li>Make larger pieces.
 </li><li>Add the ornamental embellishments to a piece which was started on the same lathe as it was finished.  By not moving the piece between lathes, the ability for introducing error is minimized.
-</li></ul></li></ol></td><td>
+</li></ul></li></ol>
+</div>
+<div>
+<p><strong>Disadvantages</strong></p>
 <ol><li>The traditional lathe can't be used for other work until the object is finished.
 </li><li>There are more moving pieces, so preventive maintenance will be quite necessary.
 </li><li>There doesn't seem to be a large community of people to help if you get into problems.
-</li></ol></td></tr></table>
+</li></ol>
+</div></div>
 
 There is a good article where this approach was taken: "Elementary Geometric Turning" by Roger Malcomson and George Popplewell. *[The Society of Ornamental Turners](https://the-sot.org) Bulletin* 146, Spring, 2022, pg. 5
 
@@ -203,11 +210,8 @@ These videos show Bill and Dewey's lathes in use:
 
 Paul Paukstelis designed the [LatheEngraver](../LatheEngraver/) as a CNC-style system with the controls based around the very popular OctoPrint system used for years in 3D printing. This is currently available as an option for the ornamental turner wanting to pursue such an approach.
 
-<table class="layout halves"><tr><td>
-<p><strong>Advantages</strong>
-</p></td><td>
-<p><strong>Disadvantages</strong>
-</p></td></tr><tr><td>
+<div class="two-cols"><div>
+<p><strong>Advantages</strong></p>
 <ol><li>The ornamental turner can add the ornamental embellishments to a piece which was started on the same lathe as it was finished. By not moving the piece between lathes, the ability for introducing error is minimized.
 </li><li>Once this machine is up and running, it can be programmed to make a lot of the types of cuts that would have required expensive or complicated apparatuses.  These include :
 <ul><li><a href="../CurvilinearSlide/">Curvilinear Slide</a>
@@ -216,11 +220,15 @@ Paul Paukstelis designed the [LatheEngraver](../LatheEngraver/) as a CNC-style s
 <ul><li>3D printing (especially building your own 3D printers)
 </li><li><a href="https://www.arduino.cc">Arduino</a> and <a href="https://www.raspberrypi.org">Raspberry Pi</a>
 </li><li><a href="https://en.wikipedia.org/wiki/Numerical_control">CNC</a>, especially <a href="http://linuxcnc.org">LinuxCNC</a>
-</li></ul></li></ol></td><td>
+</li></ul></li></ol>
+</div>
+<div>
+<p><strong>Disadvantages</strong></p>
 <ol><li>This requires the user to maintain the computer systems.
 <ul><li>All equipment in the workshop requires preventive maintenance, but patching, software maintenance, etc. are all activities I'd rather leave at work. I want this to be a hobby I can enjoy.
 </li><li>Bill keeps his two computers networked together, but not connected to the Internet.  This helps with not having to always keep the systems up-to-date to prevent viruses or other problems.
 </li></ul></li><li>The technologies being used require constant vigilance to keep them operational. If a technology is abandoned by a vendor, the user will have to step back and find a new path to address the need.  As Bill notes on his site:
 <div class="indent"><em>Apple, Oracle, and Microsoft make changes faster than I can keep up with them. So now I'm only providing the compiled software package for the same version that I'm using on my own Mac computers in the shop.</em>
 </div></li><li>There doesn't seem to be a large community of people to help if you get into problems.  But possibly, with the growth of hobbyist use of <a href="https://www.arduino.cc">Arduino</a> and <a href="https://en.wikipedia.org/wiki/Numerical_control">CNC</a>, that may change.
-</li></ol></td></tr></table>
+</li></ol>
+</div></div>

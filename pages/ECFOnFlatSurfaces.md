@@ -21,15 +21,11 @@ That convention seems to be fairly fluid, and *barley corn* often gets applied t
 
 This document addresses cuts into a flat surface (e.g., the end of a piece). For a discussion of cuts into the side of a piece, see the article, [ECF on Round Surfaces](../ECFOnRoundSurfaces/).
 
-<table class="layout"><tr><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 200px; text-align: center;"> <a href="../assets/images/wiki/TurksHead1.jpg"><img alt="" src="../assets/images/wiki/TurksHead1.jpg"/></a></div>
-</td><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 200px; text-align: center;"> <a href="../assets/images/wiki/TurksHead2.jpg"><img alt="" src="../assets/images/wiki/TurksHead2.jpg"/></a></div>
-</td><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 200px; text-align: center;"> <a href="../assets/images/wiki/TurksHead3.jpg"><img alt="" src="../assets/images/wiki/TurksHead3.jpg"/></a></div>
-</td></tr><tr><td colspan="3">
-<p><strong>Turk's Head design cut into the head of a knob</strong><br/><small><em>Images courtesy <a href="https://www.instagram.com/s.a.hamann/">Spencer Hamann</a></em></small>
-</p></td></tr></table>
+<div class="figure-row beside"><figure class="frame" style="width: 165px"><a href="../assets/images/wiki/TurksHead1.jpg"><img alt="Turk's Head design cut into the head of a knob" loading="lazy" src="../assets/images/wiki/TurksHead1.jpg"/></a></figure>
+<figure class="frame" style="width: 165px"><a href="../assets/images/wiki/TurksHead2.jpg"><img alt="Turk's Head design cut into the head of a knob" loading="lazy" src="../assets/images/wiki/TurksHead2.jpg"/></a></figure>
+<figure class="frame" style="width: 165px"><a href="../assets/images/wiki/TurksHead3.jpg"><img alt="Turk's Head design cut into the head of a knob" loading="lazy" src="../assets/images/wiki/TurksHead3.jpg"/></a></figure></div>
+
+<p class="row-caption"><strong>Turk's Head design cut into the head of a knob</strong><br/><small><em>Images courtesy <a href="https://www.instagram.com/s.a.hamann/">Spencer Hamann</a></em></small></p>
 
 ## Additional examples of work
 
@@ -39,16 +35,9 @@ Spencer's design shown to the right is a turk's head cut into an old 78 rpm reco
 
 ## Notes on Cutting into the End of a Piece
 
-<table class="layout"><tr><td>
-<p><span class="c-size" style="font-size: 120%"><em>Figure 1</em></span><br class="clearboth"/>
-</p><figure class="frame center" style="width: 245px"><a href="../assets/images/wiki/ECF-BarleyCorn1.png"><img alt="Circles with no overlap" loading="lazy" src="../assets/images/wiki/ECF-BarleyCorn1.png"/></a><figcaption><strong>Circles with no overlap</strong></figcaption></figure>
-</td></tr><tr><td>
-<p><span class="c-size" style="font-size: 120%"><em>Figure 2</em></span><br class="clearboth"/>
-</p><figure class="frame center" style="width: 245px"><a href="../assets/images/wiki/ECF-BarleyCorn2.png"><img alt="Circles with 50% overlap" loading="lazy" src="../assets/images/wiki/ECF-BarleyCorn2.png"/></a><figcaption><strong>Circles with 50% overlap</strong></figcaption></figure>
-</td></tr><tr><td>
-<p><span class="c-size" style="font-size: 120%"><em>Figure 3</em></span><br class="clearboth"/>
-</p><figure class="frame center" style="width: 245px"><a href="../assets/images/wiki/ECF-BarleyCorn3.png"><img alt="Circles with 75% overlap" loading="lazy" src="../assets/images/wiki/ECF-BarleyCorn3.png"/></a><figcaption><strong>Circles with 75% overlap</strong></figcaption></figure>
-</td></tr></table>
+<div class="figure-row"><figure class="frame" style="width: 245px"><a href="../assets/images/wiki/ECF-BarleyCorn1.png"><img alt="Circles with no overlap" loading="lazy" src="../assets/images/wiki/ECF-BarleyCorn1.png"/></a><figcaption><em>Figure 1</em><br/><strong>Circles with no overlap</strong></figcaption></figure>
+<figure class="frame" style="width: 245px"><a href="../assets/images/wiki/ECF-BarleyCorn2.png"><img alt="Circles with 50% overlap" loading="lazy" src="../assets/images/wiki/ECF-BarleyCorn2.png"/></a><figcaption><em>Figure 2</em><br/><strong>Circles with 50% overlap</strong></figcaption></figure>
+<figure class="frame" style="width: 245px"><a href="../assets/images/wiki/ECF-BarleyCorn3.png"><img alt="Circles with 75% overlap" loading="lazy" src="../assets/images/wiki/ECF-BarleyCorn3.png"/></a><figcaption><em>Figure 3</em><br/><strong>Circles with 75% overlap</strong></figcaption></figure></div>
 
 The considerations which factor into the design delivered include:
 
@@ -62,7 +51,7 @@ The number of circles can be fewer if a variegated (or interrupted) pattern is u
 
 When the circles have radii smaller than the radius of the piece, it will look like the example above on the left. **BarleyCorn** is the term typically used for this.
 
-The number of circles can be such that they overlap rather than simply being adjacent to each other. Two examples of such overlap are shown to the right.
+The number of circles can be such that they overlap rather than simply being adjacent to each other. Two examples of such overlap are shown above.
 
 Spacing of the cuts can also be used to give nice artistic effects. When they are close together, the artist can skip the making of a cut every so often (e.g., every 5th one) to give a nice effect. This is called an **interrupted pattern**, and is most commonly seen when cutting on the end of an object.
 
@@ -82,24 +71,11 @@ Bill Ooms put together a spreadsheet for making the calculations. This and more 
 
 This web-based calculator is also available on the MDF Rose Engine 2.0 manual for ELFOS: [Turk's head calculator](https://elfos.colvintools.com/Activity-TurksHead.html).
 
-<table class="layout"><tr><td>
-<p><span class="c-size" style="font-size: 120%"><em>Figure 5</em></span><br class="clearboth"/>
-</p><figure class="frame center" style="width: 150px"><a href="../assets/images/wiki/ECF-TH-25pctOverlap.png"><img alt="ECF Cut Diameter &lt; ½ Pattern Diameter" loading="lazy" src="../assets/images/wiki/ECF-TH-25pctOverlap.png"/></a><figcaption><strong>ECF Cut Diameter</strong><br/><strong>&lt; ½ Pattern</strong><br/><strong>Diameter</strong></figcaption></figure>
-</td><td>
-<p><span class="c-size" style="font-size: 120%"><em>Figure 6</em></span><br class="clearboth"/>
-</p><figure class="frame center" style="width: 150px"><a href="../assets/images/wiki/ECF-1-TurksHead.png"><img alt="ECF Cut Diameter = ½ Pattern Diameter" loading="lazy" src="../assets/images/wiki/ECF-1-TurksHead.png"/></a><figcaption><strong>ECF Cut Diameter</strong><br/><strong>= ½ Pattern</strong><br/><strong>Diameter</strong></figcaption></figure>
-</td><td>
-<p><span class="c-size" style="font-size: 120%"><em>Figure 7</em></span><br class="clearboth"/>
-</p><figure class="frame center" style="width: 150px"><a href="../assets/images/wiki/ECF-3-TurksHead.png"><img alt="ECF Cut Diameter &gt; ½ Pattern Diameter" loading="lazy" src="../assets/images/wiki/ECF-3-TurksHead.png"/></a><figcaption><strong>ECF Cut Diameter</strong><br/><strong>&gt; ½ Pattern</strong><br/><strong>Diameter</strong></figcaption></figure>
-</td></tr><tr><td>
-</td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><span class="c-size" style="font-size: 120%"><em>Figure 8</em></span><br class="clearboth"/>
-</p><figure class="frame center" style="width: 150px"><a href="../assets/images/wiki/ECF-4-TurksHead.png"><img alt="Pattern with Skipped Cuts" loading="lazy" src="../assets/images/wiki/ECF-4-TurksHead.png"/></a><figcaption><strong>Pattern with</strong><br/><strong>Skipped Cuts</strong></figcaption></figure>
-</td><td>
-<p> 
-</p></td></tr></table>
+<div class="figure-row"><figure class="frame" style="width: 150px"><a href="../assets/images/wiki/ECF-TH-25pctOverlap.png"><img alt="ECF Cut Diameter &lt; ½ Pattern Diameter" loading="lazy" src="../assets/images/wiki/ECF-TH-25pctOverlap.png"/></a><figcaption><em>Figure 5</em><br/><strong>ECF Cut Diameter</strong><br/><strong>&lt; ½ Pattern</strong><br/><strong>Diameter</strong></figcaption></figure>
+<figure class="frame" style="width: 150px"><a href="../assets/images/wiki/ECF-1-TurksHead.png"><img alt="ECF Cut Diameter = ½ Pattern Diameter" loading="lazy" src="../assets/images/wiki/ECF-1-TurksHead.png"/></a><figcaption><em>Figure 6</em><br/><strong>ECF Cut Diameter</strong><br/><strong>= ½ Pattern</strong><br/><strong>Diameter</strong></figcaption></figure>
+<figure class="frame" style="width: 150px"><a href="../assets/images/wiki/ECF-3-TurksHead.png"><img alt="ECF Cut Diameter &gt; ½ Pattern Diameter" loading="lazy" src="../assets/images/wiki/ECF-3-TurksHead.png"/></a><figcaption><em>Figure 7</em><br/><strong>ECF Cut Diameter</strong><br/><strong>&gt; ½ Pattern</strong><br/><strong>Diameter</strong></figcaption></figure></div>
+
+<div class="figure-row"><figure class="frame" style="width: 150px"><a href="../assets/images/wiki/ECF-4-TurksHead.png"><img alt="Pattern with Skipped Cuts" loading="lazy" src="../assets/images/wiki/ECF-4-TurksHead.png"/></a><figcaption><em>Figure 8</em><br/><strong>Pattern with</strong><br/><strong>Skipped Cuts</strong></figcaption></figure></div>
 
 The size of the circles made by the ECF also sets different looks to the pattern. In Figures 5-7, the diameter of the overall pattern is the same. Also, the number of cuts made by the ECF is the same: in these cases, there are 20, each one indexed 18° apart.
 

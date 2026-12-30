@@ -149,14 +149,11 @@ When we say that the cutter is aligned with the object, the cutter's axis of rot
 
 The picture to the left bottom shows the cutter rotated 45°. As shown, the horizontal centerline for the cutter is now closer to the centerline for the UCF. If the cutter is not raised in the tool holder, then the cutter will be cutting below the axis of rotation on the piece being cut. In this example, rotating the cutter 45° moves red line to be closer to the blue line, and the distance between the lines has been reduced by ~29%. For example:
 
-<table class="layout"><tr><td>
-</td><td>
-<p>NewGap = OriginalGap x (1-sin(Rotation))
-</p>
-<p>NewGap = 0.125” x (1 - sin(45°))
-</p>
-<p>NewGap =  0.088”
-</p></td></tr></table>
+<div class="formula-lines">
+NewGap = OriginalGap x (1-sin(Rotation))<br/>
+NewGap = 0.125” x (1 - sin(45°))<br/>
+NewGap =  0.088”
+</div>
 
 The cutter's center for rotation is aligned 0.037” lower than before, and that difference will be quite noticeable.
 
@@ -249,172 +246,62 @@ Ed French developed a UCF which can be 3D-printed. The files needed are on his [
 
 ## Specifications and Replacement Parts for Commonly Available Cutting Frames
 
-<table class="layout"><tr><td colspan="3">
-<h4> <strong>Brad Davis’ UCF</strong></h4>
-</td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Overhead Drive Cable</strong>
-</p></td><td>
-<p>4mm (~⅛”) round belting.  <a href="https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts">Habasit textured belting</a> recommended.
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Secondary Cable</strong>
-</p></td><td>
-<p>2mm round belting.  <a href="https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts">Habasit textured belting</a> recommended.
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Cutter Head Bearings</strong>
-</p></td><td>
-<p>Dynaroll High Precision Ball Bearing, R2-2Z, Stainless Steel, <a href="https://en.wikipedia.org/wiki/ABEC_scale">ABEC</a> 5<br/>0.1250” x 0.3750” x 0.1562”, <a href="https://www.mcmaster.com/">McMaster-Carr</a> p/n <a href="https://www.mcmaster.com/57155K368/">57155K368</a>
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>UCF Pulley Bearings</strong>
-</p></td><td>
-<p>R-188-2Z Flange Bearing, Stainless Steel, <a href="https://en.wikipedia.org/wiki/ABEC_scale">ABEC</a> 5<br/>0.250” x 0.50” x 0.1875”, McMaster-Carr p/n <a href="https://www.mcmaster.com/57155K323/">57155K323</a>
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Cutters</strong>
-</p></td><td>
-<p>Widia C25 Insert<br/>Circle Machine p/n 2828732
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Cutter Screw</strong>
-</p></td><td>
-<p>Widia Insert Screw for Indexables: T7 Torx, #2-56 Thread p/n 2830477<br/>MSC p/n <a href="https://www.mscdirect.com/product/details/70730411?orderedAs=2830477&amp;pxno=31572719">70730411</a>
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Spacer Shims</strong>
-</p></td><td>
-<p>0.014” thick x 0.125” ID x 0.187” OD<br/>McMaster-Carr p/n <a href="https://www.mcmaster.com/99040A314/">99040A314</a>
-</p>
-<p>0.005” thick x 0.125” ID x 0.187” OD (additional, and as needed for the top)<br/>McMaster-Carr p/n <a href="https://www.mcmaster.com/99040A305/">99040A305</a>
-</p></td></tr><tr><td>
-<p> 
-</p></td><td colspan="2">
-<p><u><strong>Comments</strong></u>
-</p><ol><li>Bearings seated with <a href="https://www.mcmaster.com/products/loctite-620/?s=loctite-620">Loctite 620</a>
-</li></ol>
-</td></tr><tr><td colspan="3">
-<h4> <strong>Fred Armbuster’s ‘Jack of All Trades’ UCF</strong></h4>
-</td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Overhead Drive Cable</strong>
-</p></td><td>
-<p>4mm (~⅛”) round belting.  <a href="https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts">Habasit textured belting</a> recommended.
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Secondary Cable</strong>
-</p></td><td>
-<p>2mm round belting.  <a href="https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts">Habasit textured belting</a> recommended.
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>UCF Pulley Bearings</strong>
-</p></td><td>
-<p>R-3-2Z Bearing, Stainless Steel, Shielded, <a href="https://en.wikipedia.org/wiki/ABEC_scale">ABEC</a> 5<br/>0.50” OD x 0.1875” ID, McMaster-Carr p/n <a href="https://www.mcmaster.com/57155K385/">57155K385</a>
-</p>
-</td></tr><tr><td colspan="3">
-<h4> <strong>Fred Armbuster’s Small Diameter HCF with 0.0625” Cutter</strong></h4>
-</td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Overhead Drive Cable</strong>
-</p></td><td>
-<p>2mm round belting.  <a href="https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts">Habasit textured belting</a> recommended.
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Cutter Head Bearings</strong>
-</p></td><td>
-<p>0.156” diameter
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Cutters</strong>
-</p></td><td>
-<p>Carbide rod, 0.0625” diameter, 0.375” long
-</p></td></tr><tr><td>
-<p> 
-</p></td><td colspan="2">
-<p><u><strong>Comments</strong></u>
-</p><ol><li>When reversing direction for the cutter, be sure to always keep the flat under the set screw.
+#### Brad Davis’ UCF
+
+<table class="specs">
+<tr><th>Overhead Drive Cable</th><td>4mm (~⅛”) round belting.  <a href="https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts">Habasit textured belting</a> recommended.</td></tr>
+<tr><th>Secondary Cable</th><td>2mm round belting.  <a href="https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts">Habasit textured belting</a> recommended.</td></tr>
+<tr><th>Cutter Head Bearings</th><td>Dynaroll High Precision Ball Bearing, R2-2Z, Stainless Steel, <a href="https://en.wikipedia.org/wiki/ABEC_scale">ABEC</a> 5<br/>0.1250” x 0.3750” x 0.1562”, <a href="https://www.mcmaster.com/">McMaster-Carr</a> p/n <a href="https://www.mcmaster.com/57155K368/">57155K368</a></td></tr>
+<tr><th>UCF Pulley Bearings</th><td>R-188-2Z Flange Bearing, Stainless Steel, <a href="https://en.wikipedia.org/wiki/ABEC_scale">ABEC</a> 5<br/>0.250” x 0.50” x 0.1875”, McMaster-Carr p/n <a href="https://www.mcmaster.com/57155K323/">57155K323</a></td></tr>
+<tr><th>Cutters</th><td>Widia C25 Insert<br/>Circle Machine p/n 2828732</td></tr>
+<tr><th>Cutter Screw</th><td>Widia Insert Screw for Indexables: T7 Torx, #2-56 Thread p/n 2830477<br/>MSC p/n <a href="https://www.mscdirect.com/product/details/70730411?orderedAs=2830477&amp;pxno=31572719">70730411</a></td></tr>
+<tr><th>Spacer Shims</th><td><p>0.014” thick x 0.125” ID x 0.187” OD<br/>McMaster-Carr p/n <a href="https://www.mcmaster.com/99040A314/">99040A314</a> </p> <p>0.005” thick x 0.125” ID x 0.187” OD (additional, and as needed for the top)<br/>McMaster-Carr p/n <a href="https://www.mcmaster.com/99040A305/">99040A305</a> </p></td></tr>
+<tr><th>Comments</th><td><ol><li>Bearings seated with <a href="https://www.mcmaster.com/products/loctite-620/?s=loctite-620">Loctite 620</a>
+</li></ol></td></tr>
+</table>
+
+#### Fred Armbruster’s ‘Jack of All Trades’ UCF
+
+<table class="specs">
+<tr><th>Overhead Drive Cable</th><td>4mm (~⅛”) round belting.  <a href="https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts">Habasit textured belting</a> recommended.</td></tr>
+<tr><th>Secondary Cable</th><td>2mm round belting.  <a href="https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts">Habasit textured belting</a> recommended.</td></tr>
+<tr><th>UCF Pulley Bearings</th><td>R-3-2Z Bearing, Stainless Steel, Shielded, <a href="https://en.wikipedia.org/wiki/ABEC_scale">ABEC</a> 5<br/>0.50” OD x 0.1875” ID, McMaster-Carr p/n <a href="https://www.mcmaster.com/57155K385/">57155K385</a></td></tr>
+</table>
+
+#### Fred Armbruster’s Small Diameter HCF with 0.0625” Cutter
+
+<table class="specs">
+<tr><th>Overhead Drive Cable</th><td>2mm round belting.  <a href="https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts">Habasit textured belting</a> recommended.</td></tr>
+<tr><th>Cutter Head Bearings</th><td>0.156” diameter</td></tr>
+<tr><th>Cutters</th><td>Carbide rod, 0.0625” diameter, 0.375” long</td></tr>
+<tr><th>Comments</th><td><ol><li>When reversing direction for the cutter, be sure to always keep the flat under the set screw.
 </li><li>Wrench for the cutter screw is 0.035 hex Allen wrench
 </li><li>Fred can rebuild this cutting frame, replacing the bearings and cutting head.  Contact Fred for the cost and process.
-</li></ol>
-</td></tr><tr><td colspan="3">
-<h4> <strong>Fred Armbuster’s Small Diameter HCF with Small Carbide Insert</strong></h4>
-</td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Overhead Drive Cable</strong>
-</p></td><td>
-<p>2mm round belting.  <a href="https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts">Habasit textured belting</a> recommended.
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Cutter Head Bearings</strong>
-</p></td><td>
-<p>0.156” diameter
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Cutters</strong>
-</p></td><td>
-<p>Widia C25 Insert, p/n TDHB07S102
-</p></td></tr><tr><td>
-<p> 
-</p></td><td colspan="2">
-<p><u><strong>Comments</strong></u>
-</p><ol><li>Wrench for the cutter screw is T7 Torx wrench.  Use the supplied wrench to minimize the torque applied to these small screws.  If lost, it is available from <a href="https://bondhus.com/">Bondus</a>; it is known as a <a href="https://bondhus.com/pages/torx-flag-tools">flag tool</a>.
+</li></ol></td></tr>
+</table>
+
+#### Fred Armbruster’s Small Diameter HCF with Small Carbide Insert
+
+<table class="specs">
+<tr><th>Overhead Drive Cable</th><td>2mm round belting.  <a href="https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts">Habasit textured belting</a> recommended.</td></tr>
+<tr><th>Cutter Head Bearings</th><td>0.156” diameter</td></tr>
+<tr><th>Cutters</th><td>Widia C25 Insert, p/n TDHB07S102</td></tr>
+<tr><th>Comments</th><td><ol><li>Wrench for the cutter screw is T7 Torx wrench.  Use the supplied wrench to minimize the torque applied to these small screws.  If lost, it is available from <a href="https://bondhus.com/">Bondus</a>; it is known as a <a href="https://bondhus.com/pages/torx-flag-tools">flag tool</a>.
 </li><li>Fred can rebuild this cutting frame.  Contact Fred for the cost and process.
-</li></ol>
-</td></tr><tr><td colspan="3">
-<h4> <strong>Lindow UCF</strong></h4>
-</td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Overhead Drive Cable</strong>
-</p></td><td>
-<p>4mm (~⅛”) round belting.  <a href="https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts">Habasit textured belting</a> recommended.
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Secondary Cable</strong>
-</p></td><td>
-<p>4mm (~⅛”) round belting.  <a href="https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts">Habasit textured belting</a> recommended.
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>UCF Pulley Bearings</strong>
-</p></td><td>
-<p>R4A-2Z Bearing, Stainless Steel, Shielded,<br/>0.250” ID x 0.750” OD, McMaster-Carr p/n <a href="https://www.mcmaster.com/60355K271/">60355K271</a>
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Cutter Head Bearings</strong>
-</p></td><td>
-<p>R-188-2Z Flange Bearing, Stainless Steel, <a href="https://en.wikipedia.org/wiki/ABEC_scale">ABEC</a> 5<br/>0.250” ID x 0.50” OD x 9/32” thick, McMaster-Carr p/n <a href="https://www.mcmaster.com/57155K323/">57155K323</a>
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Cutters</strong>
-</p></td><td>
-<p>Widia C25 Insert, p/n TDHB07S102
-</p></td></tr><tr><td>
-<p> 
-</p></td><td colspan="2">
-<p><u><strong>Comments</strong></u>
-</p><ol><li>Wrench for the cutter screw is T7 Torx wrench.  Use one like the <a href="https://bondhus.com/">Bondus</a> <a href="https://bondhus.com/pages/torx-flag-tools">flag tool</a> to minimize the torque applied to these small screws.
-</li></ol></td></tr></table>
+</li></ol></td></tr>
+</table>
+
+#### Lindow UCF
+
+<table class="specs">
+<tr><th>Overhead Drive Cable</th><td>4mm (~⅛”) round belting.  <a href="https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts">Habasit textured belting</a> recommended.</td></tr>
+<tr><th>Secondary Cable</th><td>4mm (~⅛”) round belting.  <a href="https://www.mcmaster.com/products/belts/belt-type~round/textured-round-belting/?s=belts">Habasit textured belting</a> recommended.</td></tr>
+<tr><th>UCF Pulley Bearings</th><td>R4A-2Z Bearing, Stainless Steel, Shielded,<br/>0.250” ID x 0.750” OD, McMaster-Carr p/n <a href="https://www.mcmaster.com/60355K271/">60355K271</a></td></tr>
+<tr><th>Cutter Head Bearings</th><td>R-188-2Z Flange Bearing, Stainless Steel, <a href="https://en.wikipedia.org/wiki/ABEC_scale">ABEC</a> 5<br/>0.250” ID x 0.50” OD x 9/32” thick, McMaster-Carr p/n <a href="https://www.mcmaster.com/57155K323/">57155K323</a></td></tr>
+<tr><th>Cutters</th><td>Widia C25 Insert, p/n TDHB07S102</td></tr>
+<tr><th>Comments</th><td><ol><li>Wrench for the cutter screw is T7 Torx wrench.  Use one like the <a href="https://bondhus.com/">Bondus</a> <a href="https://bondhus.com/pages/torx-flag-tools">flag tool</a> to minimize the torque applied to these small screws.
+</li></ol></td></tr>
+</table>
 
 ## More Information
 

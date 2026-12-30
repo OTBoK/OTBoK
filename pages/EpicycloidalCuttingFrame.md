@@ -25,13 +25,8 @@ I have heard that these were developed (in the 1800s or early 1900s) for lathes 
 
 ## Additional pictures of this device
 
-<table class="layout"><tr><td>
-<div class="img imgonly"><a href="../assets/images/wiki/CuttingFrame-Epicycloidal2.png"><img alt="" src="../assets/images/wiki/CuttingFrame-Epicycloidal2.png"/></a></div>
-<p><small>Picture courtesy <a href="http://www.rogueturner.com">Jon Magill</a></small>
-</p></td><td>
-<div class="img imgonly"><a href="../assets/images/wiki/CuttingFrame-Epicycloidal3.png"><img alt="" src="../assets/images/wiki/CuttingFrame-Epicycloidal3.png"/></a></div>
-<p><small>Picture courtesy <a href="http://www.rogueturner.com">Jon Magill</a></small>
-</p></td></tr></table>
+<div class="figure-row"><figure class="frame" style="width: 480px"><a href="../assets/images/wiki/CuttingFrame-Epicycloidal2.png"><img alt="Epicycloidal cutting frame" loading="lazy" src="../assets/images/wiki/CuttingFrame-Epicycloidal2.png"/></a><figcaption><small>Picture courtesy <a href="http://www.rogueturner.com">Jon Magill</a></small></figcaption></figure>
+<figure class="frame" style="width: 400px"><a href="../assets/images/wiki/CuttingFrame-Epicycloidal3.png"><img alt="Epicycloidal cutting frame" loading="lazy" src="../assets/images/wiki/CuttingFrame-Epicycloidal3.png"/></a><figcaption><small>Picture courtesy <a href="http://www.rogueturner.com">Jon Magill</a></small></figcaption></figure></div>
 
 ## Examples of this device in use
 

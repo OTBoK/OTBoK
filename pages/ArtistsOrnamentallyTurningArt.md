@@ -9,7 +9,7 @@ last_modified: 2026-12-07
 
 These artists make exceptional ornamentally turned works, and below are places where you can find examples of their works. There are certainly others, but these have had articles published about them.
 
-<table class="layout"><tr><td>
+<div class="two-cols"><div>
 <ul><li><strong>Arnold, Dave</strong>
 <ul><li><a href="https://ornamentalturners.org">Ornamental Turners International</a> Newsletter, Volume 8, No. 2 - Fall, 2001, pg. 2
 </li></ul></li><li><strong>Balliet, Walter</strong>
@@ -52,7 +52,9 @@ These artists make exceptional ornamentally turned works, and below are places w
 <ul><li><a href="https://ornamentalturners.org">Ornamental Turners International</a> Newsletter, Volume 26, No. 2 - Winter, 2019, pg. 36
 </li></ul></li><li><strong>Krimmel, Max</strong>
 <ul><li><a href="https://ornamentalturners.org">Ornamental Turners International</a> Newsletter, Volume 9, No. 1 - Spring, 2000, pg. 4
-</li></ul></li></ul></td><td>
+</li></ul></li></ul>
+</div>
+<div>
 <ul><li><strong>Lea, John</strong>
 <ul><li><a href="https://lindowroseengine.com/wp-content/uploads/2024/07/lwre-news-v5n2.pdf">Rose Engine News</a>, Volume 5, No. 2, Fall-Winter, 2014-15, pg, 23.
 </li></ul></li><li><strong>Lindley, Roy</strong>
@@ -95,4 +97,5 @@ These artists make exceptional ornamentally turned works, and below are places w
 <ul><li><a href="https://lindowroseengine.com/wp-content/uploads/2024/07/lre-news-v6n1.pdf">Rose Engine News</a>, Volume 6, No. 1, Spring-Summer, 2015, pg, 9.
 </li></ul></li><li><strong>Woodard, Andy</strong>
 <ul><li>Two Ornamental Boxes, <a href="https://lindowroseengine.com/wp-content/uploads/2024/07/lre-news-v3n1.pdf">Rose Engine News</a>, Volume 3, No. 1 - Spring-Summer, 2012, pg, 14.
-</li></ul></li></ul></td></tr></table>
+</li></ul></li></ul>
+</div></div>

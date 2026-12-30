@@ -65,17 +65,11 @@ If that is not what the artist wishes to do, an [amplitude adjuster](../Amplitud
 1. [Fading](../Fading/) can also be employed to produce shape changes. (That page in this site has a video outlining how it works.)
 2. Using two rosettes (with separate rubbers for each) can produce some shapes which are really amazing. The pictures below show paper chuck drawings for two rosettes (a P-4 and an A-24) and a piece which was made using these together. The A24 rosette paper chuck drawing is from Holtzapffel's booklet, The Rose Cutting Frame, where the colors are reversed from what I've produced.
 
-<table class="layout"><tr><td>
-<figure class="frame center" style="width: 250px"><img alt="Plain 4 Rosette" loading="lazy" src="../assets/images/wiki/Rosette-Paper-Chuck---Plain-4-Near-Side.png"/><figcaption><strong>Plain 4 Rosette</strong></figcaption></figure>
-</td><td>
-<p><span class="c-size" style="font-size: 144%"><strong>+</strong></span>
-</p></td><td>
-<figure class="frame center" style="width: 250px"><img alt="A-24 Rosette" loading="lazy" src="../assets/images/wiki/Rosette-Paper-Chuck---Holtzapffel-Rosette-A24.png"/><figcaption><strong>A-24 Rosette</strong></figcaption></figure>
-</td><td>
-<p><span class="c-size" style="font-size: 144%"><strong>=</strong></span>
-</p></td><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 250px; text-align: center;"> <img alt="" src="../assets/images/wiki/DoubleRubber.jpg"/></div>
-</td></tr></table>
+<div class="figure-row sum"><figure class="frame" style="width: 280px"><img alt="Plain 4 Rosette" loading="lazy" src="../assets/images/wiki/Rosette-Paper-Chuck---Plain-4-Near-Side.png"/><figcaption><strong>Plain 4 Rosette</strong></figcaption></figure>
+<span class="op">+</span>
+<figure class="frame" style="width: 280px"><img alt="A-24 Rosette" loading="lazy" src="../assets/images/wiki/Rosette-Paper-Chuck---Holtzapffel-Rosette-A24.png"/><figcaption><strong>A-24 Rosette</strong></figcaption></figure>
+<span class="op">=</span>
+<figure class="frame" style="width: 280px"><img alt="Piece cut with the two rosettes together" loading="lazy" src="../assets/images/wiki/DoubleRubber.jpg"/></figure></div>
 
 <a id="DeLaCondamine"></a>
 
@@ -122,46 +116,21 @@ Holtzapffel & Co. named each rosette with a letter for its pattern and a number.
 
 **What the number counts:** for most letters, the number is the count of the **small waves around the edge** - not the larger groups they are arranged in. So J-24 is 24 small waves on 4 arcs of 6, and N-15 is 15 scallops on 3 lobes of 5. Patterns made of groups therefore only come in whole groups: J-24, J-30, J-36. F (numbered by its groups) and K (by its sides) are the exceptions.
 
-<table class="grid"><tr><td> <span class="c-white"> <strong>Letter</strong></span>
-</td><td> <span class="c-white"> <strong>Pattern</strong></span>
-</td><td> <span class="c-white"> <strong>Sizes in the guide</strong></span>
-</td></tr><tr><td> <strong>A</strong>
-</td><td> Smooth waves - a sine wave
-</td><td> A-12, A-24 (pictured on this page)
-</td></tr><tr><td> <strong>C</strong>
-</td><td> Sharp points with hollow sides - D turned over
-</td><td> pages 6-7
-</td></tr><tr><td> <strong>D</strong>
-</td><td> Round petals meeting in sharp inward points
-</td><td> D-6 to D-36, pages 7-8
-</td></tr><tr><td> <strong>F</strong>
-</td><td> Groups of three smooth waves, the middle one notched at its top, like a Cupid's bow.  Numbered by its groups:  F-3 is 3 groups.  F-1 is a single heart.
-</td><td> F-3 to F-8, page 9
-</td></tr><tr><td> <strong>J</strong>
-</td><td> Shallow round arcs, with 6 small waves on each
-</td><td> J-24 (4 arcs) to J-36 (6 arcs), pages 11-12
-</td></tr><tr><td> <strong>K</strong>
-</td><td> A polygon with round waves along each side (about 5 a side, a dip in the middle).  Numbered by its sides.
-</td><td> K-3, K-4, K-6, page 11
-</td></tr><tr><td> <strong>M</strong>
-</td><td> Three long, deep, round lobes, each carrying 8 small scallops
-</td><td> M-24, page 12
-</td></tr><tr><td> <strong>N</strong>
-</td><td> Broad round lobes of 5 scallops each
-</td><td> N-15 (3 lobes), N-20 (4 lobes), page 12
-</td></tr><tr><td> <strong>O</strong>
-</td><td> Broad arcs of 6 round scallops with sharp points between them, the scallops largest in the middle of each arc
-</td><td> O-12 (2 arcs) to O-24, page 13
-</td></tr><tr><td> <strong>P</strong>
-</td><td> Like O, but smooth waves
-</td><td> P-12 to P-36, page 13
-</td></tr><tr><td> <strong>Q</strong>
-</td><td> Shallow arcs, each carrying 4 round scallops
-</td><td> Q-16 (4 arcs) to Q-32, page 14
-</td></tr><tr><td> <strong>S</strong>
-</td><td> One heart round the whole turn, its edge made of small scallops
-</td><td> S-32, page 14
-</td></tr></table>
+<table class="grid">
+<tr><th>Letter</th><th>Pattern</th><th>Sizes in the guide</th></tr>
+<tr><th>A</th><td>Smooth waves - a sine wave</td><td>A-12, A-24 (pictured on this page)</td></tr>
+<tr><th>C</th><td>Sharp points with hollow sides - D turned over</td><td>pages 6-7</td></tr>
+<tr><th>D</th><td>Round petals meeting in sharp inward points</td><td>D-6 to D-36, pages 7-8</td></tr>
+<tr><th>F</th><td>Groups of three smooth waves, the middle one notched at its top, like a Cupid's bow.  Numbered by its groups:  F-3 is 3 groups.  F-1 is a single heart.</td><td>F-3 to F-8, page 9</td></tr>
+<tr><th>J</th><td>Shallow round arcs, with 6 small waves on each</td><td>J-24 (4 arcs) to J-36 (6 arcs), pages 11-12</td></tr>
+<tr><th>K</th><td>A polygon with round waves along each side (about 5 a side, a dip in the middle).  Numbered by its sides.</td><td>K-3, K-4, K-6, page 11</td></tr>
+<tr><th>M</th><td>Three long, deep, round lobes, each carrying 8 small scallops</td><td>M-24, page 12</td></tr>
+<tr><th>N</th><td>Broad round lobes of 5 scallops each</td><td>N-15 (3 lobes), N-20 (4 lobes), page 12</td></tr>
+<tr><th>O</th><td>Broad arcs of 6 round scallops with sharp points between them, the scallops largest in the middle of each arc</td><td>O-12 (2 arcs) to O-24, page 13</td></tr>
+<tr><th>P</th><td>Like O, but smooth waves</td><td>P-12 to P-36, page 13</td></tr>
+<tr><th>Q</th><td>Shallow arcs, each carrying 4 round scallops</td><td>Q-16 (4 arcs) to Q-32, page 14</td></tr>
+<tr><th>S</th><td>One heart round the whole turn, its edge made of small scallops</td><td>S-32, page 14</td></tr>
+</table>
 
 The descriptions are read from the guide's drawings. The guide also has B, E, G, H, I, L and R, not described here yet. Other makers use their own names, and not all of them follow Holtzapffel's letters.
 
@@ -202,19 +171,13 @@ HDPE rosettes are commonly used on the MDF Rose Engine Lathe, thought various ot
 
 ### Making Rosettes from Other Rosettes
 
-<table class="layout"><tr><td>
-<div class="img imgonly"> <img alt="" src="../assets/images/wiki/Rosette-Blue.png" width="100px"/></div>
-</td><td>
-<p><span class="c-size" style="font-size: 144%"><strong>+</strong></span>
-</p></td><td>
-<div class="img imgonly"> <img alt="" src="../assets/images/wiki/Rosette-Yellow.png" width="100px"/></div>
-</td><td>
-<p><span class="c-size" style="font-size: 144%"><strong>=</strong></span>
-</p></td><td>
-<div class="img imgonly"> <img alt="" src="../assets/images/wiki/Rosette-Green.png" width="100px"/></div>
-</td></tr></table>
+<div class="figure-row sum"><figure class="frame" style="width: 130px"><img alt="Rosette" loading="lazy" src="../assets/images/wiki/Rosette-Blue.png"/></figure>
+<span class="op">+</span>
+<figure class="frame" style="width: 130px"><img alt="Rosette" loading="lazy" src="../assets/images/wiki/Rosette-Yellow.png"/></figure>
+<span class="op">=</span>
+<figure class="frame" style="width: 130px"><img alt="Rosette made from the other two" loading="lazy" src="../assets/images/wiki/Rosette-Green.png"/></figure></div>
 
-It is common for a rose engine user to make a new rosette on their rose engine lathe, using two other rosettes as the basis for that design. This new rosette then becomes the combination of the other two. An example is to the right.
+It is common for a rose engine user to make a new rosette on their rose engine lathe, using two other rosettes as the basis for that design. This new rosette then becomes the combination of the other two. An example is shown above.
 
 ### 3D Printing Rosettes
 

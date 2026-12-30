@@ -52,106 +52,32 @@ The tables below give the pulses for common screws driven directly (no gearing) 
 
 **Metric leadscrews**
 
-<table class="grid"><tr><td> <span class="c-white"> <strong>Pitch</strong></span>
-</td><td> <span class="c-white"> <strong>Starts</strong></span>
-</td><td> <span class="c-white"> <strong>Lead</strong></span>
-</td><td> <span class="c-white"> <strong>Pulses per mm</strong></span>
-</td><td> <span class="c-white"> <strong>Pulses per inch</strong></span>
-</td></tr><tr><td> 1 mm
-</td><td> 1
-</td><td> 1 mm
-</td><td> 6,400.0
-</td><td> 162,560
-</td></tr><tr><td> 1 mm
-</td><td> 2
-</td><td> 2 mm
-</td><td> 3,200.0
-</td><td> 81,280
-</td></tr><tr><td> 1 mm
-</td><td> 4
-</td><td> 4 mm
-</td><td> 1,600.0
-</td><td> 40,640
-</td></tr><tr><td> 2 mm
-</td><td> 1
-</td><td> 2 mm
-</td><td> 3,200.0
-</td><td> 81,280
-</td></tr><tr><td> 2 mm
-</td><td> 2
-</td><td> 4 mm
-</td><td> 1,600.0
-</td><td> 40,640
-</td></tr><tr><td> 2 mm
-</td><td> 4
-</td><td> 8 mm
-</td><td> 800.0
-</td><td> 20,320
-</td></tr><tr><td> 3 mm
-</td><td> 1
-</td><td> 3 mm
-</td><td> 2,133.3
-</td><td> 54,187
-</td></tr><tr><td> 3 mm
-</td><td> 2
-</td><td> 6 mm
-</td><td> 1,066.7
-</td><td> 27,093
-</td></tr><tr><td> 3 mm
-</td><td> 4
-</td><td> 12 mm
-</td><td> 533.3
-</td><td> 13,547
-</td></tr><tr><td> 4 mm
-</td><td> 1
-</td><td> 4 mm
-</td><td> 1,600.0
-</td><td> 40,640
-</td></tr><tr><td> 4 mm
-</td><td> 2
-</td><td> 8 mm
-</td><td> 800.0
-</td><td> 20,320
-</td></tr><tr><td> 4 mm
-</td><td> 4
-</td><td> 16 mm
-</td><td> 400.0
-</td><td> 10,160
-</td></tr></table>
+<table class="grid numbers">
+<tr><th>Pitch</th><th>Starts</th><th>Lead</th><th>Pulses per mm</th><th>Pulses per inch</th></tr>
+<tr><td>1 mm</td><td>1</td><td>1 mm</td><td>6,400.0</td><td>162,560</td></tr>
+<tr><td>1 mm</td><td>2</td><td>2 mm</td><td>3,200.0</td><td>81,280</td></tr>
+<tr><td>1 mm</td><td>4</td><td>4 mm</td><td>1,600.0</td><td>40,640</td></tr>
+<tr><td>2 mm</td><td>1</td><td>2 mm</td><td>3,200.0</td><td>81,280</td></tr>
+<tr><td>2 mm</td><td>2</td><td>4 mm</td><td>1,600.0</td><td>40,640</td></tr>
+<tr><td>2 mm</td><td>4</td><td>8 mm</td><td>800.0</td><td>20,320</td></tr>
+<tr><td>3 mm</td><td>1</td><td>3 mm</td><td>2,133.3</td><td>54,187</td></tr>
+<tr><td>3 mm</td><td>2</td><td>6 mm</td><td>1,066.7</td><td>27,093</td></tr>
+<tr><td>3 mm</td><td>4</td><td>12 mm</td><td>533.3</td><td>13,547</td></tr>
+<tr><td>4 mm</td><td>1</td><td>4 mm</td><td>1,600.0</td><td>40,640</td></tr>
+<tr><td>4 mm</td><td>2</td><td>8 mm</td><td>800.0</td><td>20,320</td></tr>
+<tr><td>4 mm</td><td>4</td><td>16 mm</td><td>400.0</td><td>10,160</td></tr>
+</table>
 
 **Imperial leadscrews**
 
-<table class="grid"><tr><td> <span class="c-white"> <strong>TPI</strong></span>
-</td><td> <span class="c-white"> <strong>Starts</strong></span>
-</td><td> <span class="c-white"> <strong>Lead</strong></span>
-</td><td> <span class="c-white"> <strong>Pulses per mm</strong></span>
-</td><td> <span class="c-white"> <strong>Pulses per inch</strong></span>
-</td></tr><tr><td> 5
-</td><td> 1
-</td><td> 0.2000"
-</td><td> 1,259.8
-</td><td> 32,000
-</td></tr><tr><td> 8
-</td><td> 1
-</td><td> 0.1250"
-</td><td> 2,015.7
-</td><td> 51,200
-</td></tr><tr><td> 10
-</td><td> 1
-</td><td> 0.1000"
-</td><td> 2,519.7
-</td><td> 64,000
-</td></tr><tr><td> 16
-</td><td> 1
-</td><td> 0.0625"
-</td><td> 4,031.5
-</td><td> 102,400
-</td></tr><tr><td> 20
-</td><td> 1
-</td><td> 0.0500"
-</td><td> 5,039.4
-</td><td> 128,000
-</td></tr></table>
+<table class="grid numbers">
+<tr><th>TPI</th><th>Starts</th><th>Lead</th><th>Pulses per mm</th><th>Pulses per inch</th></tr>
+<tr><td>5</td><td>1</td><td>0.2000"</td><td>1,259.8</td><td>32,000</td></tr>
+<tr><td>8</td><td>1</td><td>0.1250"</td><td>2,015.7</td><td>51,200</td></tr>
+<tr><td>10</td><td>1</td><td>0.1000"</td><td>2,519.7</td><td>64,000</td></tr>
+<tr><td>16</td><td>1</td><td>0.0625"</td><td>4,031.5</td><td>102,400</td></tr>
+<tr><td>20</td><td>1</td><td>0.0500"</td><td>5,039.4</td><td>128,000</td></tr>
+</table>
 
 The controller never sends part of a pulse, but these numbers are used to work out the pulses for every distance (e.g. 1.25" × pulses per inch), so keep the decimals.
 

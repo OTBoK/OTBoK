@@ -34,27 +34,21 @@ These can be purchased as either piston style and wedge style.
 
 ## Sources for buying one
 
-<table class="grid"><tr><td>
-<p><span class="c-white"> <strong>Size</strong></span>
-</p></td><td>
-<p><span class="c-white"> <strong>Options</strong></span>
-</p></td></tr><tr><td>
-<p><span class="c-size" style="font-size: 120%"><strong>0XA</strong></span>
-</p></td><td>
-<p>A good source for the 0XA size (QCTP) is
+<table class="grid">
+<tr><th>Size</th><th>Options</th></tr>
+<tr><th>0XA</th><td><p>A good source for the 0XA size (QCTP) is
 </p>
 <ul><li><strong>LittleMachineShop.com</strong>, look at part number 3113.
-</li></ul></td></tr><tr><td>
-<p><span class="c-size" style="font-size: 120%"><strong>AXA</strong></span>
-</p></td><td>
-<p>Three good sources for an AXA size QCTP are:
+</li></ul></td></tr>
+<tr><th>AXA</th><td><p>Three good sources for an AXA size QCTP are:
 </p>
 <ul><li><strong>Bostar</strong> on eBay.  This company sells a set consisting of the QCTP and tool holders.
 </li></ul><div class="indent">You can reach out to them and ask them to swap out tool holders you don't need for those you do need.  For example, it is doubtful you will need the cutoff tool holder (250-107) nor the knurling tool (250-110).  Ask for more of the tool holders (250-101) and/or boring bar holders (250-104).
 </div><ul><li><strong>LittleMachineShop.com</strong>, look at part number 4701.
 </li><li><strong>Phase II</strong> makes a very good QCTP.  It is available from a number of sources.
 </li></ul><div class="indent">Ken Newton wrote an article about the Phase II QCTP, and it was published in the OTI newsletter (see below)
-</div></td></tr></table>
+</div></td></tr>
+</table>
 
 ## More Information
 

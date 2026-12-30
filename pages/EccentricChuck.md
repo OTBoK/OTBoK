@@ -23,14 +23,10 @@ Some modern eccentric chucks designed for higher speed lathes include the ones s
 
 Jon Magill demonstrated the eccentric chuck shown below at the 2016 AAW International Symposium in Atlanta.
 
-<table class="layout"><tr><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 400px; text-align: center;"> <a href="../assets/images/wiki/Chuck-Eccentric2.png"><img alt="" src="../assets/images/wiki/Chuck-Eccentric2.png"/></a></div>
-</td><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 400px; text-align: center;"> <a href="../assets/images/wiki/Chuck-Eccentric3.png"><img alt="" src="../assets/images/wiki/Chuck-Eccentric3.png"/></a></div>
-</td></tr><tr><td colspan="2">
-<p><strong>Home-made Eccentric Chuck</strong>
-<small>Images courtesy Jon Magill</small>
-</p></td></tr></table>
+<div class="figure-row"><figure class="frame" style="width: 400px"><a href="../assets/images/wiki/Chuck-Eccentric2.png"><img alt="Home-made eccentric chuck" loading="lazy" src="../assets/images/wiki/Chuck-Eccentric2.png"/></a></figure>
+<figure class="frame" style="width: 400px"><a href="../assets/images/wiki/Chuck-Eccentric3.png"><img alt="Home-made eccentric chuck" loading="lazy" src="../assets/images/wiki/Chuck-Eccentric3.png"/></a></figure></div>
+
+<p class="row-caption"><strong>Home-made Eccentric Chuck</strong><br/><small>Images courtesy Jon Magill</small></p>
 
 ## Usage Notes
 

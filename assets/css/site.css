@@ -254,6 +254,11 @@ figure.frame.center, .figure-stack.center { margin-left: auto; margin-right: aut
 /* Pictures side by side, wrapping onto the next line when the page is narrow */
 .figure-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 1em 0; clear: both; }
 .figure-row figure.frame { margin: 0; display: flex; flex-direction: column; }
+/* .beside keeps the row next to a picture on the right; .sum is "this + this = that" */
+.figure-row.beside { clear: none; }
+.figure-row.sum { align-items: center; }
+.figure-row .op { font-size: 1.6rem; }
+.figure-row + .row-caption { text-align: center; margin-top: -.4em; }
 /* a shorter picture is centred in its frame, and every caption sits on the bottom line */
 .figure-row figure.frame > a, .figure-row figure.frame > img { margin: auto 0; }
 
@@ -302,9 +307,47 @@ aside.boxed > :last-child { margin-bottom: 0; }
 .page-body table.grid td, .page-body table.grid th { border: 1px solid var(--rule); }
 .page-body td > p:first-child { margin-top: 0; }
 .page-body td > p:last-child { margin-bottom: 0; }
-/* Two columns of equal width (Advantages / Disadvantages) */
-.page-body table.halves { display: table; width: 100%; table-layout: fixed; }
-.page-body table.halves td { width: 50%; vertical-align: top; }
+.page-body th { font-weight: bold; -webkit-text-stroke: 0.03em currentColor; }
+.page-body table.grid th { background: var(--figure-bg); }
+.page-body table.numbers td { font-variant-numeric: lining-nums tabular-nums; }
+/* Pictures in a table: a small picture over its value, or two large ones side by side */
+.page-body table.pictures td { text-align: center; }
+.page-body table.pictures img { min-width: 70px; }
+.page-body table.pair { display: table; width: 100%; table-layout: fixed; }
+.page-body table.pair th, .page-body table.pair td { text-align: center; }
+/* Specifications and replacement parts */
+.page-body table.specs { display: table; }
+.page-body table.specs th { width: 12em; }
+.page-body table.specs ol { margin: 0; padding-left: 1.2em; }
+
+/* ---- Side by side, one above the other on a phone ------------------------ */
+
+.two-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2em; margin: 1em 0; }
+.two-cols > div > :first-child { margin-top: 0; }
+
+/* A small picture with an explanation beside it */
+.figure-text { display: flex; gap: 1.5em; align-items: flex-start; margin: 1em 0; }
+.figure-text figure.frame { flex: none; margin: 0; }
+.figure-text > div > :first-child { margin-top: 0; }
+
+/* One step of a procedure, with its picture on the right */
+.step { display: flow-root; }
+
+/* A calculation set out on several lines */
+.formula-lines { margin: 1em 0 1em 2em; line-height: 2; }
+
+/* Books page: the cover, then what it is */
+.book { display: flex; gap: 1.5em; align-items: flex-start; border-top: 1px solid var(--rule); padding: 1.5em 0; }
+.book > figure.frame { flex: none; margin: 0; }
+.book > div { flex: 1; min-width: 0; }
+.book h3 { margin-top: 0; }
+
+@media (max-width: 600px) {
+  .two-cols { grid-template-columns: minmax(0, 1fr); gap: 1em; }
+  .figure-text, .book { flex-direction: column; }
+  .book > div { width: 100%; }
+  .page-body table.specs th { width: 7em; }
+}
 
 /* ---- Formulas (MathML, drawn by the browser itself) --------------------- */
 

@@ -7,13 +7,10 @@ last_modified: 2026-12-07
 
 ## Overview
 
-<table class="layout"><tr><td>
-<div class="img" style="margin-left: auto; margin-right: auto; width: 200px; text-align: center;"> <a href="../assets/images/wiki/BoulesdeCanton.png"><img alt="" src="../assets/images/wiki/BoulesdeCanton.png"/></a><br/><strong>Nested Spheres</strong></div>
-</td><td>
-<div class="img" style="margin-left: auto; margin-right: auto; width: 200px; text-align: center;"> <a href="../assets/images/wiki/BoulesdeCantonwithStar.png"><img alt="" src="../assets/images/wiki/BoulesdeCantonwithStar.png"/></a><br/><strong>Nested Spheres with Star</strong></div>
-</td></tr><tr><td colspan="2">
-<p style="text-align: center;"> <small><em>Images courtesy Jean-Louis Meynier</em></small>
-</p></td></tr></table>
+<div class="figure-row"><figure class="frame" style="width: 200px"><a href="../assets/images/wiki/BoulesdeCanton.png"><img alt="Nested Spheres" loading="lazy" src="../assets/images/wiki/BoulesdeCanton.png"/></a><figcaption><strong>Nested Spheres</strong></figcaption></figure>
+<figure class="frame" style="width: 200px"><a href="../assets/images/wiki/BoulesdeCantonwithStar.png"><img alt="Nested Spheres with Star" loading="lazy" src="../assets/images/wiki/BoulesdeCantonwithStar.png"/></a><figcaption><strong>Nested Spheres with Star</strong></figcaption></figure></div>
+
+<p class="row-caption"><small><em>Images courtesy Jean-Louis Meynier</em></small></p>
 
 A Nested Spheres, sometimes called a Chinese Ball or Boules de Canton, was popularized and documented by David Springett in his book, <cite>Woodturning Wizardry</cite>.
 

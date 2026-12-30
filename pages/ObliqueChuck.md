@@ -11,15 +11,11 @@ An Oblique Chuck is used in conjunction with a [dome chuck](../DomeChuck/) or a 
 
 Lindow Machine Works makes a very nice one that they call an [oblique dome chuck](https://lindowroseengine.com/).
 
-<table class="layout"><tr><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 250px; text-align: center;"> <a href="../assets/images/wiki/Chuck-Oblique1.png"><img alt="" src="../assets/images/wiki/Chuck-Oblique1.png"/></a></div>
-</td><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 250px; text-align: center;"> <a href="../assets/images/wiki/Chuck-Oblique2.png"><img alt="" src="../assets/images/wiki/Chuck-Oblique2.png"/></a></div>
-</td><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 250px; text-align: center;"> <a href="../assets/images/wiki/Chuck-Oblique3.png"><img alt="" src="../assets/images/wiki/Chuck-Oblique3.png"/></a></div>
-</td></tr><tr><td colspan="3">
-<p><strong>Antique Oblique Chuck</strong>
-</p></td></tr></table>
+<div class="figure-row"><figure class="frame" style="width: 250px"><a href="../assets/images/wiki/Chuck-Oblique1.png"><img alt="Antique oblique chuck" loading="lazy" src="../assets/images/wiki/Chuck-Oblique1.png"/></a></figure>
+<figure class="frame" style="width: 250px"><a href="../assets/images/wiki/Chuck-Oblique2.png"><img alt="Antique oblique chuck" loading="lazy" src="../assets/images/wiki/Chuck-Oblique2.png"/></a></figure>
+<figure class="frame" style="width: 250px"><a href="../assets/images/wiki/Chuck-Oblique3.png"><img alt="Antique oblique chuck" loading="lazy" src="../assets/images/wiki/Chuck-Oblique3.png"/></a></figure></div>
+
+<p class="row-caption"><strong>Antique Oblique Chuck</strong></p>
 
 ## Sources for buying one
 

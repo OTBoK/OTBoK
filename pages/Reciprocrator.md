@@ -21,11 +21,8 @@ The basket weave pattern is typically done using such a device.
 
 These pictures of completed pieces were provided by the Plumier Foundation, and are excellent examples of work by David & Christian Lindow. (Thanks due especially to Becky Lindow for the excellent photography.)
 
-<table class="layout"><tr><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 350px; text-align: center;"> <a href="../assets/images/wiki/ReciprocatorExample-09.jpg"><img alt="" src="../assets/images/wiki/ReciprocatorExample-09.jpg"/></a></div>
-</td><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 350px; text-align: center;"> <a href="../assets/images/wiki/ReciprocatorExample-23.jpg"><img alt="" src="../assets/images/wiki/ReciprocatorExample-23.jpg"/></a></div>
-</td></tr></table>
+<div class="figure-row"><figure class="frame" style="width: 350px"><a href="../assets/images/wiki/ReciprocatorExample-09.jpg"><img alt="Work made with a reciprocator" loading="lazy" src="../assets/images/wiki/ReciprocatorExample-09.jpg"/></a></figure>
+<figure class="frame" style="width: 350px"><a href="../assets/images/wiki/ReciprocatorExample-23.jpg"><img alt="Work made with a reciprocator" loading="lazy" src="../assets/images/wiki/ReciprocatorExample-23.jpg"/></a></figure></div>
 
 [Additional examples](../AdditionalExamples/) ...
 

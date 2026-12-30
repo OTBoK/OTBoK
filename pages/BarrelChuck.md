@@ -24,27 +24,13 @@ To compare typical weights:
 
 ### Wooden Barrel Chucks
 
-<table class="layout"><tr><td>
-<div class="img imgonly"> <a href="../assets/images/wiki/BarrelChuck_Wood_01.jpeg"><img alt="" src="../assets/images/wiki/BarrelChuck_Wood_01.jpeg" width="200px"/></a></div>
-</td><td>
-<p> 
-</p></td><td>
-<div class="img imgonly"> <a href="../assets/images/wiki/BarrelChuck_Wood_02.jpeg"><img alt="" src="../assets/images/wiki/BarrelChuck_Wood_02.jpeg" width="200px"/></a></div>
-</td><td>
-<p> 
-</p></td><td>
-<div class="img imgonly"> <a href="../assets/images/wiki/BarrelChuck_Wood_03.jpeg"><img alt="" src="../assets/images/wiki/BarrelChuck_Wood_03.jpeg" width="200px"/></a></div>
-</td><td>
-<p> 
-</p></td><td>
-<div class="img imgonly"> <a href="../assets/images/wiki/BarrelChuck_Wood_04.jpeg"><img alt="" src="../assets/images/wiki/BarrelChuck_Wood_04.jpeg" width="200px"/></a></div>
-</td></tr><tr><td>
-<div class="img imgonly"> <a href="../assets/images/wiki/BarrelChuck_Wood_05.jpeg"><img alt="" src="../assets/images/wiki/BarrelChuck_Wood_05.jpeg" width="200px"/></a></div>
-</td><td>
-<p> 
-</p></td><td>
-<div class="img imgonly"> <a href="../assets/images/wiki/BarrelChuck_Wood_06.jpeg"><img alt="" src="../assets/images/wiki/BarrelChuck_Wood_06.jpeg" width="200px"/></a></div>
-</td></tr></table>
+<div class="figure-row"><figure class="frame" style="width: 200px"><a href="../assets/images/wiki/BarrelChuck_Wood_01.jpeg"><img alt="Wooden barrel chuck" loading="lazy" src="../assets/images/wiki/BarrelChuck_Wood_01.jpeg"/></a></figure>
+<figure class="frame" style="width: 200px"><a href="../assets/images/wiki/BarrelChuck_Wood_02.jpeg"><img alt="Wooden barrel chuck" loading="lazy" src="../assets/images/wiki/BarrelChuck_Wood_02.jpeg"/></a></figure>
+<figure class="frame" style="width: 200px"><a href="../assets/images/wiki/BarrelChuck_Wood_03.jpeg"><img alt="Wooden barrel chuck" loading="lazy" src="../assets/images/wiki/BarrelChuck_Wood_03.jpeg"/></a></figure>
+<figure class="frame" style="width: 200px"><a href="../assets/images/wiki/BarrelChuck_Wood_04.jpeg"><img alt="Wooden barrel chuck" loading="lazy" src="../assets/images/wiki/BarrelChuck_Wood_04.jpeg"/></a></figure></div>
+
+<div class="figure-row"><figure class="frame" style="width: 200px"><a href="../assets/images/wiki/BarrelChuck_Wood_05.jpeg"><img alt="Wooden barrel chuck" loading="lazy" src="../assets/images/wiki/BarrelChuck_Wood_05.jpeg"/></a></figure>
+<figure class="frame" style="width: 200px"><a href="../assets/images/wiki/BarrelChuck_Wood_06.jpeg"><img alt="Wooden barrel chuck" loading="lazy" src="../assets/images/wiki/BarrelChuck_Wood_06.jpeg"/></a></figure></div>
 
 *Pictures courtesy Tres Lennep.*
 
@@ -52,31 +38,14 @@ To compare typical weights:
 
 These chucks can hold a piece through compression or expansion.
 
-<table class="layout"><tr><td>
-<div class="img imgonly"> <a href="../assets/images/wiki/BarrelChuck_Plastic_01.jpeg"><img alt="" src="../assets/images/wiki/BarrelChuck_Plastic_01.jpeg" width="200px"/></a></div>
-</td><td>
-<p> 
-</p></td><td>
-<div class="img imgonly"> <a href="../assets/images/wiki/BarrelChuck_Plastic_02.jpeg"><img alt="" src="../assets/images/wiki/BarrelChuck_Plastic_02.jpeg" width="200px"/></a></div>
-</td><td>
-<p> 
-</p></td><td>
-<div class="img imgonly"> <a href="../assets/images/wiki/BarrelChuck_Plastic_03.jpeg"><img alt="" src="../assets/images/wiki/BarrelChuck_Plastic_03.jpeg" width="200px"/></a></div>
-</td><td>
-<p> 
-</p></td><td>
-<div class="img imgonly"> <a href="../assets/images/wiki/BarrelChuck_Plastic_04.jpeg"><img alt="" src="../assets/images/wiki/BarrelChuck_Plastic_04.jpeg" width="200px"/></a></div>
-</td></tr><tr><td>
-<div class="img imgonly"> <a href="../assets/images/wiki/BarrelChuck_Plastic_05.jpeg"><img alt="" src="../assets/images/wiki/BarrelChuck_Plastic_05.jpeg" width="200px"/></a></div>
-</td><td>
-<p> 
-</p></td><td>
-<div class="img imgonly"> <a href="../assets/images/wiki/BarrelChuck_Plastic_06.jpeg"><img alt="" src="../assets/images/wiki/BarrelChuck_Plastic_06.jpeg" width="200px"/></a></div>
-</td><td>
-<p> 
-</p></td><td colspan="3">
-<div class="img imgonly"> <a href="../assets/images/wiki/BarrelChuck_Plastic_07.jpeg"><img alt="" src="../assets/images/wiki/BarrelChuck_Plastic_07.jpeg" width="400px"/></a></div>
-</td></tr></table>
+<div class="figure-row"><figure class="frame" style="width: 200px"><a href="../assets/images/wiki/BarrelChuck_Plastic_01.jpeg"><img alt="Plastic barrel chuck" loading="lazy" src="../assets/images/wiki/BarrelChuck_Plastic_01.jpeg"/></a></figure>
+<figure class="frame" style="width: 200px"><a href="../assets/images/wiki/BarrelChuck_Plastic_02.jpeg"><img alt="Plastic barrel chuck" loading="lazy" src="../assets/images/wiki/BarrelChuck_Plastic_02.jpeg"/></a></figure>
+<figure class="frame" style="width: 200px"><a href="../assets/images/wiki/BarrelChuck_Plastic_03.jpeg"><img alt="Plastic barrel chuck" loading="lazy" src="../assets/images/wiki/BarrelChuck_Plastic_03.jpeg"/></a></figure>
+<figure class="frame" style="width: 200px"><a href="../assets/images/wiki/BarrelChuck_Plastic_04.jpeg"><img alt="Plastic barrel chuck" loading="lazy" src="../assets/images/wiki/BarrelChuck_Plastic_04.jpeg"/></a></figure></div>
+
+<div class="figure-row"><figure class="frame" style="width: 200px"><a href="../assets/images/wiki/BarrelChuck_Plastic_05.jpeg"><img alt="Plastic barrel chuck" loading="lazy" src="../assets/images/wiki/BarrelChuck_Plastic_05.jpeg"/></a></figure>
+<figure class="frame" style="width: 200px"><a href="../assets/images/wiki/BarrelChuck_Plastic_06.jpeg"><img alt="Plastic barrel chuck" loading="lazy" src="../assets/images/wiki/BarrelChuck_Plastic_06.jpeg"/></a></figure>
+<figure class="frame" style="width: 400px"><a href="../assets/images/wiki/BarrelChuck_Plastic_07.jpeg"><img alt="Plastic barrel chuck" loading="lazy" src="../assets/images/wiki/BarrelChuck_Plastic_07.jpeg"/></a></figure></div>
 
 The 1st picture on the 2d row shows a screw which is used to expand the fingers. The 2d picture on that row shows the hose clamp used for compression.
 
@@ -181,17 +150,9 @@ The inside of the ring should be rounded, so that its edge will not catch and cu
 
 ### Current-Day Notes
 
-<table class="layout"><tr><td>
-<div class="img imgonly"><span class="cfloat"> <img alt="" height="150px" src="../assets/images/wiki/Barrel_Chuck_End.png"/></span></div>
-</td><td>
-<p> 
-</p></td><td>
-<div class="img imgonly"><span class="cfloat"> <img alt="" height="150px" src="../assets/images/wiki/Barrel_Chuck_Clamp.png"/></span></div>
-</td><td>
-<p> 
-</p></td><td>
-<div class="img imgonly"><span class="cfloat"> <img alt="" height="150px" src="../assets/images/wiki/Barrel_Chuck_Side.png"/></span></div>
-</td></tr></table>
+<div class="figure-row"><figure class="frame" style="width: 190px"><a href="../assets/images/wiki/Barrel_Chuck_End.png"><img alt="3D-printed barrel chuck, end view" loading="lazy" src="../assets/images/wiki/Barrel_Chuck_End.png"/></a></figure>
+<figure class="frame" style="width: 220px"><a href="../assets/images/wiki/Barrel_Chuck_Clamp.png"><img alt="3D-printed barrel chuck, showing the clamp" loading="lazy" src="../assets/images/wiki/Barrel_Chuck_Clamp.png"/></a></figure>
+<figure class="frame" style="width: 160px"><a href="../assets/images/wiki/Barrel_Chuck_Side.png"><img alt="3D-printed barrel chuck, side view" loading="lazy" src="../assets/images/wiki/Barrel_Chuck_Side.png"/></a></figure></div>
 
 <div class="indent" markdown="1">
 
@@ -201,7 +162,7 @@ There is a [3D-printable design](https://mdfre2.colvintools.com/3DPrinting/index
 
 <div class="indent" markdown="1">
 
-Pictures of this chuck are shown to the right.
+Pictures of this chuck are shown above.
 
 </div>
 

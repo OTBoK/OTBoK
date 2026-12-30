@@ -13,7 +13,7 @@ Attempts should be made to reduce the backlash in your machine, especially on th
 
 There are these approaches which work well.
 
-<table class="layout"><tr><td>
+<div class="two-cols"><div>
 <h3> Option 1</h3>
 <p>One option is to absorb the backlash outside the piece.  There are 4 steps here:
 </p>
@@ -22,9 +22,12 @@ There are these approaches which work well.
 </li><li>Move the cutter along the X axis into the position where the cutting can happen.  This will absorb backlash in the X axis of movement.
 </li><li>Move the cutter along the Z axis into the position where the cutting will begin.  This will absorb backlash in the Z axis of movement.
 </li></ol><p>If your machine has a great amount of backlash, movement on steps 2 and 4 may need to be greater.
-</p></td><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 100; text-align: center;"> <img alt="" src="../assets/images/wiki/Backlash02.png"/></div>
-</td></tr><tr><td>
+</p>
+</div>
+<div>
+<img alt="Cutter path for this option" src="../assets/images/wiki/Backlash02.png"/>
+</div></div>
+<div class="two-cols"><div>
 <h3> Option 2</h3>
 <p>This is another option used to absorb the backlash outside the piece.  There are 4 steps here:
 </p>
@@ -33,21 +36,26 @@ There are these approaches which work well.
 </li><li>Move the cutter along the Z axis into the position where the cutting will begin.  This will absorb backlash in the Z axis of movement.
 </li><li>Move the cutter along the X axis into the position where the cutting can happen.  This will absorb backlash in the X axis of movement.
 </li></ol><p>If your machine has a great amount of backlash, movement on steps 2 and 3 may need to be greater.
-</p></td><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 100; text-align: center;"> <img alt="" src="../assets/images/wiki/Backlash01.png"/></div>
-</td></tr><tr><td>
+</p>
+</div>
+<div>
+<img alt="Cutter path for this option" src="../assets/images/wiki/Backlash01.png"/>
+</div></div>
+<div class="two-cols"><div>
 <h3> Option 3</h3>
 <p>The third option is to absorb the backlash in a waste block.  There are 3 steps here:
 </p>
 <ol><li>At the end of the cut, move the cutter out of the piece
 </li><li>Move the cutter so that the cutting will start in the waste block
 </li><li>Move the cutter along the X axis into the position where the cutting will begin.  This will absorb backlash in the X axis of movement.
-</li></ol><p>Note:  The movement of the cutter in the waste block will  will absorb backlash in the Z axis of movement.
+</li></ol><p>Note:  The movement of the cutter in the waste block will absorb backlash in the Z axis of movement.
 </p>
 <p>If your machine has a great amount of backlash, movement on step 2 may need to be greater.
-</p></td><td>
-<div class="img imgonly" style="margin-left: auto; margin-right: auto; width: 100; text-align: center;"> <img alt="" src="../assets/images/wiki/Backlash03.png"/></div>
-</td></tr></table>
+</p>
+</div>
+<div>
+<img alt="Cutter path for this option" src="../assets/images/wiki/Backlash03.png"/>
+</div></div>
 
 <a id="Compensation"></a>
 
@@ -57,15 +65,8 @@ Where a slide is driven by a [stepper motor](../StepperMotor/), the controller c
 
 This matters a great deal on a [rose engine](../RoseEngineLathe/) driven by motors. When using a software-defined rosette, rocking or pumping reverses the slide twice for every lobe, so a 12-lobe pattern reverses it 24 times each turn. Without compensation, each lobe is cut slightly flat on one side, and the waves come out uneven.
 
-<table class="layout"><tr><td>
-<div class="img imgonly"> <img alt="" src="../assets/images/wiki/HoltzA12_NoBacklash.jpeg" width="250px"/></div>
-</td><td>
-<div class="img imgonly"> <img alt="" src="../assets/images/wiki/HoltzA12_BacklashSet.jpeg" width="250px"/></div>
-</td></tr><tr><td>
-<p><strong>No compensation</strong>
-</p></td><td>
-<p><strong>Backlash compensation set</strong>
-</p></td></tr></table>
+<div class="figure-row"><figure class="frame" style="width: 250px"><a href="../assets/images/wiki/HoltzA12_NoBacklash.jpeg"><img alt="No compensation" loading="lazy" src="../assets/images/wiki/HoltzA12_NoBacklash.jpeg"/></a><figcaption><strong>No compensation</strong></figcaption></figure>
+<figure class="frame" style="width: 250px"><a href="../assets/images/wiki/HoltzA12_BacklashSet.jpeg"><img alt="Backlash compensation set" loading="lazy" src="../assets/images/wiki/HoltzA12_BacklashSet.jpeg"/></a><figcaption><strong>Backlash compensation set</strong></figcaption></figure></div>
 
 The same Holtzapffel A-12 pattern, drawn on a [paper chuck](../PaperChuck/) by the same program, rocking the cross slide. On the left, the waves at the left and top are flattened and uneven; on the right, they are even and smooth.
 

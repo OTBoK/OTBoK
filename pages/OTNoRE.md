@@ -7,7 +7,7 @@ last_modified: 2024-02-05
 
 ## Overview
 
-<table class="layout"><tr><td>
+<div class="two-cols"><div>
 <p>These items are reviewed below:
 </p>
 <ul><li><a href="#Beall">Beall Pen Wizard</a>
@@ -15,12 +15,15 @@ last_modified: 2024-02-05
 </li><li><a href="#JaHo">JaHo Ornamental Turning Device</a>
 </li><li><a href="#Nova">NOVA Ornamental Turner</a>
 </li><li><a href="#SorbyRS3000">Sorby RS3000 Ornamental Turning Device</a>
-</li></ul></td><td>
+</li></ul>
+</div>
+<div>
 <p>These items have articles elsewhere in the Ornamental Turning Book of Knowledge:
 </p>
 <ul><li><a href="../RoseCuttingFrame/">Rose Cutting Frame</a>
 </li><li><a href="../RoseChuck/">Rose Chuck</a>
-</li></ul></td></tr></table>
+</li></ul>
+</div></div>
 
 ## Beall Pen Wizard {#Beall}
 

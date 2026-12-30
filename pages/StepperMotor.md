@@ -19,11 +19,9 @@ The first use case is a key part of the controls for the MDF Rose Engine Lathe 2
 
 The second use case, moving something at very slow speeds, is the primary purpose for using stepper motors in ornamental turning. Turning a spindle at a very slow speed can be achieved using a number of methods, and the ones historically pursued are outlined below.
 
-<table class="layout"><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Geared Motor</strong>
-</p></td><td>
+### Geared Motor
+
+<div>
 <p>With this approach, a gearing mechanism is used to slow the speed of the motor to some rate appropriate for the use.
 </p>
 <p>In some cases, this is combined with a speed mechanism
@@ -33,11 +31,12 @@ The second use case, moving something at very slow speeds, is the primary purpos
 </li></ul><p><strong><u>Downside</u>:</strong> In either case, as the speed is reduced, the delivered torque is also reduced. At a certain point, there is not enough torque to sustain the operation.
 </p>
 <p>One good example of geared motor is the rotisserie (AKA, rotary spit) used on gas grills. I have seen examples of using this approach on a number of rose engine lathes. This is how my first machine was driven.
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong><a href="https://en.wikipedia.org/wiki/Variable-frequency_drive">Variable Frequency Drive</a> (VFD)</strong>
-</p></td><td>
+</p>
+</div>
+
+### [Variable Frequency Drive](https://en.wikipedia.org/wiki/Variable-frequency_drive) (VFD)
+
+<div>
 <p>With this approach, an AC motor is used, and a VFD is used to change the frequency of the motor's incoming power. For example, in the USA, the power coming into your house is 60 Hz.
 </p>
 <figure class="frame right" style="width: 150px"><a href="../assets/images/wiki/VFD.png"><img alt="VFD on a PowerMatic Lathe" loading="lazy" src="../assets/images/wiki/VFD.png"/></a><figcaption><strong>VFD on a PowerMatic Lathe</strong></figcaption></figure>
@@ -50,11 +49,12 @@ The second use case, moving something at very slow speeds, is the primary purpos
 <p>One good example of motor using a VFD is the spindle drive on your "traditional" lathe. My PowerMatic lathe has such an option. But, it can only be used down to a certain speed. Often times, this is around 75 RPM which is far too fast for a rose engine lathe.
 </p>
 <p>Another example is the speed control available for routers and other fixed speed tools. Rockler sells one, item number 25278.
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p><strong>Stepper motor</strong>
-</p></td><td>
+</p>
+</div>
+
+### Stepper motor
+
+<div>
 <p>Stepper motors are great for spindle rotation on the rose engine lathe, and for other uses such as linear movement (e.g., a <a href="../CurvilinearSlide/">curvilinear slide</a>).
 </p>
 <p>Stepper motors can run very slowly: I have designed implementations which deliver speeds at 4 to 5 minutes per revolution. And, at this speed there is no loss of torque.
@@ -65,7 +65,8 @@ The second use case, moving something at very slow speeds, is the primary purpos
 <p><strong><u>Downside</u>:</strong> The key downside to using stepper motors is that they require a bit more knowledge to setup. Controllers like the Pololu Tic 36v4 are available at a reasonable cost and are easy to hook up. Tuning them can be an endeavor, but is not terribly painful. (The instructions in <a href="https://mdfre2.colvintools.com/Documents/MDF%20RE%202.0%20-%20Instructions,%20Control%20System%20-%20Spindle%20Stepper%20Motor.pdf">this document</a> outline the approach used for the MDF Rose Engine Lathe 2.0. ) But once it is setup, it works wonderfully!
 </p>
 <p>The MDF Rose Engine Lathe 2.0 is designed to use stepper motors, and the controls are already developed for you.
-</p></td></tr></table>
+</p>
+</div>
 
 <a id="HowItWorks"></a>
 
@@ -90,21 +91,10 @@ Most stepper motors run **open loop**: nothing checks that the motor actually mo
 
 Almost all modern drives can split each full step into smaller **microsteps**. The drive's switches set how many pulses make one turn of the motor - for example:
 
-<table class="grid"><tr><td> <strong>Microsteps per full step</strong>
-</td><td> 1 (full step)
-</td><td> 2
-</td><td> 8
-</td><td> 16
-</td><td> 32
-</td><td> 64
-</td></tr><tr><td> <strong>Pulses per motor turn</strong>
-</td><td> 200
-</td><td> 400
-</td><td> 1,600
-</td><td> 3,200
-</td><td> 6,400
-</td><td> 12,800
-</td></tr></table>
+<table class="grid numbers">
+<tr><th>Microsteps per full step</th><td>1 (full step)</td><td>2</td><td>8</td><td>16</td><td>32</td><td>64</td></tr>
+<tr><th>Pulses per motor turn</th><td>200</td><td>400</td><td>1,600</td><td>3,200</td><td>6,400</td><td>12,800</td></tr>
+</table>
 
 More microsteps make the motor run **smoother and quieter**, especially at slow speeds. At full step, a slowly turning spindle moves in a series of small jerks and can vibrate (resonate); with microstepping the steps are so small that the motion is smooth. For a rose engine, where the work turns very slowly, this matters.
 
@@ -141,45 +131,15 @@ The most pulses per second is set by the slowest link:
 
 For the cross slide example above (6 : 1 pulleys, 10 turns per inch):
 
-<table class="grid"><tr><td rowspan="2"> <strong>Pulses per motor turn</strong>
-</td><td rowspan="2"> <strong>Scale</strong> <br class="clearboth"/>
-<p>(pulses per inch)
-</p></td><td colspan="4"> <strong>Top speed</strong>
-</td></tr><tr><td> 20,000
-</td><td> 50,000
-</td><td> 200,000
-</td><td> pulses / sec
-</td></tr><tr><td> 800
-</td><td> 48,000
-</td><td> 0.42
-</td><td> 1.04
-</td><td> 4.17
-</td><td> in/sec
-</td></tr><tr><td> 1,600
-</td><td> 96,000
-</td><td> 0.21
-</td><td> 0.52
-</td><td> 2.08
-</td><td> in/sec
-</td></tr><tr><td> 3,200
-</td><td> 192,000
-</td><td> 0.10
-</td><td> 0.26
-</td><td> 1.04
-</td><td> in/sec
-</td></tr><tr><td> 6,400
-</td><td> 384,000
-</td><td> 0.05
-</td><td> 0.13
-</td><td> 0.52
-</td><td> in/sec
-</td></tr><tr><td> 12,800
-</td><td> 768,000
-</td><td> 0.03
-</td><td> 0.07
-</td><td> 0.26
-</td><td> in/sec
-</td></tr></table>
+<table class="grid numbers">
+<tr><th rowspan="2">Pulses per motor turn</th><th rowspan="2">Scale <br/> <p>(pulses per inch) </p></th><th colspan="4">Top speed</th></tr>
+<tr><th>20,000</th><th>50,000</th><th>200,000</th><th>pulses / sec</th></tr>
+<tr><td>800</td><td>48,000</td><td>0.42</td><td>1.04</td><td>4.17</td><td>in/sec</td></tr>
+<tr><td>1,600</td><td>96,000</td><td>0.21</td><td>0.52</td><td>2.08</td><td>in/sec</td></tr>
+<tr><td>3,200</td><td>192,000</td><td>0.10</td><td>0.26</td><td>1.04</td><td>in/sec</td></tr>
+<tr><td>6,400</td><td>384,000</td><td>0.05</td><td>0.13</td><td>0.52</td><td>in/sec</td></tr>
+<tr><td>12,800</td><td>768,000</td><td>0.03</td><td>0.07</td><td>0.26</td><td>in/sec</td></tr>
+</table>
 
 Remember the motor too: at 1 inch per second, this slide's motor turns 60 times per inch = 3,600 rpm - far faster than most stepper motors can manage. Here the motor, not the pulses, sets the real limit, at about 0.17 to 0.28 inch per second (600 to 1,000 rpm).
 

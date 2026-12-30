@@ -22,6 +22,7 @@ Starting in 2025, some articles will also be published at this site to provide t
 
 The article also published here is:
 
-<table class="grid"><tr><td><strong>Article</strong></td><td><strong>Author</strong></td><td><strong>Newsletter</strong></td></tr>
+<table class="grid">
+<tr><th>Article</th><th>Author</th><th>Newsletter</th></tr>
 <tr><td><a href="../SineWaveRosetteAndReciprocationPatternsOnTheEndOfAPiece/">Sine Wave Rosette and Reciprocation Patterns on the End of a Piece</a></td><td>Roy Lindley</td><td>2025 OTI Newsletter, Volume 31, No. 2</td></tr>
 </table>

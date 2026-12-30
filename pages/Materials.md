@@ -9,14 +9,16 @@ last_modified: 2024-02-06
 
 A lot of materials can be used by ornamental turners to make their pieces. The ones listed below is not an exclusive list, but covers the ones I have used or others have submitted to me. If you find a good one that is not listed, please do send it to me for inclusion.
 
-<table class="layout"><tr><td>
+<div class="two-cols"><div>
 <h3> General Recommendations</h3>
 <ol><li>Avoid woods that have open pores, meaning avoid woods like walnut and ash.
 </li><li>Depending on your design and decoration goals, it often makes sense to avoid woods with striking grain patterns that compete with subtle decorative cuts.
 </li><li>Pay attention and adjust cutter speeds on woods that are more prone to burning, like cherry and maple.
 </li><li>Many of the fruitwoods are great, if you can get them and successfully season them. I particularly like plum, pear, apple and the citrus woods like orange.
 </li><li>Last, but not least, consider Gorst du Plessis's adage: Life is too short to turn crappy wood.
-</li></ol></td><td>
+</li></ol>
+</div>
+<div>
 <p><a href="https://www.wood-database.com/">The Wood Database</a> is a great online reference tool, so links to that site are included on the pages accessed from this one. Images of the wood on this site are courtesy of Eric Meier at The Wood Database.
 </p>
 <p>As a side note, Eric has created a poster showing the woods in a form that is really nicely done. I have one in my shop and reference it often.
@@ -25,7 +27,8 @@ A lot of materials can be used by ornamental turners to make their pieces. The o
 </p>
 <hr/>
 <p>Bonnie Klein gave this presentation, <a href="https://youtu.be/a6UQpt7410g">Turning Materials</a>, on about various materials she uses. She gave this presentation at the 2018 Ornamental Turners International Symposium in Seattle, Washington.
-</p></td></tr></table>
+</p>
+</div></div>
 
 ## Finishing
 
@@ -55,12 +58,7 @@ Bill Ooms gave this presentation, [Making an Egg](https://youtu.be/AFJ0mE2R2S0),
 
 ## Index of Non-Woods
 
-<table class="layout"><tr><td>
-<p><a href="../Acrylic/"><strong>Acrylic</strong></a>
-</p></td><td>
-<p><a href="../ArtificialIvory/"><strong>Artificial Ivory</strong></a>
-</p></td><td>
-<p><a href="../Bone/"><strong>Bone</strong></a>
-</p></td><td>
-<p><a href="../ResinStabilizedTurningStock/"><strong>Resin Stabilized Turning Stock</strong></a>
-</p></td></tr></table>
+* [Acrylic](../Acrylic/)
+* [Artificial Ivory](../ArtificialIvory/)
+* [Bone](../Bone/)
+* [Resin Stabilized Turning Stock](../ResinStabilizedTurningStock/)

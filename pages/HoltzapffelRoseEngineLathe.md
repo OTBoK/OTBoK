@@ -57,181 +57,32 @@ The [Plumier Foundation](https://plumier.org/)'s web site has some great videos 
 
 The threads used on Holtzapffel machinery are outlined in this table.
 
-<table class="grid"><tr><td>
-<p><span class="c-white"> <strong>External<br class="clearboth"/>Diameter<br class="clearboth"/>(inches)</strong></span>
-</p></td><td>
-<p><span class="c-white"> <strong>Letter<br class="clearboth"/>Nos.</strong></span>
-</p></td><td>
-<p><span class="c-white"> <strong>Thread<br class="clearboth"/>TPI</strong></span>
-</p></td><td>
-<p><span class="c-white"> <strong>Pitch</strong></span>
-</p></td><td>
-<p><span class="c-white"> <strong>Change-wheels<br class="clearboth"/>with Guide Screw<br class="clearboth"/>of <sup>1</sup>/<sub>4</sub>" pitch</strong></span>
-</p></td></tr><tr><td>
-<p>1.000
-</p></td><td>
-<p>A 1
-</p></td><td>
-<p>6.58
-</p></td><td>
-<p>5<br class="clearboth"/>329
-</p></td><td>
-<p>50x40<br class="clearboth"/>70x47
-</p></td></tr><tr><td>
-<p>0.875
-</p></td><td>
-<p>B 2
-</p></td><td>
-<p>8.25
-</p></td><td>
-<p>4<br class="clearboth"/>33
-</p></td><td>
-<p>48x80<br class="clearboth"/>60x110
-</p></td></tr><tr><td>
-<p>0.750
-</p></td><td>
-<p>C 3
-</p></td><td>
-<p>9.45
-</p></td><td>
-<p>20<br class="clearboth"/>189
-</p></td><td>
-<p>50x80<br class="clearboth"/>90x105
-</p></td></tr><tr><td>
-<p>0.625
-</p></td><td>
-<p>DD 4
-</p></td><td rowspan="3">
-<p>13.09
-</p></td><td rowspan="3">
-<p>100<br class="clearboth"/>1309
-</p></td><td rowspan="3">
-<p>20x100x50<br class="clearboth"/>70x55x85
-</p></td></tr><tr><td>
-<p>0.560
-</p></td><td>
-<p>D 4
-</p></td></tr><tr><td>
-<p>0.500
-</p></td><td>
-<p>E 4
-</p></td></tr><tr><td>
-<p>0.450
-</p></td><td>
-<p>F 5
-</p></td><td>
-<p>16.5
-</p></td><td>
-<p>2<br class="clearboth"/>33
-</p></td><td>
-<p>40x80<br class="clearboth"/>110x120
-</p></td></tr><tr><td>
-<p>0.410
-</p></td><td>
-<p>G 6
-</p></td><td rowspan="2">
-<p>19.89
-</p></td><td rowspan="2">
-<p>100<br class="clearboth"/>1989
-</p></td><td rowspan="2">
-<p>20x50x100<br class="clearboth"/>65x85x90
-</p></td></tr><tr><td>
-<p>0.360
-</p></td><td>
-<p>H 6
-</p></td></tr><tr><td>
-<p> 
-</p></td><td>
-<p>  7
-</p></td><td>
-<p>22.1
-</p></td><td>
-<p>10<br class="clearboth"/>221
-</p></td><td>
-<p>25x40<br class="clearboth"/>65x85
-</p></td></tr><tr><td>
-<p>0.330
-</p></td><td>
-<p>I 8
-</p></td><td rowspan="3">
-<p>22.65
-</p></td><td rowspan="3">
-<p>20<br class="clearboth"/>513
-</p></td><td rowspan="3">
-<p>20x100<br class="clearboth"/>95x135
-</p></td></tr><tr><td>
-<p>0.290
-</p></td><td>
-<p>J 8
-</p></td></tr><tr><td>
-<p>0.250
-</p></td><td>
-<p>K 8
-</p></td></tr><tr><td>
-<p>0.210
-</p></td><td>
-<p>L 9
-</p></td><td>
-<p>28.9
-</p></td><td>
-<p>25<br class="clearboth"/>722
-</p></td><td>
-<p>20x50<br class="clearboth"/>85x85
-</p></td></tr><tr><td>
-<p>0.240
-</p></td><td>
-<p>M 10
-</p></td><td rowspan="3">
-<p>36.1
-</p></td><td rowspan="3">
-<p>10<br class="clearboth"/>361
-</p></td><td rowspan="3">
-<p>25x40<br class="clearboth"/>95x95
-</p></td></tr><tr><td>
-<p>0.200
-</p></td><td>
-<p>N 10
-</p></td></tr><tr><td>
-<p>0.180
-</p></td><td>
-<p>O 10
-</p></td></tr><tr><td>
-<p>0.190
-</p></td><td>
-<p>P 11
-</p></td><td rowspan="2">
-<p>39.9
-</p></td><td rowspan="2">
-<p>10<br class="clearboth"/>399
-</p></td><td rowspan="2">
-<p>25x40<br class="clearboth"/>95x105
-</p></td></tr><tr><td>
-<p>0.162
-</p></td><td>
-<p>Q 11
-</p></td></tr><tr><td>
-<p>0.150
-</p></td><td>
-<p>R 12
-</p></td><td rowspan="4">
-<p>55.0
-</p></td><td rowspan="4">
-<p>1<br class="clearboth"/>55
-</p></td><td rowspan="4">
-<p>20x40<br class="clearboth"/>100x110
-</p></td></tr><tr><td>
-<p>0.135
-</p></td><td>
-<p>S 12
-</p></td></tr><tr><td>
-<p>0.120
-</p></td><td>
-<p>T 12
-</p></td></tr><tr><td>
-<p>0.100
-</p></td><td>
-<p>U 12
-</p></td></tr></table>
+<table class="grid">
+<tr><th>External<br/>Diameter<br/>(inches)</th><th>Letter<br/>Nos.</th><th>Thread<br/>TPI</th><th>Pitch</th><th>Change-wheels<br/>with Guide Screw<br/>of <sup>1</sup>/<sub>4</sub>" pitch</th></tr>
+<tr><td>1.000</td><td>A 1</td><td>6.58</td><td><sup>5</sup>/<sub>329</sub></td><td>50x40<br/>70x47</td></tr>
+<tr><td>0.875</td><td>B 2</td><td>8.25</td><td><sup>4</sup>/<sub>33</sub></td><td>48x80<br/>60x110</td></tr>
+<tr><td>0.750</td><td>C 3</td><td>9.45</td><td><sup>20</sup>/<sub>189</sub></td><td>50x80<br/>90x105</td></tr>
+<tr><td>0.625</td><td>DD 4</td><td rowspan="3">13.09</td><td rowspan="3"><sup>100</sup>/<sub>1309</sub></td><td rowspan="3">20x100x50<br/>70x55x85</td></tr>
+<tr><td>0.560</td><td>D 4</td></tr>
+<tr><td>0.500</td><td>E 4</td></tr>
+<tr><td>0.450</td><td>F 5</td><td>16.5</td><td><sup>2</sup>/<sub>33</sub></td><td>40x80<br/>110x120</td></tr>
+<tr><td>0.410</td><td>G 6</td><td rowspan="2">19.89</td><td rowspan="2"><sup>100</sup>/<sub>1989</sub></td><td rowspan="2">20x50x100<br/>65x85x90</td></tr>
+<tr><td>0.360</td><td>H 6</td></tr>
+<tr><td></td><td>7</td><td>22.1</td><td><sup>10</sup>/<sub>221</sub></td><td>25x40<br/>65x85</td></tr>
+<tr><td>0.330</td><td>I 8</td><td rowspan="3">22.65</td><td rowspan="3"><sup>20</sup>/<sub>513</sub></td><td rowspan="3">20x100<br/>95x135</td></tr>
+<tr><td>0.290</td><td>J 8</td></tr>
+<tr><td>0.250</td><td>K 8</td></tr>
+<tr><td>0.210</td><td>L 9</td><td>28.9</td><td><sup>25</sup>/<sub>722</sub></td><td>20x50<br/>85x85</td></tr>
+<tr><td>0.240</td><td>M 10</td><td rowspan="3">36.1</td><td rowspan="3"><sup>10</sup>/<sub>361</sub></td><td rowspan="3">25x40<br/>95x95</td></tr>
+<tr><td>0.200</td><td>N 10</td></tr>
+<tr><td>0.180</td><td>O 10</td></tr>
+<tr><td>0.190</td><td>P 11</td><td rowspan="2">39.9</td><td rowspan="2"><sup>10</sup>/<sub>399</sub></td><td rowspan="2">25x40<br/>95x105</td></tr>
+<tr><td>0.162</td><td>Q 11</td></tr>
+<tr><td>0.150</td><td>R 12</td><td rowspan="4">55.0</td><td rowspan="4"><sup>1</sup>/<sub>55</sub></td><td rowspan="4">20x40<br/>100x110</td></tr>
+<tr><td>0.135</td><td>S 12</td></tr>
+<tr><td>0.120</td><td>T 12</td></tr>
+<tr><td>0.100</td><td>U 12</td></tr>
+</table>
 
 From [Newnes Engineer's Reference Book](https://archive.org/details/dli.ernet.7823/page/3/mode/2up), pg. 632
 
