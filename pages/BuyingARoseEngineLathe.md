@@ -2,7 +2,7 @@
 title: "Buying a Rose Engine Lathe"
 permalink: /BuyingARoseEngineLathe/
 pmwiki: Main.BuyingARoseEngineLathe
-last_modified: 2026-12-07
+last_modified: 2026-12-30
 ---
 
 ---
@@ -21,7 +21,7 @@ This [Vimeo video](https://vimeo.com/83194592?embedded=true&source=vimeo_logo&ow
 
 One older ornamental turner (I believe it was Bill Jones) expressed that he had an issue with these machines being maintained as museum pieces. Rather, he expressed that they should be used. If you do buy a rose engine lathe, please use it.
 
-If you choose to buy a used machine, especially if you go with an older machine, you may need (or wish) to refurbish it. John Lea gave [this presentation](https://youtu.be/dSNSJLPLOYI) at the 2012 [Ornamental Turners International](http://ornamentalturners.com) Symposium discussing such activities.
+If you choose to buy a used machine, especially if you go with an older machine, you may need (or wish) to refurbish it. John Lea gave [this presentation](https://youtu.be/dSNSJLPLOYI) at the 2012 [Ornamental Turners International](https://ornamentalturners.org) Symposium discussing such activities.
 
 ---
 

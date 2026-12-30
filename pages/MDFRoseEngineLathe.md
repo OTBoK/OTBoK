@@ -2,7 +2,7 @@
 title: "MDF Rose Engine Lathe"
 permalink: /MDFRoseEngineLathe/
 pmwiki: Main.MDFRoseEngineLathe
-last_modified: 2026-12-07
+last_modified: 2026-12-30
 ---
 
 ## Overview
@@ -29,7 +29,7 @@ The machine was initially designed for rocking motion, but a number of great app
 
 The machine was also designed to have the object be rotated by a hand crank (the little black handle in the picture to the left). This works acceptably and does allow for slow rotation which can be useful during the final passes; however after a while it can get a bit tedious.
 
-At the 2018 [Ornamental Turners International](http://ornamentalturners.com) Symposium, three different demonstrators showed their MDF Rose Engines, and all three showed how they had modified their machines to use stepper motors and a very sophisticated drive mechanism based on the [Teensy Microcontroller](../TeensyMicrocontroller/) (a variation of the [Arduino controller](https://www.arduino.cc)).
+At the 2018 [Ornamental Turners International](https://ornamentalturners.org) Symposium, three different demonstrators showed their MDF Rose Engines, and all three showed how they had modified their machines to use stepper motors and a very sophisticated drive mechanism based on the [Teensy Microcontroller](../TeensyMicrocontroller/) (a variation of the [Arduino controller](https://www.arduino.cc)).
 
 This provides for spindle rotation using a motor which has a wide range of rotational speeds, and slower speeds don't sacrifice torque, as is seen with variable frequency drives. My machine will run as slow as 4 minutes / revolution (yes, that is "mpr", not "rpm").
 
@@ -37,7 +37,7 @@ If you are thinking of going this route, check the [MDF Rose Engine Lathe 2.0 Li
 
 **Interesting side note:** Since converting my MDF rose engine lathe to use stepper motors, the quality of my cuts have gotten significantly better (i.e., smoother). My supposition is that this is due to the more even, steady rotation of the spindle.
 
-Jon discusses stepper motors in the video below from the 2018 [Ornamental Turners International](http://ornamentalturners.com) Symposium.
+Jon discusses stepper motors in the video below from the 2018 [Ornamental Turners International](https://ornamentalturners.org) Symposium.
 
 <figure class="frame left" style="width: 400px"><img alt="ELFOS v3 Splash Screen" loading="lazy" src="../assets/images/wiki/Splash_RE2.jpg"/><figcaption><strong>ELFOS v3 Splash Screen</strong></figcaption></figure>
 
@@ -47,7 +47,7 @@ One of note is the [ELFOS](../ELFOS/) system which is programmed to make this sy
 
 Similar drive mechanisms have been used for implementing a leadscrew. This leadscrew movement can then be used to implement a [curvilinear slide](../CurvilinearSlide/) type of movement.
 
-On the forum for the [Ornamental Turners International (OTI)](http://ornamentalturners.com), George Balock noted in the MDF Rose Engine section that he was able to acquire rosettes from Wade at [Mandala Rose Works](https://mandalaroseworks.com/collections/rose-engine) which were created especially for the MDF rose engine, including the phasing holes and hold-down screws. Please note however, that the rosettes I have from Mandala Rose Works are ¼ in. thick (vs. the ones provided by Jon Magill which are ½ in. thick). This is probably not an issue when using these rosettes for rocking; however, the ½ in. thick ones are needed if pumping is to implemented on the machine.
+On the forum for the [Ornamental Turners International (OTI)](https://ornamentalturners.org), George Balock noted in the MDF Rose Engine section that he was able to acquire rosettes from Wade at [Mandala Rose Works](https://mandalaroseworks.com/collections/rose-engine) which were created especially for the MDF rose engine, including the phasing holes and hold-down screws. Please note however, that the rosettes I have from Mandala Rose Works are ¼ in. thick (vs. the ones provided by Jon Magill which are ½ in. thick). This is probably not an issue when using these rosettes for rocking; however, the ½ in. thick ones are needed if pumping is to implemented on the machine.
 
 ## Usage Notes
 

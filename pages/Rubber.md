@@ -2,7 +2,7 @@
 title: "Rubber"
 permalink: /Rubber/
 pmwiki: Main.Rubber
-last_modified: 2026-12-07
+last_modified: 2026-12-30
 ---
 
 ## Overview
@@ -72,7 +72,7 @@ Norman Tweddle noted in his book, <cite>The Rose Engine Lathe</cite>, that the r
 #### Presentations
 
 * Eddie Bell gave a presentation, [Variations on the Gorst Finial](https://youtu.be/HPz9tA3WHOY) at the 2018 Ornamental Turners International Symposium. This is a nice presentation about the effect rubbers can have on the object shape.
-* OTI member meeting, "A Rose of a Chat", 21 January 2025. Steve White gave a great presentation at the effect of different rubber shapes. The presentation is available at the [[<https://www.ornamentalturners.org/content.aspx?page_id=0&club_id=911167> | OTI web page]. Steve particularly addressed using rollers in the working end of the rubber.
+* OTI member meeting, "A Rose of a Chat", 21 January 2025. Steve White gave a great presentation at the effect of different rubber shapes. The presentation is available at the [OTI web page](https://ornamentalturners.org). Steve particularly addressed using rollers in the working end of the rubber.
 
 <div class="indent" markdown="1">
 
