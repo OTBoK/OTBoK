@@ -60,7 +60,7 @@ The threads used on Holtzapffel machinery are outlined in this table.
 <table class="grid">
 <tr><th>External<br/>Diameter<br/>(inches)</th><th>Letter<br/>Nos.</th><th>Thread<br/>TPI</th><th>Pitch</th><th>Change-wheels<br/>with Guide Screw<br/>of <sup>1</sup>/<sub>4</sub>" pitch</th></tr>
 <tr><td>1.000</td><td>A 1</td><td>6.58</td><td><sup>50</sup>/<sub>329</sub></td><td>50x40<br/>70x47</td></tr>
-<tr><td>0.875</td><td>B 2</td><td>8.25</td><td><sup>4</sup>/<sub>33</sub></td><td>48x80<br/>60x110</td></tr>
+<tr><td>0.875</td><td>B 2</td><td>8.25</td><td><sup>4</sup>/<sub>33</sub></td><td>40x80<br/>60x110</td></tr>
 <tr><td>0.750</td><td>C 3</td><td>9.45</td><td><sup>20</sup>/<sub>189</sub></td><td>50x80<br/>90x105</td></tr>
 <tr><td>0.625</td><td>DD 4</td><td rowspan="3">13.09</td><td rowspan="3"><sup>100</sup>/<sub>1309</sub></td><td rowspan="3">20x100x50<br/>70x55x85</td></tr>
 <tr><td>0.560</td><td>D 4</td></tr>
