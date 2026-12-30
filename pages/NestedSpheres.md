@@ -18,7 +18,7 @@ A Nested Spheres, sometimes called a Chinese Ball or Boules de Canton, was popul
 
 #### Published Articles
 
-* "[Réalisation d'une boule de Canton](https://OrnamentalTurners.com/wiki/images/BouleDeCanton.pdf)" by Roger Pillot, in the French magazine [Le Bouvet n° 158](https://www.blb-bois.com/les-revues/le-bouvet/158-plan-table-basse-raccordement-moulure-horloge-en-bois-boule-de-canton), éditions BLB-bois. This is in French; even if you do not speak French, this is very informative.
+* "[Réalisation d'une boule de Canton](../assets/files/Article-BouleDeCanton-Pillot.pdf)" by Roger Pillot, in the French magazine [Le Bouvet n° 158](https://www.blb-bois.com/les-revues/le-bouvet/158-plan-table-basse-raccordement-moulure-horloge-en-bois-boule-de-canton), éditions BLB-bois. Reprinted with permission. This is in French; even if you do not speak French, this is very informative.
 * "Some OT Ideas" by (unknown). *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 8, No. 1 - Spring, 2001, pg. 2
 * "Turning Chinese Balls" by David Arnold. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 12, No. 2 - May, 2005, pg. 2
 * "Variations on a Theme: The Chinese Ball" by Claude Lethiecq. *[Ornamental Turners International](https://ornamentalturners.org) Newsletter*, Volume 7, No. 3 - Winter, 2000, pg. 3
