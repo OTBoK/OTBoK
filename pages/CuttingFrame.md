@@ -150,8 +150,8 @@ When we say that the cutter is aligned with the object, the cutter's axis of rot
 The picture to the left bottom shows the cutter rotated 45°. As shown, the horizontal centerline for the cutter is now closer to the centerline for the UCF. If the cutter is not raised in the tool holder, then the cutter will be cutting below the axis of rotation on the piece being cut. In this example, rotating the cutter 45° moves red line to be closer to the blue line, and the distance between the lines has been reduced by ~29%. For example:
 
 <div class="formula-lines">
-NewGap = OriginalGap x (1-sin(Rotation))<br/>
-NewGap = 0.125” x (1 - sin(45°))<br/>
+NewGap = OriginalGap x cos(Rotation)<br/>
+NewGap = 0.125” x cos(45°)<br/>
 NewGap =  0.088”
 </div>
 
